@@ -1,12 +1,59 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-11-28T21:44:25.576Z",
+  "updatedAt": "2026-11-29T11:51:01.613Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "824b8becc659e724cf0931694283cb48189ba03e49c83777e8b176a65e33faf2",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Odegaard on City game: \"We want to go for it\"",
+      "summaryEn": "In his captain's column, Martin Odegaard looks ahead to our big Premier League clash against Manchester City at Emirates Stadium",
+      "bodyEn": [
+        "Throughout the season, Martin Odegaard will open the door to life in our changing room via his captain's column in the official Arsenal matchday programme.",
+        "Before we tackle Manchester City, the skipper identifies where we need to improve after our midweek draw against Borussia Dortmund, looks forward to the challenge of facing Enzo Maresca's side and relishing the upcoming fixture list. Here is a snippet:",
+        "We played really well on Tuesday, and created lots of chances, but it was the fine margins that we needed to improve upon. In that way it was a bit similar to the draw with Newcastle United last weekend, but I felt we were more dominant across the 90 minutes against Dortmund.",
+        "Aside from a spell when they scored and had a bit of momentum, I thought we were in control and played really well.",
+        "It was a matter of small details, an extra bit of quality maybe at the crucial moments, that stopped us from scoring more goals. Dortmund are a very good side who are unbeaten in their league this season, but we are disappointed because I think we deserved to win.",
+        "We know where we could be more effective – it’s clear for everyone – so we need to work on that, improve that side while also making sure we keep all the other good things in our game too. That’s how we work all the time to be honest: keep improving the areas we need to develop, while focusing on our strengths as well.",
+        "Today it’s all about the Premier League, because we’ve got another big one at Emirates Stadium against Manchester City. We’ve had a strong start, and we need to keep on attacking the league, keeping our levels high in every single match.",
+        "Regardless of recent form, City are always a strong team with lots of quality on the pitch, so we expect another tough game. They are so well organised, and with the players they have up front, they can hurt you at any minute. We know what we are facing, we need to be ready and be up for a strong battle.",
+        "Enzo Maresca has made some changes and of course every manager has their own ideas and things they want to do. We have been preparing this week for what we will face, and we will need to be at our best to get a result.",
+        "We know the position we are in and what’s at stake today for us if we can get the win. We know we can put ourselves in a strong place if we get three more points today. We’re at home, in front of our people, so let’s make the most of it and attack the game. We want to go for it. The mindset is the same as usual – go for the win and focus on ourselves. Let’s make sure we do that and see where it takes us.",
+        "It’s a really exciting block of fixtures we are in at the moment. You can’t help looking at the calendar to see our programme right now and of course you are aware of that. It happens a lot, in all seasons, and the key thing is always to stay in the moment, and have 100% focus on the next challenge.",
+        "Every game is massive – that’s what you want and it’s what we have been used to as a group for a long time now. So let’s look at the next game, the next training session, take it day by day, live the moments and be the best we can be every single day.",
+        "Read Martin's notes, along with a host of other fantastic content, by buying the Arsenal v Manchester City programme at the stadium or online, or subscribe to receive every issue delivered to your door throughout the season."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/7bbb0feb8bed-london-england-martin-odegaard-of-arsenal-looks-on-during-the-uefa-champions-lea.webp",
+      "author": "Josh James",
+      "publishedAt": "2026-11-29T06:00:00.000Z",
+      "url": "https://www.arsenal.com/news/odegaard-on-city-game-we-want-to-go-for-it-aLin34P3uV84",
+      "source": "Arsenal.com",
+      "titleZh": "厄德高谈曼城战役：“我们要全力以赴”",
+      "summaryZh": "队长厄德高展望了阿森纳在酋长球场对阵曼城的英超焦点战。",
+      "bodyZh": [
+        "在整个赛季中，马丁·厄德高将通过官方阿森纳比赛日刊物中的队长专栏，带大家走进更衣室的生活。",
+        "在迎战曼城之前，队长指出了我们在周中对阵多特蒙德战平后需要改进的地方，展望了面对恩佐·马雷斯卡球队的挑战，并期待即将到来的赛程。以下是节选：",
+        "我们周二踢得很好，创造了很多机会，但我们需要在一些微小的细节上加以改进。从这个角度来看，这有点类似于上周末与纽卡斯尔联队的平局，但我感觉我们在对阵多特蒙德的90分钟内占据了更多主动。",
+        "除了他们进球并有一小段时间占据势头之外，我认为我们控制了局面，踢得非常出色。",
+        "这是一个关于细节的问题，可能在关键时刻缺少了一点质量，这阻止了我们打进更多的进球。多特蒙德是一支非常优秀的球队，本赛季在联赛中保持不败，但我们感到失望，因为我认为我们配得上胜利。",
+        "我们知道哪些地方可以更有效率——这对每个人来说都很清楚——所以我们需要在这方面下功夫，改进这方面，同时也确保我们保持比赛中的所有其他好东西。说实话，我们一直都是这样工作的：不断改进我们需要发展的领域，同时也专注于我们的优势。",
+        "今天一切都围绕着英超联赛，因为我们在酋长球场迎来了另一场对阵曼城的重头戏。我们有了一个强劲的开局，我们需要继续冲击联赛，在每一场比赛中保持高水平。",
+        "无论近期的状态如何，曼城始终是一支实力强劲、场上人才济济的球队，因此我们预计又会有一场苦战。他们的组织非常严密，凭借前场的球员，他们随时可能对你造成伤害。我们知道我们面对的是什么，我们需要做好准备，迎接一场强硬的战斗。",
+        "恩佐·马雷斯卡做出了一些改变，当然每位主帅都有自己的想法和想做的事情。我们本周一直在为将要面对的情况做准备，我们需要发挥出最佳水平才能取得好结果。",
+        "我们知道我们所处的位置，以及如果我们今天能够取胜所面临的利害关系。我们知道如果今天再取场三分，我们就能占据一个有利的位置。我们在主场，在我们的球迷面前，所以让我们充分利用这一点，全力以赴。我们要全力以赴。心态和往常一样——为胜利而战，专注于我们自己。让我们确保做到这一点，看看它能把我们带向何方。",
+        "我们目前正处于一个非常令人兴奋的赛程阶段。你忍不住会看日历了解目前的赛程安排，你当然也会注意到这一点。这种情况在所有赛季中经常发生，关键始终是活在当下，100%专注于下一个挑战。",
+        "每一场比赛都意义重大——这就是你想要的，也是我们作为一个集体长期以来所习惯的。因此，让我们着眼于下一场比赛，下一次训练，一天一天来，活在当下，每天都做到最好。",
+        "在球场或网上购买阿森纳对阵曼城的比赛日刊物，阅读马丁的笔记以及其他大量精彩内容，或者订阅以便在整个赛季将每一期送到您的门前。"
+      ],
+      "translationSourceHash": "7492601a405fce105854982449e9695adfcc1094be53a52346e4527fb9591d03",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-11-29T11:51:01.607Z"
+    },
     {
       "id": "c8bba53b58d3486c9f5a6393774b53429707e0c83faf86475e117dbcf2b35adb",
       "teamId": "arsenal",
@@ -699,45 +746,6 @@
       "translatedAt": "2026-11-28T21:44:21.261Z"
     },
     {
-      "id": "ef41f8ebf2d109e0c6040a6fcd1ba6aafb9fa0739c19449852f95ce28cf777e1",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "U18s preview: Arsenal v Bournemouth",
-      "summaryEn": "Our young Gunners will look to bounce back against the Cherries",
-      "bodyEn": [
-        "Our young Gunners will look to bounce back in the Under-18s Premier League as they host Bournemouth at Sobha Realty Training Centre on Saturday, November 28. Kick-off is scheduled for 12pm (UK time).",
-        "Following a heavy defeat away to Chelsea last time out, our under-18s will be eager to put things right and return to winning ways. Before that result, they enjoyed an impressive six-game winning streak in the league.",
-        "THE OPPOSITION",
-        "Bournemouth currently sit ninth in the Under-18s Premier League table and head to north London having drawn their last two league fixtures.",
-        "Their last victory came towards the end of October, when they secured a 2-0 win over Birmingham City.",
-        "In the Under-18s Premier League Cup, the Cherries finished bottom of their group, drawing one and losing two of their three matches.",
-        "HOW TO FOLLOW",
-        "The action gets underway at 12pm (UK time), with live updates available on our Academy X account and a full match report to follow shortly after the final whistle.",
-        "After the game, don't miss exclusive interviews with one of our academy coaches and young Gunners, alongside highlights of all the key action, on The Arsenal app and Arsenal.com."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/001b61733482-arsenalpl2fixture16x9homebournemouth.webp",
-      "author": "Brian Matovu",
-      "publishedAt": "2026-11-27T06:00:00.000Z",
-      "url": "https://www.arsenal.com/news/u18s-preview-arsenal-v-bournemouth-afbZR1j8mP7o",
-      "source": "Arsenal.com",
-      "titleZh": "U18前瞻：阿森纳对阵伯恩茅斯",
-      "summaryZh": "小阿森纳将在主场迎战伯恩茅斯，力求重回胜利轨道。",
-      "bodyZh": [
-        "11月28日星期六，我们的年轻枪手们将在索布哈雷利训练基地迎战伯恩茅斯，力争在U18英超联赛中反弹。比赛定于英国时间中午12点开球。",
-        "在上一场客场惨败给切尔西之后，我们的U18梯队渴望拨乱反正，重回胜利轨道。在此之前，他们在联赛中曾取得令人印象深刻的六连胜。",
-        "对手情况",
-        "伯恩茅斯目前在U18英超积分榜上排名第九，他们带着联赛两连平的战绩前往北伦敦。",
-        "他们的上一场胜利是在10月底取得的，当时他们以2-0击败了伯明翰城。",
-        "在U18英超杯中，伯恩茅斯在小组中垫底，三场比赛取得一场平局和两场失利。",
-        "如何关注比赛",
-        "比赛将于英国时间中午12点开始，我们的学院官方X账号将提供实时比分更新，终场哨响后不久将发布完整的比赛报告。",
-        "比赛结束后，请不要错过在阿森纳官方应用和Arsenal.com上观看我们的一位青训教练和年轻枪手的独家采访，以及所有精彩比赛集锦。"
-      ],
-      "translationSourceHash": "784b0c6befc30b322769e2500fdec2a82b80d1e017549d96b5f018bc862cf54d",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-11-28T21:44:25.573Z"
-    },
-    {
       "id": "f1e971a7aa6fa4278cb1c088696c0e15427802ce6724fb32e6e1615009d6a0ff",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -1156,5 +1164,7 @@
       "translatedAt": "2026-11-25T01:36:30.359Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "824b8becc659e724cf0931694283cb48189ba03e49c83777e8b176a65e33faf2"
+  ]
 }
