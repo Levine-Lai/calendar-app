@@ -378,6 +378,7 @@ const elements = {
 init().catch((error) => setStatus(`启动失败：${error.message}`, true));
 
 async function init() {
+  document.body.classList.toggle("is-web", !window.Capacitor?.isNativePlatform?.());
   initializeAppUpdate();
   initializeTeamNews();
   restoreImportPanelState();

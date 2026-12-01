@@ -575,6 +575,43 @@ button:disabled {
   min-width: 0;
 }
 
+.home-news-column {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+}
+
+@media (min-width: 1100px) {
+  .is-web .workspace {
+    max-width: 1680px;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 32%);
+    gap: 14px 18px;
+    align-items: start;
+  }
+
+  .is-web .workspace > .topbar {
+    grid-column: 1 / -1;
+  }
+
+  .is-web .home-news-section {
+    min-width: 0;
+  }
+
+  .is-web .home-news-list .team-news-card-button {
+    grid-template-columns: minmax(92px, 36%) minmax(0, 1fr);
+  }
+
+  .is-web .home-news-list .team-news-card-button:not(:has(.team-news-card-media)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .is-web .home-news-list .team-news-item h4 {
+    overflow-wrap: anywhere;
+  }
+}
+
 .topbar {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
@@ -667,6 +704,10 @@ button:focus-visible {
 
 .calendar-view {
   min-height: calc(100vh - 116px);
+}
+
+.is-web .calendar-view {
+  min-height: 0;
 }
 
 .month-grid {

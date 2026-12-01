@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>体育迷日历</title>
     <style>html,body{margin:0;min-height:100%;background:#fbf4ea;color:#16120f}</style>
-    <link rel="stylesheet" href="public/styles.css?v=2.3.10">
+    <link rel="stylesheet" href="public/styles.css?v=2.3.10.1">
   </head>
   <body>
     <main class="app-shell">
@@ -114,32 +114,34 @@
           </div>
         </header>
         <section id="calendarView" class="calendar-view"></section>
-        <section class="home-news-section" aria-labelledby="homeNewsTitle">
-          <header class="home-news-header">
-            <div class="team-news-heading">
-              <img src="public/assets/teams/toronto-blue-jays.png" alt="" width="48" height="48">
-              <div>
-                <p class="eyebrow">MLB · Toronto Blue Jays</p>
-                <h2 id="homeNewsTitle">Latest News</h2>
+        <div class="home-news-column">
+          <section class="home-news-section" aria-labelledby="homeNewsTitle">
+            <header class="home-news-header">
+              <div class="team-news-heading">
+                <img src="public/assets/teams/toronto-blue-jays.png" alt="" width="48" height="48">
+                <div>
+                  <p class="eyebrow">MLB · Toronto Blue Jays</p>
+                  <h2 id="homeNewsTitle">Latest News</h2>
+                </div>
               </div>
-            </div>
-          </header>
-          <div class="home-news-list" id="homeNewsList"></div>
-          <button class="secondary-button home-news-more" id="openTeamNewsBtn" type="button">查看更多</button>
-        </section>
-        <section class="home-news-section home-arsenal-news-section" aria-labelledby="homeArsenalNewsTitle">
-          <header class="home-news-header">
-            <div class="team-news-heading">
-              <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" alt="" width="48" height="48">
-              <div>
-                <p class="eyebrow">PREMIER LEAGUE · Arsenal</p>
-                <h2 id="homeArsenalNewsTitle">Latest News</h2>
+            </header>
+            <div class="home-news-list" id="homeNewsList"></div>
+            <button class="secondary-button home-news-more" id="openTeamNewsBtn" type="button">查看更多</button>
+          </section>
+          <section class="home-news-section home-arsenal-news-section" aria-labelledby="homeArsenalNewsTitle">
+            <header class="home-news-header">
+              <div class="team-news-heading">
+                <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" alt="" width="48" height="48">
+                <div>
+                  <p class="eyebrow">PREMIER LEAGUE · Arsenal</p>
+                  <h2 id="homeArsenalNewsTitle">Latest News</h2>
+                </div>
               </div>
-            </div>
-          </header>
-          <div class="home-news-list" id="homeArsenalNewsList"></div>
-          <button class="secondary-button home-news-more" id="openArsenalNewsBtn" type="button">查看更多</button>
-        </section>
+            </header>
+            <div class="home-news-list" id="homeArsenalNewsList"></div>
+            <button class="secondary-button home-news-more" id="openArsenalNewsBtn" type="button">查看更多</button>
+          </section>
+        </div>
       </section>
     </main>
 
@@ -271,6 +273,6 @@
     <script src="public/app-update.js?v=2.3.10"></script>
     <script src="public/team-news-config.js?v=2.3.10"></script>
     <script src="public/team-news-core.js?v=2.3.10"></script>
-    <script src="public/app.js?v=2.3.10"></script>
+    <script src="public/app.js?v=2.3.10.1"></script>
   </body>
 </html>
