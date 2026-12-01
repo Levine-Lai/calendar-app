@@ -281,7 +281,7 @@ const teamNewsState = {
   pendingId: "",
   pendingRetryCount: 0,
   pendingRetryTimer: 0,
-  language: "en",
+  language: "both",
   activeArticleId: "",
   articleBodies: new Map(),
   loadingBodies: new Set(),
@@ -653,24 +653,26 @@ async function openAppUpdateDownload() {
 
 function initializeTeamNews() {
   teamNewsState.activeTeamId = TeamNewsConfig?.defaultTeamId || "toronto-blue-jays";
-  teamNewsState.language = "en";
+  teamNewsState.language = "both";
   getTeamNewsIds().forEach(restoreTeamNewsCache);
   renderTeamNews();
   consumePendingTeamNewsOpen();
 
   if (!getTeamNewsIds().some((teamId) => getTeamNewsApiUrls(teamId).length)) return;
-  window.setTimeout(() => refreshAllTeamNews({ silent: true }), 400);
+  refreshAllTeamNews({ silent: true });
   window.setInterval(() => {
     if (!document.hidden) refreshAllTeamNews({ silent: true });
   }, teamNewsAutoRefreshMs);
-  document.addEventListener("visibilitychange", () => {
-    const shouldRefresh = getTeamNewsIds().some((teamId) => (
-      Date.now() - getTeamNewsFeedState(teamId).lastAttemptAt >= teamNewsResumeRefreshMs
-    ));
-    if (!document.hidden && shouldRefresh) {
-      refreshAllTeamNews({ silent: true });
+  const refreshOnResume = () => {
+    if (document.hidden) return;
+    for (const teamId of getTeamNewsIds()) {
+      if (Date.now() - getTeamNewsFeedState(teamId).lastAttemptAt >= teamNewsResumeRefreshMs) {
+        refreshTeamNews({ teamId, silent: true });
+      }
     }
-  });
+  };
+  document.addEventListener("visibilitychange", refreshOnResume);
+  window.addEventListener("focus", refreshOnResume);
   window.addEventListener("online", () => refreshAllTeamNews({ silent: true }));
 }
 
@@ -704,20 +706,28 @@ function getTeamNewsApiUrls(teamId = teamNewsState.activeTeamId) {
   return Array.from(new Set(configured.map((url) => TeamNews.normalizeHttpsUrl(url)).filter(Boolean)));
 }
 
-async function fetchTeamNewsPayload(teamId = teamNewsState.activeTeamId) {
+async function fetchTeamNewsPayload(teamId, applyPayload) {
   const config = getTeamNewsConfig(teamId);
   const apiUrls = getTeamNewsApiUrls(teamId);
   if (!apiUrls.length) throw new Error("新闻 API 尚未部署");
   const plugin = window.Capacitor?.Plugins?.SportsWidget;
-  const staticAttempts = apiUrls.map((url) => TeamNews.fetchNews(url, { timeoutMs: 12000, teamId }));
+  const payloads = [];
+  const accept = (payload) => {
+    if (!payload.items.length) throw new Error("新闻源未返回文章");
+    payloads.push(payload);
+    applyPayload(TeamNews.selectFreshestNewsPayload(payloads), payloads);
+  };
+  const staticAttempts = apiUrls.map((url) => TeamNews.fetchNews(url, { timeoutMs: 12000, teamId }).then(accept));
   if (config?.bundledUrl) {
-    staticAttempts.push(fetch(config.bundledUrl, { cache: "no-store", headers: { accept: "application/json" } })
+    fetch(config.bundledUrl, { cache: "no-store", headers: { accept: "application/json" } })
       .then(async (response) => {
         if (!response.ok) throw new Error(`内置新闻返回 ${response.status}`);
         const text = await response.text();
         if (text.length > 1024 * 1024) throw new Error("内置新闻数据过大");
         return TeamNews.normalizeNewsPayload(JSON.parse(text), { teamId });
-      }));
+      })
+      .then((payload) => applyPayload(payload, []))
+      .catch(() => {});
   }
   const directAttempt = config?.supportsNativeMlbFeed && plugin?.fetchMlbNewsFeed
     ? plugin.fetchMlbNewsFeed().then((result) => {
@@ -725,31 +735,17 @@ async function fetchTeamNewsPayload(teamId = teamNewsState.activeTeamId) {
         return TeamNews.normalizeNewsPayload(JSON.parse(result.json), { teamId });
       })
     : null;
-  const attempts = directAttempt ? [directAttempt, ...staticAttempts] : staticAttempts;
-  let fastResults = [];
-  try {
-    fastResults = await TeamNews.collectFastNewsResults(attempts, 1200);
-  } catch {
-    // The native bridge below is the last fallback when browser routes all fail.
-  }
-  const payloads = fastResults.map((result) => result.value);
-  if (!payloads.length && plugin?.fetchTeamNews) {
+  const remoteAttempts = directAttempt ? [...staticAttempts, directAttempt.then(accept)] : staticAttempts;
+  const results = await Promise.allSettled(remoteAttempts);
+  if (results[0].status === "rejected" && plugin?.fetchTeamNews) {
     try {
       const result = await plugin.fetchTeamNews({ urls: apiUrls });
-      if (result?.json) payloads.push(TeamNews.normalizeNewsPayload(JSON.parse(result.json), { teamId }));
+      if (result?.json) accept(TeamNews.normalizeNewsPayload(JSON.parse(result.json), { teamId }));
     } catch {
       // All native and browser routes are unavailable.
     }
   }
   if (!payloads.length) throw new Error("新闻同步超时或网络不可用");
-  const directResult = directAttempt ? fastResults.find((result) => result.index === 0) : null;
-  if (directResult) {
-    return TeamNews.mergeNewsPayloads(
-      directResult.value,
-      fastResults.filter((result) => result !== directResult).map((result) => result.value)
-    );
-  }
-  return TeamNews.selectFreshestNewsPayload(payloads);
 }
 
 function teamNewsCacheKey(teamId) {
@@ -805,23 +801,30 @@ async function refreshTeamNews(options = {}) {
     elements.refreshTeamNewsBtn.setAttribute("aria-busy", "true");
   }
   try {
-    const payload = await fetchTeamNewsPayload(teamId);
-    feed.items = payload.items;
-    feed.updatedAt = payload.updatedAt;
-    cacheTeamNews(teamId, payload);
-    renderTeamNews();
-    if (isActiveFeed) {
+    await fetchTeamNewsPayload(teamId, (incoming, sources) => {
+      const existing = feed.items.length ? { teamId, items: feed.items, updatedAt: feed.updatedAt } : null;
+      const freshest = TeamNews.selectFreshestNewsPayload([existing, incoming]);
+      if (!freshest?.items.length) return;
+      const payload = TeamNews.mergeNewsPayloads(freshest, [incoming, ...sources, existing]);
+      if (JSON.stringify(payload.items) === JSON.stringify(feed.items) && payload.updatedAt === feed.updatedAt) return;
+      feed.items = payload.items;
+      feed.updatedAt = payload.updatedAt;
+      cacheTeamNews(teamId, payload);
+      renderTeamNews();
+      if (teamNewsState.activeTeamId === teamId) scrollToPendingTeamNews();
+    });
+    if (teamNewsState.activeTeamId === teamId && !teamNewsState.pendingId && !teamNewsState.pendingUrl) {
       setTeamNewsStatus("");
       scrollToPendingTeamNews();
     }
   } catch (error) {
     const message = `同步失败：${error.message || "网络不可用"}`;
-    if (isActiveFeed && (!options.silent || !feed.items.length)) {
+    if (teamNewsState.activeTeamId === teamId && (!options.silent || !feed.items.length)) {
       setTeamNewsStatus(message, true);
     }
   } finally {
     feed.loading = false;
-    if (isActiveFeed) {
+    if (teamNewsState.activeTeamId === teamId) {
       elements.refreshTeamNewsBtn.disabled = false;
       elements.refreshTeamNewsBtn.removeAttribute("aria-busy");
     }
@@ -859,6 +862,8 @@ function renderHomeTeamNews(teamId, container) {
 function renderTeamNewsList() {
   const feed = getTeamNewsFeedState();
   const config = getTeamNewsConfig();
+  elements.refreshTeamNewsBtn.disabled = feed.loading;
+  elements.refreshTeamNewsBtn.toggleAttribute("aria-busy", feed.loading);
   elements.teamNewsModalTitle.textContent = `${config?.teamNameEn || "Team"} News`;
   elements.teamNewsModalLogo.src = config?.logoUrl || "";
   elements.teamNewsModalLogo.alt = config?.teamNameEn || "";
@@ -906,6 +911,7 @@ function createTeamNewsCard(item, options = {}) {
   const copy = document.createElement("span");
   copy.className = "team-news-card-copy";
   const title = document.createElement("h4");
+  title.lang = "en";
   title.textContent = localized.title;
   const meta = createTeamNewsMeta(item, "en", "team-news-meta", "span");
   copy.append(title, meta);
@@ -934,7 +940,7 @@ function createTeamNewsMeta(item, language, className, tagName = "span") {
 
 function setTeamNewsLanguage(language, options = {}) {
   if (options.rememberScroll !== false) rememberActiveTeamNewsScrollPosition();
-  const nextLanguage = language === "zh" ? "zh" : "en";
+  const nextLanguage = ["zh", "en"].includes(language) ? language : "both";
   teamNewsState.language = nextLanguage;
   elements.teamNewsLanguageTabs.forEach((tab) => {
     tab.parentElement.dataset.activeLanguage = nextLanguage;
@@ -966,7 +972,7 @@ function activateTeamNews(teamId) {
   teamNewsState.activeArticleId = "";
   teamNewsState.pendingUrl = "";
   teamNewsState.pendingId = "";
-  teamNewsState.language = "en";
+  teamNewsState.language = "both";
   elements.teamNewsArticleModal.hidden = true;
   renderTeamNews();
 }
@@ -978,8 +984,8 @@ function openTeamNewsModal(teamId = teamNewsState.activeTeamId) {
   document.body.classList.add("modal-open");
   renderTeamNewsList();
   elements.teamNewsModalClose.focus();
-  if (!getTeamNewsFeedState().items.length && getTeamNewsApiUrls().length) {
-    refreshTeamNews({ teamId: teamNewsState.activeTeamId });
+  if (Date.now() - getTeamNewsFeedState().lastAttemptAt >= 30000) {
+    refreshTeamNews({ teamId: teamNewsState.activeTeamId, silent: true });
   }
   scrollToPendingTeamNews();
 }
@@ -1074,16 +1080,16 @@ function openTeamNewsArticle(newsId) {
   if (!item) return;
   rememberActiveTeamNewsScrollPosition();
   teamNewsState.activeArticleId = newsId;
-  teamNewsState.language = "en";
+  teamNewsState.language = "both";
   elements.teamNewsArticleModal.hidden = false;
   document.body.classList.add("modal-open");
   // Set the target's remembered position before rendering. This both opens a
   // new article at the top and prevents its saved position being overwritten
   // by the initial DOM rebuild.
   elements.teamNewsArticleContent.scrollTop = teamNewsState.articleScrollPositions.get(
-    activeTeamNewsScrollKey(newsId, "en")
+    activeTeamNewsScrollKey(newsId, "both")
   ) || 0;
-  setTeamNewsLanguage("en", { rememberScroll: false });
+  setTeamNewsLanguage("both", { rememberScroll: false });
   elements.teamNewsArticleBack.focus();
   ensureTeamNewsArticleBody(item);
 }
@@ -1092,13 +1098,13 @@ function closeTeamNewsArticle() {
   rememberActiveTeamNewsScrollPosition();
   elements.teamNewsArticleModal.hidden = true;
   teamNewsState.activeArticleId = "";
-  teamNewsState.language = "en";
+  teamNewsState.language = "both";
   if (elements.teamNewsModal.hidden) document.body.classList.remove("modal-open");
 }
 
 function activeTeamNewsScrollKey(articleId = teamNewsState.activeArticleId, language = teamNewsState.language) {
   return articleId
-    ? `${teamNewsState.activeTeamId}:${articleId}:${language === "zh" ? "zh" : "en"}`
+    ? `${teamNewsState.activeTeamId}:${articleId}:${language}`
     : "";
 }
 
@@ -1123,15 +1129,21 @@ function renderTeamNewsArticle() {
   const item = getTeamNewsFeedState().items.find((candidate) => candidate.id === teamNewsState.activeArticleId);
   if (!item) return;
   const language = teamNewsState.language;
-  const localized = TeamNews.localizeNewsItem(item, language);
-  const bodyKey = `${item.teamId}:${language}:${item.id}`;
-  if (localized.body.length) teamNewsState.articleBodies.set(bodyKey, localized.body);
-  const paragraphs = teamNewsState.articleBodies.get(bodyKey) || [];
+  const english = TeamNews.localizeNewsItem(item, "en");
+  const chinese = TeamNews.normalizeArticleParagraphs(item.bodyZh);
+  const original = english.body.length ? english.body
+    : teamNewsState.articleBodies.get(`${item.teamId}:en:${item.id}`) || [];
+  const useChinese = language === "zh" && chinese.length > 0;
+  const paired = language === "both" && english.body.length > 0 && english.body.length === chinese.length;
+  const paragraphs = useChinese ? chinese : original;
+  const useChineseTitle = language === "zh" && Boolean(item.titleZh);
+  const titleText = useChineseTitle ? item.titleZh : english.title;
   const fragment = document.createDocumentFragment();
 
   const title = document.createElement("h3");
   title.id = "teamNewsArticleTitle";
-  title.textContent = localized.title;
+  title.lang = useChineseTitle ? "zh-CN" : "en";
+  title.textContent = titleText;
   elements.teamNewsArticleTitle = title;
   const meta = createTeamNewsMeta(item, language, "team-news-article-meta", "p");
   fragment.append(title, meta);
@@ -1140,17 +1152,32 @@ function renderTeamNewsArticle() {
   if (imageUrl) {
     const hero = document.createElement("div");
     hero.className = "team-news-article-hero";
-    hero.innerHTML = renderImage(imageUrl, localized.title, { eager: true });
+    hero.innerHTML = renderImage(imageUrl, titleText, { eager: true });
     fragment.append(hero);
   }
 
   const body = document.createElement("div");
   body.className = "team-news-article-body";
   if (paragraphs.length) {
-    paragraphs.forEach((paragraph) => {
+    if (language !== "en" && !useChinese && !paired) {
+      const notice = document.createElement("p");
+      notice.className = "team-news-translation-note";
+      notice.lang = "zh-CN";
+      notice.textContent = "暂未同步逐段译文";
+      body.append(notice);
+    }
+    paragraphs.forEach((paragraph, index) => {
       const element = document.createElement("p");
+      element.lang = useChinese ? "zh-CN" : "en";
       element.textContent = paragraph;
       body.append(element);
+      if (paired) {
+        const translation = document.createElement("p");
+        translation.className = "team-news-paragraph-translation";
+        translation.lang = "zh-CN";
+        translation.textContent = chinese[index];
+        body.append(translation);
+      }
     });
   } else {
     const config = getTeamNewsConfig(item.teamId);
@@ -1158,7 +1185,7 @@ function renderTeamNewsArticle() {
       body,
       language === "en"
         ? `Loading the ${config?.teamNameEn || "team"} article...`
-        : "正在准备中文正文..."
+        : "正在加载正文…"
     );
   }
   fragment.append(body);
@@ -1166,7 +1193,7 @@ function renderTeamNewsArticle() {
   originalLink.className = "secondary-button team-news-original-link";
   originalLink.type = "button";
   originalLink.dataset.url = item.url;
-  originalLink.textContent = language === "zh" ? "打开原文" : "Read original article";
+  originalLink.textContent = language === "en" ? "Read original article" : "打开原文";
   fragment.append(originalLink);
   elements.teamNewsArticleContent.lang = language === "en" ? "en" : "zh-CN";
   elements.teamNewsArticleContent.replaceChildren(fragment);

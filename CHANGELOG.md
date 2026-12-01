@@ -5,10 +5,16 @@
 ## 当前版本状态
 
 - 本机最新已生成 APK：`2.3.9 / versionCode 51`
-- 当前源码版本：`2.3.9 / versionCode 51`
+- 当前源码版本：`2.3.10 / versionCode 52`
 - APK 文件：`releases/sports-calendar-2.3.9-debug.apk`
 - GitHub Release：`https://github.com/Levine-Lai/calendar-app/releases/tag/v2.3.9`
 - App 内检查更新清单已发布 `2.3.9`：旧版打开精简资产列表，新版直接启动 APK 下载。
+
+## 2.3.10（未打包）
+
+- 首页和新闻列表自动同步阿森纳、蓝鸟新闻，内置缓存不再提前结束联网刷新，旧响应不会覆盖新文章。
+- 正文默认逐段英中对照，顶部保留 English 和中文模式，三种模式分别记住阅读位置。
+- 新闻英文标题和正文采用 Times New Roman 字体栈，窄屏标题完整换行。
 
 ## 2.3.9（已发布）
 

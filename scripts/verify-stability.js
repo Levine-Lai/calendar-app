@@ -305,7 +305,7 @@ const checks = [
       && arsenalNewsWorkflow.includes("schedule:")
       && arsenalNewsWorkflow.includes("npm run update:arsenal --prefix firebase/functions")
       && arsenalNewsWorkflow.includes("team-news-updates")
-      && app.includes("collectFastNewsResults")
+      && app.includes("Promise.allSettled(remoteAttempts)")
       && app.includes("schedulePendingTeamNewsRetry")
       && blueJaysNewsWorkflow.includes('DEFER_NEWS_NOTIFICATIONS: "true"')
       && blueJaysNewsWorkflow.includes('NEWS_NOTIFY_ONLY: "true"')

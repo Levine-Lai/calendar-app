@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>体育迷日历</title>
     <style>html,body{margin:0;min-height:100%;background:#fbf4ea;color:#16120f}</style>
-    <link rel="stylesheet" href="public/styles.css?v=2.3.9">
+    <link rel="stylesheet" href="public/styles.css?v=2.3.10">
   </head>
   <body>
     <main class="app-shell">
@@ -73,7 +73,7 @@
         <section class="panel app-update-panel" aria-labelledby="appUpdateTitle">
           <div class="section-title">
             <span id="appUpdateTitle">应用更新</span>
-            <strong class="app-version" id="currentAppVersion">v2.3.9</strong>
+            <strong class="app-version" id="currentAppVersion">v2.3.10</strong>
           </div>
           <p class="app-update-status" id="appUpdateStatus" role="status" aria-live="polite">点击按钮检查是否有新版本</p>
           <ul class="app-update-notes" id="appUpdateNotes" hidden></ul>
@@ -249,9 +249,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
           </button>
           <p class="eyebrow" id="teamNewsArticleSource">MLB.com</p>
-          <div class="team-news-language-tabs" role="tablist" aria-label="文章语言" data-active-language="en">
-            <button class="team-news-language-tab is-active" id="teamNewsArticleEnTab" type="button" role="tab" aria-selected="true" data-language="en">English</button>
-            <button class="team-news-language-tab" id="teamNewsArticleZhTab" type="button" role="tab" aria-selected="false" data-language="zh">中文</button>
+          <div class="team-news-language-tabs" role="tablist" aria-label="文章语言" data-active-language="both">
+            <button class="team-news-language-tab" id="teamNewsArticleEnTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-language="en" lang="en">English</button>
+            <button class="team-news-language-tab is-active" type="button" role="tab" aria-selected="true" data-language="both">双语</button>
+            <button class="team-news-language-tab" id="teamNewsArticleZhTab" type="button" role="tab" aria-selected="false" tabindex="-1" data-language="zh">中文</button>
           </div>
         </header>
         <article class="team-news-article-content" id="teamNewsArticleContent" lang="en">
@@ -260,16 +261,16 @@
       </section>
     </div>
 
-    <script src="public/calendar-core.js?v=2.3.9"></script>
-    <script src="public/score-cache-core.js?v=2.3.9"></script>
-    <script src="public/calendar-storage.js?v=2.3.9"></script>
-    <script src="public/calendar-image-cache.js?v=2.3.9"></script>
-    <script src="public/custom-schedule-core.js?v=2.3.9"></script>
-    <script src="public/custom-schedule-agent-config.js?v=2.3.9"></script>
-    <script src="public/update-config.js?v=2.3.9"></script>
-    <script src="public/app-update.js?v=2.3.9"></script>
-    <script src="public/team-news-config.js?v=2.3.9"></script>
-    <script src="public/team-news-core.js?v=2.3.9"></script>
-    <script src="public/app.js?v=2.3.9"></script>
+    <script src="public/calendar-core.js?v=2.3.10"></script>
+    <script src="public/score-cache-core.js?v=2.3.10"></script>
+    <script src="public/calendar-storage.js?v=2.3.10"></script>
+    <script src="public/calendar-image-cache.js?v=2.3.10"></script>
+    <script src="public/custom-schedule-core.js?v=2.3.10"></script>
+    <script src="public/custom-schedule-agent-config.js?v=2.3.10"></script>
+    <script src="public/update-config.js?v=2.3.10"></script>
+    <script src="public/app-update.js?v=2.3.10"></script>
+    <script src="public/team-news-config.js?v=2.3.10"></script>
+    <script src="public/team-news-core.js?v=2.3.10"></script>
+    <script src="public/app.js?v=2.3.10"></script>
   </body>
 </html>

@@ -1166,7 +1166,7 @@ body.modal-open {
 .team-news-language-tabs {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0;
   width: 100%;
   min-width: 0;
@@ -1185,7 +1185,7 @@ body.modal-open {
   top: 3px;
   bottom: 3px;
   left: 3px;
-  width: calc((100% - 6px) / 2);
+  width: calc((100% - 6px) / 3);
   border-radius: 999px;
   background: #cce9f0;
   box-shadow: 0 1px 4px rgb(22 18 15 / 16%);
@@ -1193,8 +1193,12 @@ body.modal-open {
   transition: transform 240ms cubic-bezier(.22, 1, .36, 1);
 }
 
-.team-news-language-tabs[data-active-language="zh"]::before {
+.team-news-language-tabs[data-active-language="both"]::before {
   transform: translateX(100%);
+}
+
+.team-news-language-tabs[data-active-language="zh"]::before {
+  transform: translateX(200%);
 }
 
 .team-news-language-tab {
@@ -1353,6 +1357,33 @@ body.modal-open {
 
 .team-news-article-body p {
   margin: 0;
+}
+
+.team-news-item h4[lang="en"],
+#teamNewsArticleTitle[lang="en"],
+.team-news-article-body p[lang="en"],
+.team-news-language-tab[lang="en"] {
+  font-family: "Times New Roman", "Liberation Serif", serif;
+}
+
+#teamNewsArticleTitle[lang="en"] {
+  font-size: clamp(21px, 3vw, 29px);
+  overflow-wrap: anywhere;
+}
+
+.team-news-article-body p[lang="en"] {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.team-news-article-body .team-news-paragraph-translation {
+  margin-top: -7px;
+  color: var(--muted);
+}
+
+.team-news-translation-note {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .team-news-card-button {
@@ -2234,12 +2265,9 @@ body.modal-open {
 
   .home-news-list .team-news-item h4,
   .team-news-list .team-news-item h4 {
-    display: -webkit-box;
-    overflow: hidden;
     margin: 0;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    font-size: 16px;
+    overflow-wrap: anywhere;
+    font-size: 15px;
     line-height: 1.3;
   }
 
@@ -2323,7 +2351,7 @@ body.modal-open {
 }
 
 .team-news-article-header .team-news-language-tabs {
-  width: min(280px, 48vw);
+  width: min(280px, 62vw);
 }
 
 .team-news-article-content {
@@ -2510,12 +2538,9 @@ body.modal-open {
 
   .home-news-list .team-news-item h4,
   .team-news-list .team-news-item h4 {
-    display: -webkit-box;
-    overflow: hidden;
     margin: 0;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    font-size: 16px;
+    overflow-wrap: anywhere;
+    font-size: 15px;
     line-height: 1.3;
   }
 
