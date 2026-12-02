@@ -1438,9 +1438,5 @@
       "source": "MLB.com"
     }
   ],
-  "pendingNotificationIds": [
-    "870b680ec3e9d3e45f92938a91edc985f58af3ae701b74b566f91c88e16cd3a6",
-    "11bfd37faa82b01e9d8239163b968d6dbd9c1b3e3b4c873de4e8dd1d6e87a4d3",
-    "c67a2b23bf08a8225a7a1debed21d86ff177b1dfbb7fe38cfcb17dd16ba6e8bb"
-  ]
+  "pendingNotificationIds": []
 }
