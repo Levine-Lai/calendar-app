@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:07:16.510Z",
+  "updatedAt": "2026-12-04T13:53:04.055Z",
   "items": [
     {
       "id": "epl-401878749",
@@ -76,11 +76,11 @@
       "sport": "basketball",
       "espnLeague": "nba",
       "start": "2026-12-04T03:00Z",
-      "status": "0.0 - 2nd",
-      "statusState": "in",
-      "completed": false,
-      "awayScore": "52",
-      "homeScore": "53",
+      "status": "Final",
+      "statusState": "post",
+      "completed": true,
+      "awayScore": "109",
+      "homeScore": "118",
       "awayTeam": "Utah Jazz",
       "homeTeam": "Portland Trail Blazers",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
