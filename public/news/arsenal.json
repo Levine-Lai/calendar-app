@@ -1,12 +1,70 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-05T08:59:43.202Z",
+  "updatedAt": "2026-12-05T17:55:51.916Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "e9e12955b71412943e9e163e09e6b998800a97d9e781d9a6bdf1e262ddcd00e4",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Training gallery: Final touches before Tottenham",
+      "summaryEn": "See how our Gunners have been preparing for the north London derby",
+      "bodyEn": [
+        "The countdown is on to Sunday's north London derby, with Tottenham Hotspur next up in the Premier League. Take a look at how the squad have been preparing for the big occasion in our latest training gallery.",
+        "Our recent record against Spurs makes for encouraging reading. Mikel Arteta's team have avoided defeat in their last eight encounters, winning seven, while our previous five meetings have all ended in victory.",
+        "We head into the weekend sitting four points clear at the summit, although three consecutive league draws mean we'll be eager to return to winning form when we visit our neighbour's.",
+        "Club photographer Stuart Macfarlane was at the Sobha Realty Training Centre to capture the players putting the finishing touches on their preparations ahead of the derby clash:"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/1399df263440-dsc83448t08leqd.webp",
+      "author": "Arsenal FC",
+      "publishedAt": "2026-12-05T16:29:00.000Z",
+      "url": "https://www.arsenal.com/news/training-gallery-final-touches-before-tottenham-aSaf57x5Zk3C",
+      "source": "Arsenal.com",
+      "titleZh": "训练图集：对阵热刺前的最后备战",
+      "summaryZh": "阿森纳正在积极备战即将到来的北伦敦德比。",
+      "bodyZh": [
+        "周日北伦敦德比倒计时已经开始，阿森纳在英格兰足球超级联赛中即将迎来托特纳姆热刺。通过我们最新的训练图集，看看球队是如何为这场重要比赛进行准备的。",
+        "我们近期对阵热刺的战绩令人鼓舞。米克尔·阿尔特塔的球队在最近八次交锋中保持不败，赢下其中七场，并且过去的五次交手全部取胜。",
+        "本周末我们以四分优势领跑积分榜，尽管联赛遭遇三连平，但我们渴望在客场对阵邻居时重回胜利轨道。",
+        "俱乐部摄影师斯图尔特·麦克法兰在索布哈地产训练中心捕捉到了球员们为这场德比大战进行最后备战的精彩瞬间："
+      ],
+      "translationSourceHash": "6bb7b00bb20b846f8489f4a59aeb2ca883c62d4cec937273016244e16c72951b",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-05T17:55:48.240Z"
+    },
+    {
+      "id": "9666c9ceecf47e9a92412a2e4b10f8d875a811b642e8362123bd5665895901f6",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Go inside training ahead of Tottenham trip",
+      "summaryEn": "We face Spurs in the first north London derby of the Premier League season",
+      "bodyEn": [
+        "Our Premier League travels take us across north London to the Tottenham Hotspur Stadium on Sunday afternoon, and you can see how we've been preparing for the derby with Inside Training.",
+        "Despite draws in our last three Premier League games, we take a four-point lead at the top of the league table to the other half of north London, with just one defeat in our 13 games this campaign.",
+        "Mikel Arteta's side have won the last five editions of our biggest derby, going unbeaten in eight, a run we'll look to extend with a big win this weekend.",
+        "Press play on the video at the top of the article to watch our Gunners prepare for the north London derby."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/35ed6f504082-insidetraining1920x1080v3.webp",
+      "author": "Connor Booth",
+      "publishedAt": "2026-12-05T10:36:57.004Z",
+      "url": "https://www.arsenal.com/news/go-inside-training-ahead-of-tottenham-trip-aZRBF9x4yGyW",
+      "source": "Arsenal.com",
+      "titleZh": "直击客场对阵托特纳姆热刺前的训练",
+      "summaryZh": "我们将在本赛季英超首场北伦敦德比中客场对阵热刺。",
+      "bodyZh": [
+        "周日下午，我们的英超征程将带我们跨越北伦敦前往托特纳姆热刺球场，您可以通过“训练直击”了解我们为这场德比做出的备战情况。",
+        "尽管我们在最近三场英超联赛中均取得平局，但我们在本赛季13场比赛中仅负一场，带着四分的领先优势前往北伦敦的另一端稳居积分榜首位。",
+        "阿尔特塔的球队已经赢得了最近五场最重要的北伦敦德比，并且在八场比赛中保持不败，我们希望在本周末用一场大胜来延续这一势头。",
+        "点击文章顶部的视频播放按钮，观看我们的枪手备战北伦敦德比。"
+      ],
+      "translationSourceHash": "31f2f86d5f285697dbc0c3996e110a1af2dc1bdf74f8616d78c13f06639a3164",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-05T17:55:51.909Z"
+    },
     {
       "id": "4f54866166daa15e0693e290103c8bda4b69e7d39d94c8618397657904e937a7",
       "teamId": "arsenal",
@@ -541,62 +599,6 @@
       "translationSourceHash": "7e04c56d188a426813c356e33adb59da31d1f3697ece5872b3ea1239ce25b293",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-04T17:55:56.278Z"
-    },
-    {
-      "id": "96dfd72363e54cfb01197da552044f74b34c50a280b022328e8d0e2435b5e6bb",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "U18s highlights: Arsenal 2-1 Cardiff City",
-      "summaryEn": "Goals from Vincent Joseph and Emerson Nwaneri secured an FA Youth Cup win",
-      "bodyEn": [
-        "Our under-18s made a winning start in the FA Youth Cup, battling to a 2-1 victory over Cardiff City on Thursday night.",
-        "We made the perfect start to our Third Round tie, taking a sixth-minute lead when Hakeem Abubakar picked out Vincent Joseph for a tap-in.",
-        "The Bluebirds struck back quickly, but we weren't pegged back for long, as Emerson Nwaneri danced through a crowd of visiting defenders before dispatching the winner with a clinical finish.",
-        "Press play on the video at the top of the article to watch highlights from our cup win at Meadow Park."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/d705b6e5663f-borehamwood-england-vincent-joseph-celebrates-scoring-arsenals-1st-goal-with-my.webp",
-      "author": "Connor Booth",
-      "publishedAt": "2026-12-04T10:32:13.613Z",
-      "url": "https://www.arsenal.com/news/u18s-highlights-arsenal-2-1-cardiff-city-ardmb8j9l0FZ",
-      "source": "Arsenal.com",
-      "titleZh": "U18集锦：阿森纳 2-1 卡迪夫城",
-      "summaryZh": "文森特-约瑟夫和埃默森-恩瓦内里的进球确保了足总青年杯的胜利。",
-      "bodyZh": [
-        "周四晚上，我们的U18梯队在足总青年杯中迎来了开门红，以2-1力克卡迪夫城。",
-        "我们在第三轮比赛中取得了完美开局，比赛仅进行到第六分钟，哈基姆-阿布巴卡尔助攻文森特-约瑟夫轻松推射破门，取得领先。",
-        "蓝鸟军团很快扳平了比分，但我们并没有落后太久，埃默森-恩瓦内里在客队防守人群中闪转腾挪，随后以一脚冷静的射门打入了制胜球。",
-        "点击文章顶部的视频播放按钮，即可收看我们在梅多公园球场取胜的杯赛精彩集锦。"
-      ],
-      "translationSourceHash": "93084e987a70ed400d1e5960997375f0d0d093694f304d5b85f72ec63c6fc9b7",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-04T17:56:21.776Z"
-    },
-    {
-      "id": "599c9cb7650a672e9666580db9d035d170b622a1426772889a2080a2cd5c1bd9",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Watch every Premier League goal and assist by Fabregas",
-      "summaryEn": "A look back at Cesc Fabregas' time at Arsenal and his Premier League goal contributions",
-      "bodyEn": [
-        "Cesc Fabregas played more than 300 times for Arsenal across eight years, netting a host of big goals and providing some memorable assists in that time.",
-        "His highest Premier League tally came in 2009/10, scoring 15 times in 27 matches.",
-        "Watch every strike from Cesc, a Premier League Hall of Famer, from his opener against Blackburn to his final one against Chelsea, as well as every time he laid the ball on a plate for a teammate."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/7c86c523991e-gettyimages-107790061.webp",
-      "author": "Charlie Peat",
-      "publishedAt": "2026-12-04T07:59:00.064Z",
-      "url": "https://www.arsenal.com/news/watch-every-premier-league-goal-and-assist-by-fabregas-aEJhu7d0wugY",
-      "source": "Arsenal.com",
-      "titleZh": "回看法布雷加斯英超生涯的所有进球与助攻",
-      "summaryZh": "回顾法布雷加斯在阿森纳的岁月及其英超进球贡献。",
-      "bodyZh": [
-        "法布雷加斯在效力阿森纳的八年间出场超过300次，期间攻入许多重要进球并送出令人难忘的助攻。",
-        "他在英超单赛季的最佳进球纪录是在2009/10赛季创造的，在27场比赛中打入15球。",
-        "一起观看这位英超名人堂成员的每一记进球——从他对阵布莱克本的处子球到对阵切尔西的最后一球，以及他为队友送出的每一次精妙助攻。"
-      ],
-      "translationSourceHash": "4c96c7fe8de520985c9a99aeae4968b9162e428f09075a0f9b82f220dc1bc448",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-04T17:56:53.704Z"
     },
     {
       "id": "35dde8996ee88865a217bf67a4593439fe825270522dffd30d908fcadb6016cc",
@@ -1209,6 +1211,8 @@
     }
   ],
   "pendingNotificationIds": [
-    "d8f759d2dac6b53f3836c0fe5b86fc37d9f285722d509d88ea2e496b02798e15"
+    "d8f759d2dac6b53f3836c0fe5b86fc37d9f285722d509d88ea2e496b02798e15",
+    "e9e12955b71412943e9e163e09e6b998800a97d9e781d9a6bdf1e262ddcd00e4",
+    "9666c9ceecf47e9a92412a2e4b10f8d875a811b642e8362123bd5665895901f6"
   ]
 }
