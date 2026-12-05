@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:14:50.756Z",
+  "updatedAt": "2026-12-05T12:18:18.898Z",
   "items": [
     {
       "id": "bundesliga-401884718",
@@ -110,11 +110,11 @@
       "sport": "basketball",
       "espnLeague": "nba",
       "start": "2026-12-05T02:30Z",
-      "status": "End of 1st",
-      "statusState": "in",
-      "completed": false,
-      "awayScore": "34",
-      "homeScore": "33",
+      "status": "Final",
+      "statusState": "post",
+      "completed": true,
+      "awayScore": "129",
+      "homeScore": "122",
       "awayTeam": "San Antonio Spurs",
       "homeTeam": "Dallas Mavericks",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
