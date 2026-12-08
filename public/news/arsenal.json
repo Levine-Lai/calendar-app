@@ -1,12 +1,43 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-07T16:19:48.523Z",
+  "updatedAt": "2026-12-08T05:26:09.398Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "972b512ae3055ce3fca1f9d80d7fb89b4eb09281be7df71a9b4a89f3a0852d4c",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Arsenal to play Bradford City in FA Cup third round",
+      "summaryEn": "We will kick off our 2026/27 FA Cup campaign with a tie against the Bantams side at Valley Parade",
+      "bodyEn": [
+        "We will kick off our 2026/27 FA Cup campaign with a third-round tie against Bradford City after the two teams were drawn together tonight.",
+        "Our quest to lift club football's most famous trophy for a record-extending 15th time in our history will begin against the Bantams, with the tie to take place at Valley Parade.",
+        "Third-round ties will take place across the weekend of Saturday, January 9, with the date and kick-off time of our fixture to be announced in due course.",
+        "Unlike in previous years, there are no replays if matches end as a draw, meaning all ties will go to extra-time and, if necessary, a penalty shootout to determine who makes it through to round four.",
+        "​THIRD ROUND DRAW IN FULL"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/e64e486fd9be-fa-cup-draw-169.webp",
+      "author": "Charlie Peat",
+      "publishedAt": "2026-12-07T19:29:53.802Z",
+      "url": "https://www.arsenal.com/news/arsenal-to-play-bradford-city-in-fa-cup-third-round-anL624x6gJcm",
+      "source": "Arsenal.com",
+      "titleZh": "阿森纳将在足总杯第三轮对阵布拉德福德城",
+      "summaryZh": "我们将客场挑战布拉德福德城，开启2026/27赛季足总杯征程。",
+      "bodyZh": [
+        "在今晚的抽签仪式后，两队相遇，我们将通过对阵布拉德福德城的足总杯第三轮比赛开启2026/27赛季的杯赛征程。",
+        "我们对赢得这项俱乐部足球中最著名奖杯的第15次历史性突破（进一步刷新纪录）的追求将从对阵这支绰号为“矮脚鸡”的球队开始，比赛将在山谷球场进行。",
+        "第三轮比赛将于1月9日星期六所在的周末进行，我们这场比赛的具体日期和开球时间将在晚些时候公布。",
+        "与往年不同，如果比赛战平将不再进行重赛，这意味着所有平局都将进入加时赛，如有必要则通过点球大战来决定谁能晋级第四轮。",
+        "足总杯第三轮完整抽签结果"
+      ],
+      "translationSourceHash": "bbc832415088884daddfb344103c7bf277d1dc02a3d57e862502f5d6da7eee10",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-08T05:25:44.619Z"
+    },
     {
       "id": "533b2213e791921bfa7666facb9f01c275f2147cea9ceacbfeb013846b596eff",
       "teamId": "arsenal",
@@ -214,9 +245,28 @@
       "publishedAt": "2026-12-07T09:09:28.381Z",
       "url": "https://www.arsenal.com/news/when-is-the-fa-cup-third-round-draw-aRxUS2o7s2p0",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "足总杯第三轮抽签何时进行？",
+      "summaryZh": "阿森纳足总杯第三轮抽签详情、球号及比赛时间。",
+      "bodyZh": [
+        "阿联酋航空足总杯第三轮抽签即将到来，我们将力争自2020年以来首次夺得该项赛事冠军。",
+        "第二轮比赛中，有20支球队晋级，将与来自英超和英冠的44支球队共同参加抽签。",
+        "上赛季我们在第三轮对阵英冠球队朴茨茅斯，但这次我们会对阵谁呢？以下是你需要了解的所有信息。",
+        "第三轮抽签什么时候进行？",
+        "阿联酋航空足总杯第三轮抽签将于12月7日星期一举行，在此之前将进行本轮的最后一场比赛，由非联赛球队吉斯利主场迎战英乙球队诺茨郡。",
+        "如何观看足总杯第三轮抽签",
+        "有许多方法可以观看足总杯第三轮抽签。如果你在英国，可以收看TNT Sports 1，或者前往TNT Sports的YouTube频道。",
+        "抽签将于晚上6点45分左右开始，将由史蒂夫·麦克马纳曼和欧文·哈格里夫斯主持。",
+        "阿森纳的球号是多少？",
+        "我们在足总杯第三轮抽签中的球号是2号。",
+        "这是一场开放式抽签，意味着我们可能会在主场或客场面对其他63支球队中的任何一支。",
+        "1. 伯恩茅斯 2. 阿森纳 3. 阿斯顿维拉 4. 伯明翰 5. 布莱克本 6. 博尔顿 7. 布伦特福德 8. 布赖顿 9. 布里斯托尔城 10. 伯恩利 11. 卡迪夫城 12. 查尔顿 13. 切尔西 14. 考文垂 15. 水晶宫 16. 德比郡 17. 埃弗顿 18. 富勒姆 19. 赫尔城 20. 伊普斯维奇 21. 利兹联 22. 林肯城 23. 利物浦 24. 曼城 25. 曼联 26. 米德尔斯堡 27. 米尔沃尔 28. 纽卡斯尔联 29. 诺维奇城 30. 诺丁汉森林 31. 朴茨茅斯 32. 普雷斯顿 33. 女王公园巡游者 34. 谢菲尔德联 35. 南安普顿 36.斯托克城 37. 桑德兰 38. 斯旺西 39. 托特纳姆热刺 40. 沃特福德 41. 西布朗维奇 42. 西汉姆联 43. 狼队 44. 雷克瑟姆 45. 切斯特菲尔德 46. 吉斯利/诺茨郡 47. 维冈竞技 48. 埃克塞特城 49. 巴尼特 50. 约克城 51. 克鲁 52. 卢顿 53. 巴罗 54. 曼斯菲尔德 55. 纽波特郡 56. 莱斯特城 57. 莱顿东方 58. 格林斯比镇 59. 什鲁斯伯里 60. 布莱克浦 61. 布拉德福德 62. 罗瑟汉姆 63. 雷丁 64. 米尔顿凯恩斯",
+        "足总杯第三轮将在什么时候举行？",
+        "我们的足总杯第三轮比赛将于2027年1月9/10日的周末进行。",
+        "赛程将在晚些时候确认。"
+      ],
+      "translationSourceHash": "897806006f043e5765b67c297480bad92ac74e4fc203a5dae1dfac1e547b284e",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-08T05:25:53.866Z"
     },
     {
       "id": "a712a84e924959b64c980fd329d44ecfcd25f161e7343a73890760d6f1ff413c",
@@ -251,9 +301,33 @@
       "publishedAt": "2026-12-07T08:00:19.000Z",
       "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
       "source": "The Guardian",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "英超周末联赛赛况十个焦点",
+      "summaryZh": "英超联赛周末战罢，各支球队表现引发广泛关注与讨论。",
+      "bodyZh": [
+        "毛里西奥·波切蒂诺周六在俱乐部训练基地与一名曼联球迷交谈，展现出出色的领导力，试图在100多名抗议者封锁球队大巴并与警方对峙后缓和局势。对此，他表示：“每个人都看到了视频。我们希望按时到达，也为了尊重对手。对于考文垂的等待，我们感到非常抱歉。我是带着尊重去交流的，他们也非常尊重我。”在战胜考文垂之后，本报记者原本想询问主教练，如果支持者计划采取更直接的行动，他会传达什么信息，但未能获得提问机会。在周二对阵RB莱比锡的欧冠赛前新闻发布会上可能会有机会，因为进一步阻止比赛的尝试将使波切蒂诺陷入困境。他理解球迷心中的感受，但肯定无法公开支持这种方式。他将如何回答，将再次展现其外交技巧和管理才能。杰米·杰克逊",
+        "赛事战报：曼联 3-1 考文垂",
+        "在英超联赛中，天才少年大行其道，18岁的卢卡·威廉姆斯-巴内特（Luca Williams-Barnett）算是一名大器晚成的球员。他只比里奥·恩古莫哈小几周，比马克斯·多曼大近15个月。热刺对他的发展一直保持耐心，而那两人分别在利物浦和阿森纳扮演了更重要的角色。效力于一支挣扎中的球队会阻碍许多年轻球员的发展，因此威廉姆斯-巴内特错过了热刺最近几个赛季对他很有利。随着罗伯托·德泽尔比推动热刺迎来回暖，现在他有了一个闪耀的平台。正是他的传球创造了角度，安迪·罗伯逊随后助攻穆罕默德·库杜斯破门；直到最后20分钟体力不支前，他在边路的带球一直是热刺对阿森纳威胁的来源。威廉姆斯-巴内特展现出的锋芒是米克尔·阿尔特塔严密部署所无法预料的。“他踢得就像一名经验丰富的球员，”罗伯逊说道，他在左路给予了很好的支持。约翰·布鲁因",
+        "赛事战报：热刺 1-1 阿森纳",
+        "偶尔你会看到一个前锋，他看起来就是那块料。当埃马纽埃尔·埃梅加在下半场中期接住科尔·帕尔默的直塞球时，他将球冷静打进有一种美妙的必然性。事实证明，他越位了——如果我们完全坦诚的话，当他冲向阿利松时他可能很清楚这一点，这减轻了压力——但这依然是一次巧妙的动作，极其冷静地击败了门将。这位荷兰国脚是一个奇特的人物，身高6英尺5英寸却出奇地优雅；人们常有的那种身高带来的笨拙感在他身上并不存在，也没有肢体末端离大脑太远而无法完全控制的感觉。他打进利物浦的进球是他最近四场比赛中的第四个，虽然可能是一个门前推射，但他对最后一名防守球员位置的敏锐嗅觉确保自己没有越位，这展现了一个精明前锋的大脑。乔纳森·威尔逊",
+        "赛事战报：切尔西 3-0 利物浦",
+        "在布伦特福德，恩佐·马雷斯卡在赛后谈到了他对曼城未能缩小与阿森纳在英超争冠中差距的失望。伊戈尔·蒂亚戈在比赛尾声的扳平进球让曼城对阵这个难缠的对手时未能取胜，这是这场比赛的故事。然而，这是马雷斯卡和他的球员们必须试图生存其中的平行现实。还要持续多久？周日发布的关于100多项违反财务规则指控的958页完整判决书证实，曼城在球场上的挣扎已经沦为一个次要问题。随着等待他们上诉结果的各项制裁迫在眉睫，曼城在英超联赛中变得越来越像一个幽灵般的存在。对手们现在面对的是一家可能在倒计时等待惩罚力度确定的俱乐部。曼城在Gtech社区球场表现得心不在焉、支离破碎，各个部件无法正常衔接，反映出他们目前的处境给本赛季带来的混乱。约翰·布鲁因",
+        "赛事战报：布伦特福德 1-1 曼城",
+        "在英格兰东北部，家庭和友谊往往沿着纽卡斯尔和桑德兰的支持阵营分裂。许多桑德兰球迷生活在纽卡斯尔工作，反之亦然。这使得警方在泰恩-韦尔德比历史上首次实施“泡泡比赛”变得更加让人难以理解。尽管去年三月在圣詹姆斯公园进行的同等比赛中只有三人被捕，但2500名远征桑德兰去看勒里布斯球队1-1取胜的球迷——凭借特雷·休姆上半场的点球——却被要求在当天暂停他们的公民自由。客场球迷能够出席的唯一方法是，他们同意强制性的往返交通系统，乘坐巴士往返于光明球场和泰恩赛德。终场哨响后被扣留在球场30分钟，他们别无选择，只能返回桑德兰的主场。如果像一些客场球迷那样你住在纽卡斯尔以北，这就不仅仅是轻微的不便了。这不是诺森布里亚警方的高光时刻，两家俱乐部的球迷都会同意这种事绝不能重演。路易斯·泰勒",
+        "赛事战报：纽卡斯尔 0-1 桑德兰",
+        "你是悲观主义者还是乐观主义者，将决定你如何看待阿斯顿维拉最近几周的表现。他们在精彩的3-3战平水晶宫的比赛中实现反扑，将维拉在联赛中的不败纪录延长至10场。周六的慢热断送了连续取胜的希望，乌奈·埃梅里的球队在各项赛事最近10场比赛中仅赢了两场。不过毫无疑问，未来是光明的：维拉的三名进球者全部替补登场，年龄都在20岁或以下托马斯·弗兰克在阿利松怒射攻入维拉第一球前两分钟进行的换人调整可能适得其反，但埃梅里的青年近卫军为维拉拼下一分。1月将满18岁的布莱恩·马焦攻入了他在四天内的第二个联赛球，而1月将满19岁的易卜拉欣·姆巴耶则攻入了他在维拉的处子球，几天后他们就将在周二迎来与老东家巴黎圣日耳曼的引人注目的重聚。本·费舍尔",
+        "赛事战报：阿斯顿维拉 3-3 水晶宫",
+        "埃弗顿可能挥霍了一个绝佳的机会，未能取得他们在九场英超联赛中的第三场胜利，并在终场哨响时招致了一阵异口同声的不满，但富勒姆展现出的性格和品质不容忽视。阿尔瓦罗·阿韦洛亚的球队在比赛中有三名球员受伤离场——包括乔什·金在维塔利·米科连科的一次拙劣铲断后受伤。客队两次落后并在持续压力下作战。卡尔文·贝西本赛季的第五张黄牌将是阿韦洛亚在下周末对阵布伦特福德时需要处理的另一个问题。然而他们从未屈服，对每一次挫折都做出了强烈的反应，并展现出了本赛季并不常见的冷酷无情。“我们展现了性格、韧性，并且我们在继续进步，”阿韦洛亚说道，“当我们拥有球权时，我们是一支好得多的球队。”安迪·亨特",
+        "赛事战报：埃弗顿 2-2 富勒姆",
+        "伯恩茅斯在各项赛事中的12场不败纪录在主场被老虎军团终结，卢卡·古尔纳-杜阿斯和穆罕默德·贝卢米分别建功。伯恩茅斯主帅马尔科·罗斯批评了他的球队，但也表示现在不是恐慌的时候。“我们对两个丢球的防守都很糟糕，而且没有进球，”罗斯说道，“我有一种感觉，就算我们再踢两个小时也进不了球。在过去几周我们赢得比赛的时候，我曾说过我们需要保持谦逊并努力工作。现在我们输了，没有任何理由让我感到担忧。”萨拉·兰德尔",
+        "赛事战报：伯恩茅斯 0-2 赫尔城",
+        "多米尼克·卡尔沃特-勒温正在提出一个强有力的论点，即他应被视为英超历史最佳免费签约之一。这名射手在一场糟糕的对阵伊普斯维奇的比赛中发挥了决定性作用，梅开二度帮助利兹联取胜，并将球队送至第五位。“我对他的状态和目前的自信心超级满意，”丹尼尔·法克说道。卡尔沃特-勒温本会因错过更多机会而感到沮丧，但最终在真正关键的时刻交出表现，将他本赛季的进球数提升至八个。他大约在18个月前离开埃弗顿后以自由身加盟埃兰路球场。考虑到足坛普遍缺乏顶级9号球员以及签下他们的昂贵成本，他加盟一支升班马令人惊讶，但他的努力让他们留在了英超，现在他正用犀利的终结能力带领球队在积分榜上进一步攀升。威尔·昂温",
+        "赛事战报：利兹联 2-1 伊普斯维奇",
+        "黑马故事的球迷们原本可能希望布赖顿本赛季能保持争冠势头，但他们出色的开局因进球荒而停滞不前。法比安·许策尔的球队在周六与诺丁汉森林的闷平中再次感到沮丧，此前他们在周中客场0-0战平伯恩茅斯，这意味着他们停留在第四位，未能反超利物浦。他们在城市球场并不缺乏得分机会，但缺乏质量让他们付出了代价。布赖顿创造了16次机会，但只有1次射正。无法破门得分正在成为一个主要问题，他们上一次在英超进球还要追溯到11月8日2-0击败布伦特福德的比赛。SR",
+        "赛事战报：诺丁汉森林 0-0 布赖顿"
+      ],
+      "translationSourceHash": "3d23123de6f58a3984aa9691021e9d65813ca78e65348fabde76e3cc7ad40ffd",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-08T05:26:02.750Z"
     },
     {
       "id": "63c4614270121615a5f2542513a0e2b57135e1fb3b6ee90f5d35ab8dd778ee17",
@@ -358,51 +432,6 @@
       "translationSourceHash": "7ff4dedda60c634ef6d3c670f4fc662260e8fd606e01c678096b16cf32fe3f9f",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-06T22:56:39.724Z"
-    },
-    {
-      "id": "b961a67922c37a13edc36365fce391eca6c10d4804e3f1de492c628e1485133b",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Every word from Arteta's post-Tottenham press conference",
-      "summaryEn": "Find out what the manager had to say to the media after the north London derby",
-      "bodyEn": [
-        "Gabriel's second-half header earned us a share of the spoils at the Tottenham Hotspur Stadium on Sunday, maintaining our four-point gap atop the Premier League.",
-        "We fell behind to Mohammed Kudus' opener in the first 45 minutes, but fought back to extend our unbeaten run in the north London derby against Tottenham.",
-        "Mikel Arteta addressed the media following the result in N17, and you can read the boss' full press conference here...",
-        "on whether or not it was a good point:I certainly wanted the three points and we prepared for that, and looking at the faces of the players, we’re not happy celebrating that point. It’s a really tough place to come, and I said to them that I don’t know what others would do, but I would certainly value the commitment and desire the team show regardless of what happens. We had periods when we were very dominant and lacked threat in certain positions. We mistimed a jump, and they punished us with the quality they have to score a goal.",
-        "We had to react against the atmosphere, playing every three days, and the team did it in an incredible way. We generated three or four big chances, but we were opened up as well a few times, and it could’ve cost us the game. It’s a point - we’re still in a really strong position, and I said to the boys that I really value what we’re doing. We’ve visited here the last five times, won four, and drawn today. I told them I don’t know if I’ll be alive to see a team do what we’ve just done.",
-        "on five consecutive draws:Every game is different, and when you look at games that we’ve won in the past, we’ve won with smaller margins of dominance than we’ve often had with draws, we all know that. I know what others have said about the aspect of what has been missing throughout that period, and it is what it is. Now we have Real Madrid in the Champions League at home. Is there any better way than that to break the cycle, in front of our people, against the team with the biggest name, the most trophies in the game? That’s the task, that’s the opportunity ahead of us, and I want us to go into that with the same enthusiasm, because they deserve it.",
-        "on whether the midfielders brought threat to the opponents:More in the second half than in the first, but it’s something I demand of every player. The full-backs did it, some more than others, we had two full-backs arriving completely free and we didn’t finish the action. But I demand the desire and will, and without question, they play with that.",
-        "on the thought behind substituting Kai Havertz and Martin Odegaard:For two reasons, we were making adjustments to get more presence in the box. Mikel Merino is a master at putting the spells really low inside the box, and Viktor Gyokeres is a threat at any moment with his intelligent runs. He got in twice to do that. With Martin as well, he had an illness but played against Brentford and played again today, and we were bringing Mikel’s energy into the game against the low block. Obviously Gabi scores the goal, Mikel is in and around and takes a lot of attention which creates the space.",
-        "on Kai’s positional play:He moved wide, and there have been times he has scored a goal from that position. I’m not going to judge him on today.",
-        "on whether he wants to see more set-piece success:Yes. The analysis we do is more compared to last year and we’re generating more big chances, yet we have fewer goals from set-pieces than last year. Against Brentford, we could have scored two easily, Gabi closed his eyes and should have scored, and then the one he kicked out of play from inside the six-yard box. Today, it was a really difficult technical action to put it into the back of the net - that shows his quality.",
-        "on whether he is happy with what our forwards are producing:I think we are generating more than last year, that’s for sure. I don’t want to make tweaks to generate less, and they have to feel how much we love what they do, because they are exceptional players.",
-        "on whether there is a positive outlook on recent results:For now, positivity, because they need to understand how exceptional they are, and the value of what they put in every single match. It’s been a really tough schedule, and we have an amazing opportunity on Wednesday. I look back to August, and since then we’ve lost just one game - tell me another team in Europe who has done that. That is what I value in the team - I just said to all the staff that I believe what everyone is doing here is very difficult."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/5bc4f450f817-arsenals-spanish-manager-mikel-arteta-reacts-during-the-english-premier-league.webp",
-      "author": "Arsenal Media",
-      "publishedAt": "2026-12-06T20:07:36.541Z",
-      "url": "https://www.arsenal.com/news/every-word-from-artetas-post-tottenham-press-conference-ayUxH6K0G0KQ",
-      "source": "Arsenal.com",
-      "titleZh": "阿尔特塔赛后新闻发布会全记录",
-      "summaryZh": "阿尔特塔在北伦敦德比后接受采访，谈及比赛结果、球队表现及欧冠展望。",
-      "bodyZh": [
-        "加布里埃尔在下半场的头球破门帮助我们在周日的托特纳姆热刺球场带走一场平局，并在英超积分榜首保持了四分的领先优势。",
-        "我们在前45分钟被穆罕默德·库杜斯的进球取得领先，但随后奋起直追，延续了我们在北伦敦德比对阵热刺的不败纪录。",
-        "米克尔·阿尔特塔在N17的比赛结束后接受了媒体采访，你可以在这里阅读主帅的完整新闻发布会内容……",
-        "关于这是否是一个好的积分：我当然想要三分，我们也为此做好了准备，看著球员们的脸，我们并不满足于庆祝这分。这是一个非常难打客场的地方，我告诉他们，我不知道别人会怎么做，但我肯定会看重球队无论发生什么都展现出的承诺和渴望。我们在某些时段占据绝对优势，但在某些位置缺乏威胁。我们有一次起跳时机不对，他们利用实力惩罚了我们并取得了进球。",
-        "我们需要应对现场的气氛以及每三天一场的比赛，而球队以一种不可思议的方式做到了这一点。我们创造了三到四个绝佳机会，但防守端也数次被对方撕开，这本可能让我们输掉比赛。这是一个积分——我们仍然处于非常有利的位置，我告诉小伙子们，我非常珍视我们正在做的事情。我们过去五次造访这里，赢了四场，今天平了。我告诉他们，我不知道自己是否有生之年还能看到一支球队做到我们刚刚做到的事情。",
-        "关于五连平：每场比赛都不同，当你回看过去我们赢下的比赛时，我们取胜时的统治力优势其实比我们经常战平的比赛还要小，我们都知道这一点。我知道其他人对这段时间缺少了什么的看法，但事实就是如此。现在我们在欧冠主场对阵皇家马德里。还有什么比这更好的方式来打破这个循环呢？在我们的球迷面前，对阵名字最大、赢得奖杯最多的球队？这就是任务，这就是摆在我们面前的机遇，我希望我们能以同样的饱满热情投入其中，因为他们配得上。",
-        "关于中场球员是否给对手制造了威胁：下半场比上半场多，但这是我对每个球员的要求。边后卫做到了这一点，有些比其他人做得更多，我们有两个边后卫完全无人盯防地插上，但我们没有完成射门。但我要求的是渴望和意志，毫无疑问，他们带着这种状态在踢球。",
-        "关于换下凯·哈弗茨和马丁·厄德高的想法：出于两个原因，我们正在进行调整以增加禁区内的存在感。米克尔·梅里诺是精妙控制禁区内低平球的大师，维克托·哲凯赖什凭借其聪明的跑动随时能构成威胁。他两次通过这种方式切入。关于马丁，他之前生病了，但踢了布伦特福德的比赛，今天又首发了，我们把米克尔的活力带入到对阵低位防守的比赛中。显然加比打进了进球，米克尔在周围活动并吸引了大量注意力，从而创造了空间。",
-        "关于凯的跑位：他拉到了边路，而且他过去曾从那个位置取得过进球。我不会仅凭今天来评判他。",
-        "关于是否希望看到更多定位球得分：是的。我们所做的分析更多是与去年相比，我们创造了更多的绝佳机会，然而我们的定位球进球数却比去年少。对阵布伦特福德时，我们本可以轻松打进两个，加比闭着眼睛也该罚进的，然后还有他在小禁区内将球踢出界的那一次。今天，把球送入网窝是一个技术难度极高的动作——这展现了他的质量。",
-        "关于他对前锋们的表现是否满意：我认为我们创造的机会比去年多，这是肯定的。我不想通过调整来减少机会，他们必须感受到我们有多么喜爱他们所做的事，因为他们是杰出的球员。",
-        "关于对最近的战绩是否持积极态度：目前来看是积极的，因为他们需要明白自己是多么杰出，以及他们在每场比赛中付出的价值。赛程非常艰难，我们在周三迎来了一个绝佳的机遇。我回想八月，从那以后我们只输了一场比赛——告诉我欧洲还有哪支球队做到过这一点。这就是我对球队的价值所在——我刚对所有工作人员说过，我相信大家在这里所做的一切都非常艰难。"
-      ],
-      "translationSourceHash": "71ffa1f09ee18274d372e464c903c488d1a161fe3fe51f1e08fda7e50caf0331",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-06T22:56:44.501Z"
     },
     {
       "id": "7dd48e0f298355908f96adbe244b08b1818274d61f13c1bb1af5bed0df2869b6",
@@ -800,14 +829,22 @@
       "publishedAt": "2026-08-27T16:02:00.000Z",
       "url": "https://www.arsenal.com/news/watch-our-greatest-goals-against-la-liga-teams-a3FVr1v3UOHD",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "观看我们对阵西甲球队的最佳进球",
+      "summaryZh": "重温对阵西甲球队的经典进球，包括赖斯、萨卡和亨利。",
+      "bodyZh": [
+        "从蒂埃里·亨利的单骑闯关到德克兰·赖斯的任意球大师级表演，多年来我们在对阵西甲对手时打入了许多精彩绝伦的进球。",
+        "我们欣赏攻破西甲球队球门的精彩进球已经超过20年，随着我们备战2026/27赛季欧冠对阵皇家马德里和皇家贝蒂斯的比赛，我们为您精选了一些最精彩的进球以供回味。",
+        "现在点击播放上面的视频，欣赏众多精彩进球！"
+      ],
+      "translationSourceHash": "e8ae0dfc80ce404954d4da3e998fe998b5e6c2511be1c1e2bae710b00ab6ef35",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-08T05:26:09.398Z"
     }
   ],
   "pendingNotificationIds": [
     "36affbea8901c74103ea17106d53d772743cede268277ea815e71905d26b90ba",
     "a712a84e924959b64c980fd329d44ecfcd25f161e7343a73890760d6f1ff413c",
-    "3944a883eac7c7bcde5987aee8f1cd3fedc49869bd49fae011144b20638e059e"
+    "3944a883eac7c7bcde5987aee8f1cd3fedc49869bd49fae011144b20638e059e",
+    "972b512ae3055ce3fca1f9d80d7fb89b4eb09281be7df71a9b4a89f3a0852d4c"
   ]
 }
