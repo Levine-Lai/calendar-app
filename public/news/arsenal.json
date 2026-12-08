@@ -841,10 +841,5 @@
       "translatedAt": "2026-12-08T05:26:09.398Z"
     }
   ],
-  "pendingNotificationIds": [
-    "36affbea8901c74103ea17106d53d772743cede268277ea815e71905d26b90ba",
-    "a712a84e924959b64c980fd329d44ecfcd25f161e7343a73890760d6f1ff413c",
-    "3944a883eac7c7bcde5987aee8f1cd3fedc49869bd49fae011144b20638e059e",
-    "972b512ae3055ce3fca1f9d80d7fb89b4eb09281be7df71a9b4a89f3a0852d4c"
-  ]
+  "pendingNotificationIds": []
 }
