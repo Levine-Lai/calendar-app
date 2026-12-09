@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>体育迷日历</title>
     <style>html,body{margin:0;min-height:100%;background:#fbf4ea;color:#16120f}</style>
-    <link rel="stylesheet" href="public/styles.css?v=2.3.11.2">
+    <link rel="stylesheet" href="public/styles.css?v=2.3.11.3">
   </head>
   <body>
     <main class="app-shell">
@@ -116,27 +116,17 @@
         <section id="calendarView" class="calendar-view"></section>
         <div class="home-news-column">
           <section class="home-news-section" aria-labelledby="homeNewsTitle">
-            <header class="home-news-header">
-              <div class="team-news-heading">
-                <img src="public/assets/teams/toronto-blue-jays.png" alt="" width="48" height="48">
-                <div>
-                  <p class="eyebrow">MLB · Toronto Blue Jays</p>
-                  <h2 id="homeNewsTitle">Latest News</h2>
-                </div>
-              </div>
+            <header class="home-news-header team-news-heading">
+              <img src="public/assets/teams/toronto-blue-jays.png" alt="" width="48" height="48">
+              <h2 class="eyebrow" id="homeNewsTitle">MLB · Toronto Blue Jays</h2>
             </header>
             <div class="home-news-list" id="homeNewsList"></div>
             <button class="secondary-button home-news-more" id="openTeamNewsBtn" type="button">查看更多</button>
           </section>
           <section class="home-news-section home-arsenal-news-section" aria-labelledby="homeArsenalNewsTitle">
-            <header class="home-news-header">
-              <div class="team-news-heading">
-                <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" alt="" width="48" height="48">
-                <div>
-                  <p class="eyebrow">PREMIER LEAGUE · Arsenal</p>
-                  <h2 id="homeArsenalNewsTitle">Latest News</h2>
-                </div>
-              </div>
+            <header class="home-news-header team-news-heading">
+              <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" alt="" width="48" height="48">
+              <h2 class="eyebrow" id="homeArsenalNewsTitle">PREMIER LEAGUE · Arsenal</h2>
             </header>
             <div class="home-news-list" id="homeArsenalNewsList"></div>
             <button class="secondary-button home-news-more" id="openArsenalNewsBtn" type="button">查看更多</button>
