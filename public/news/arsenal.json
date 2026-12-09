@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-09T07:45:25.154Z",
+  "updatedAt": "2026-12-09T07:58:54.157Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -88,68 +88,6 @@
       "translationSourceHash": "bba582e6e54ebf9ae2f5293b62d5ce21ce4846dd8e8edf1963746ffe41fba01f",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-09T02:38:18.721Z"
-    },
-    {
-      "id": "d381d54cc7eea77ea454d1f0c2a3f152d4019bd464364a1c5d635d3aab4daf68",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Behind the scenes as Declan Rice signs new deal",
-      "summaryEn": "Take a look at our behind-the-scenes footage from Declan Rice's contract extension.",
-      "bodyEn": [
-        "Declan Rice is here to stay after committing his long-term future to the club - but what does a contract signing day look like?",
-        "Well you're in luck, as we take you behind the scenes for an exclusive look at what went down when Dec put pen to paper.",
-        "Things kicked off at the Sobha Realty Training Centre, where Rice was joined by Mikel Arteta and Andrea Berta to sign his new contract.",
-        "Our cameras followed Dec closely as he journeyed to Emirates Stadium, where he continued the filming of his contract reveal video.",
-        "After a few shots in the dressing room and on the pitch, Rice met up with comedian Romesh Ranganathan, who quizzed the England international on his journey at Arsenal to date.",
-        "Want to see what went down? Press play on the video below now to get all the best moments from behind the scenes!"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/c90689c884fe-london-coln-england-arsenals-declan-rice-at-emirates-stadium-after-signing-a-ne.webp",
-      "author": "Charlie Peat",
-      "publishedAt": "2026-12-08T16:59:00.000Z",
-      "url": "https://www.arsenal.com/news/behind-the-scenes-as-declan-rice-signs-new-deal-a0OcF8W7YY4T",
-      "source": "Arsenal.com",
-      "titleZh": "德克兰·赖斯签署新合同幕后花絮",
-      "summaryZh": "独家带您回顾德克兰·赖斯续约背后的精彩瞬间。",
-      "bodyZh": [
-        "在德克兰·赖斯将自己的长期未来交托给俱乐部后，他将继续效力阿森纳，但签约日究竟是怎样的场景？",
-        "现在你有福了，我们将带你幕后独家探秘当Dec落笔签约时发生的一切。",
-        "活动在索巴地产训练中心拉开帷幕，赖斯与米克尔·阿尔特塔和安德烈·贝尔塔一同签署了新合同。",
-        "我们的镜头全程紧随Dec前往酋长球场，他在那里继续拍摄了他的合同官宣视频。",
-        "在更衣室和球场拍摄了几组镜头后，赖斯与喜剧演员罗梅什·兰加纳坦会面，后者就这位英格兰国脚至今在阿森纳的历程进行了提问。",
-        "想看看发生了什么吗？现在点击下方视频，观看所有最精彩的幕后花絮！"
-      ],
-      "translationSourceHash": "53db3f36cd53937091ce9a9c348f775372f443c8cb8c895e29c0600d325ea67c",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-08T17:11:14.780Z"
-    },
-    {
-      "id": "0200fc3bf75ca9b035708c370ef59895ed9e05d36acbc4b774ca0c03421b0230",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "The best training images ahead of Real Madrid showdown",
-      "summaryEn": "Find out how we've been preparing to host the 15-time European Champions",
-      "bodyEn": [
-        "​We host Real Madrid in our final Champions League game of 2026, and you can see how we've been preparing for a huge European night at Emirates Stadium with our latest training gallery.",
-        "A draw with Borussia Dortmund last time out leaves us seventh in the league phase table, inside the top eight by one point, and four behind a Madrid side who have won all five Champions League games this season.",
-        "Our last meetings with Los Blancos provided two of the most memorable European nights in our history as we first beat the Spanish side 3-0 at Emirates Stadium, before Gabriel Martinelli snatched a late winner at the Bernabeu to extend our unbeaten run against the record winners.",
-        "Swipe through the gallery below, captured by club photographer Stuart MacFarlane, to see the best of our Gunners' preparations for the tie:"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/691bf498cb51-cover.webp",
-      "author": "Arsenal Media",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "url": "https://www.arsenal.com/news/the-best-training-images-ahead-of-real-madrid-showdown-attzD1m0JL4P",
-      "source": "Arsenal.com",
-      "titleZh": "对阵皇家马德里前的最佳训练图集",
-      "summaryZh": "查看我们为迎战15次欧冠冠军所做出的备战情况。",
-      "bodyZh": [
-        "我们将迎来2026年最后一场欧冠比赛，对手是皇家马德里，通过我们的最新训练图集，你可以看到我们是如何为酋长球场的一个重大欧冠之夜做准备的。",
-        "上一场与多特蒙德战平后，我们在联赛阶段积分榜上排名第七，领先第八名一分，落后本赛季五场欧冠全胜的皇马四分。",
-        "我们与这家白衣军团的上次交锋奉献了我们队史上两个最难忘的欧冠之夜，当时我们先是在酋长球场3-0击败了这支西班牙球队，随后加布里埃尔·马丁内利在伯纳乌球场攻入绝杀进球，延续了我们对阵这支纪录保持者时的不败战绩。",
-        "滑动浏览下方由俱乐部摄影师斯图尔特·麦克法兰拍摄的图集，欣赏枪手们为这场比赛所做的最佳备战："
-      ],
-      "translationSourceHash": "7447ee4864720bd91cfc74691362d0bedb0244f283ef02afd3736bc1d8545b01",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-08T17:13:26.271Z"
     },
     {
       "id": "42e6fb3ac43774cfa774206a36a980ebab2a0a8d73a2efa072458d3ddf6ded8c",
@@ -409,35 +347,6 @@
       "translatedAt": "2026-12-09T07:44:59.207Z"
     },
     {
-      "id": "3afa301952d5adffb5679c8a10720a28ed964698be10c240f97709957dcddbfc",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "The best photos from Declan Rice's contract signing",
-      "summaryEn": "Take a look at the best photos from Declan Rice's contract signing!",
-      "bodyEn": [
-        "Declan Rice was a busy man on his contract signing day, and you can see what our number 41 got up to with our gallery special!",
-        "After putting pen to paper up at the Sobha Realty Training Centre, Rice headed down to Emirates Stadium for a very special interview with comedian and lifelong Gunner, Romest Ranganathan!",
-        "Swipe through our gallery below to find your favourite from a very special day for Declan!",
-        "Secure your Rice 41 shirt with our free name and number deal now"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/89600d9173b7-dsc5010eh52cxw8.webp",
-      "author": "Charlie Peat",
-      "publishedAt": "2026-12-08T10:00:28.386Z",
-      "url": "https://www.arsenal.com/news/the-best-photos-from-declan-rices-contract-signing-aOLku5p9bHCH",
-      "source": "Arsenal.com",
-      "titleZh": "德克兰·赖斯签约时的精彩照片",
-      "summaryZh": "一起来看德克兰·赖斯签约当天的精彩照片！",
-      "bodyZh": [
-        "在签约当天，德克兰·赖斯度过了忙碌的一天，您可以通过我们的图集特别篇来看看我们身穿41号球衣的球员都做了什么！",
-        "在索巴地产训练中心完成签约后，赖斯前往酋长球场，接受了喜剧演员兼死忠枪迷Romest Ranganathan的特别采访！",
-        "浏览下方的图集，寻找你最喜欢的德克兰这一特殊日子的照片！",
-        "现在购买赖斯41号球衣即可享受免费印名和印号优惠"
-      ],
-      "translationSourceHash": "0c98daa837b3bcef29f135e6b98ab6da159b852006630326400cb5e4b7408621",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-08T17:15:28.524Z"
-    },
-    {
       "id": "8040e79b673d7906f27dc9eadb54cef776cf190b05c1c42b3b1243a5fe94e9c5",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -527,62 +436,6 @@
       "translationSourceHash": "f4b469e208092d6f95c841933aa3abffb5fd5ab44ea820013569306ad1afd43c",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-09T02:38:46.949Z"
-    },
-    {
-      "id": "6b728396219f6d5ca0c0228305106425d8f010bbd7bcce51fa3300c3bc1b0594",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Watch Declan Rice's contract signing video!",
-      "summaryEn": "Watch how we announced Declan Rice's new contract!",
-      "bodyEn": [
-        "He's not done.",
-        "Declan Rice has committed to a new contract, keeping him in north London, a place he's called home since 2023.",
-        "Watch our very special announcement video of our England international signing his new deal below!",
-        "Secure your Rice 41 shirt with our free name and number deal now"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/a65aad9e2cea-dsc5197omx0m3mb.webp",
-      "author": "Arsenal FC",
-      "publishedAt": "2026-12-08T09:59:00.000Z",
-      "url": "https://www.arsenal.com/news/watch-declan-rices-contract-signing-video-aZXOx1N49Gpt",
-      "source": "Arsenal.com",
-      "titleZh": "观看德克兰·赖斯的续约视频！",
-      "summaryZh": "观看我们宣布德克兰·赖斯签下新合同的盛况！",
-      "bodyZh": [
-        "他还没有结束。",
-        "德克兰·赖斯已承诺签下一份新合同，继续留在北伦敦，这里是他自2023年以来一直称之为家的地方。",
-        "点击下方观看这位英格兰国脚签署新合同的特别宣布视频！",
-        "现在购买赖斯41号球衣即可享受免费印名和号码的优惠"
-      ],
-      "translationSourceHash": "795a7012e690350259f4558dfcc91d64faa41be5a6772951851f046602094ae7",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-08T17:16:20.310Z"
-    },
-    {
-      "id": "3944a883eac7c7bcde5987aee8f1cd3fedc49869bd49fae011144b20638e059e",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Watch our greatest goals against La Liga teams",
-      "summaryEn": "Relive some classic strikes against teams from La Liga, including Declan Rice, Bukayo Saka and Thierry Henry.",
-      "bodyEn": [
-        "From Thierry Henry's solo strike to Declan Rice's free-kick masterclass, we've netted a host of stunning strikes against La Liga opposition over the years.",
-        "We've been enjoying netbusters against Spanish sides for over 20 years, and as we gear up to face Real Madrid and Real Betis in the Champions League in 2026/27, we've put together some of the very best for you to savour.",
-        "Press play on the video below now to enjoy a host of strikes!"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/265f185bc3a8-declan-rice-v-real-madrid-2025.webp",
-      "author": "Arsenal FC",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "url": "https://www.arsenal.com/news/watch-our-greatest-goals-against-la-liga-teams-a3FVr1v3UOHD",
-      "source": "Arsenal.com",
-      "titleZh": "观看我们对阵西甲球队的最佳进球",
-      "summaryZh": "重温对阵西甲球队的经典进球，包括赖斯、萨卡和亨利的精彩破门。",
-      "bodyZh": [
-        "从蒂埃里·亨利的个人单骑闯关到德克兰·赖斯的任意球大师级表演，多年来我们在对阵西甲对手时打入了许多精彩的进球。",
-        "二十多年来，我们一直在对阵西班牙球队时奉献精彩破门，随着我们为2026/27赛季欧冠对阵皇家马德里和皇家贝蒂斯做准备，我们为您精选了一些最精彩的进球以供回味。",
-        "立即点击下方视频播放按钮，欣赏众多精彩进球！"
-      ],
-      "translationSourceHash": "d9e90acd8f8973f26617a4ae34bd5bd5458cb1a94578f199988a07a63c15d17e",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-08T17:16:40.604Z"
     },
     {
       "id": "82ee856df7bf10d5100ff798e04d6ec98a227378f3d51447e9f114429bde59b9",
