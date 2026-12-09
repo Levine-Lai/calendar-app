@@ -1108,9 +1108,5 @@
       "translatedAt": "2026-12-07T04:13:45.544Z"
     }
   ],
-  "pendingNotificationIds": [
-    "82ee856df7bf10d5100ff798e04d6ec98a227378f3d51447e9f114429bde59b9",
-    "e3e02800ecffbdf13e5a28c91752f0a5bcf09277c649cdf9421aafd5c2c2363b",
-    "3498e18a5017a4fb36138e1045613711fea8d3600eb449b9d88e28244936aefc"
-  ]
+  "pendingNotificationIds": []
 }
