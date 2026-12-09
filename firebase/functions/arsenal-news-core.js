@@ -270,6 +270,29 @@ function extractGuardianArticleParagraphs($, schema = {}) {
   return normalizeArticleParagraphs(schemaBody);
 }
 
+function guardianArticleImage($, fallback) {
+  const picture = $("#maincontent figure picture").first();
+  const original = normalizeGuardianImageUrl(picture.find("img").attr("src"));
+  if (!original) return fallback;
+  const imagePath = new URL(original).pathname;
+  const candidates = [original];
+  picture.find("source, img").each((_, element) => {
+    for (const match of ($(element).attr("srcset") || "").matchAll(/https:\/\/[^\s]+/g)) {
+      const candidate = normalizeGuardianImageUrl(match[0].replace(/,$/, ""));
+      if (candidate && new URL(candidate).pathname === imagePath) candidates.push(candidate);
+    }
+  });
+  const width = (value) => {
+    const params = new URL(value).searchParams;
+    return Number(params.get("width") || 0) * Number(params.get("dpr") || 1);
+  };
+  const suitable = candidates.filter((candidate) => width(candidate) >= 1200);
+  suitable.sort((a, b) => width(a) - width(b));
+  if (suitable.length) return suitable[0];
+  candidates.sort((a, b) => width(b) - width(a));
+  return candidates[0];
+}
+
 function parseGuardianArticle(html, feedItem = {}) {
   const source = String(html || "");
   if (!source || Buffer.byteLength(source, "utf8") > 3 * 1024 * 1024) return feedItem;
@@ -286,6 +309,7 @@ function parseGuardianArticle(html, feedItem = {}) {
   if (!paragraphs.length) return feedItem;
   return {
     ...feedItem,
+    imageUrl: guardianArticleImage($, feedItem.imageUrl),
     bodyEn: paragraphs
   };
 }

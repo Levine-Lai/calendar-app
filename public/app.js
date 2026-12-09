@@ -340,6 +340,7 @@ const elements = {
   teamNewsArticleModal: document.querySelector("#teamNewsArticleModal"),
   teamNewsArticleBack: document.querySelector("#teamNewsArticleBack"),
   teamNewsArticleContent: document.querySelector("#teamNewsArticleContent"),
+  teamNewsArticleScroll: document.querySelector("#teamNewsArticleScroll"),
   teamNewsArticleTitle: document.querySelector("#teamNewsArticleTitle"),
   teamNewsArticleSource: document.querySelector("#teamNewsArticleSource"),
   teamNewsLanguageTabs: Array.from(document.querySelectorAll(".team-news-language-tab")),
@@ -1087,7 +1088,7 @@ function openTeamNewsArticle(newsId) {
   // Set the target's remembered position before rendering. This both opens a
   // new article at the top and prevents its saved position being overwritten
   // by the initial DOM rebuild.
-  elements.teamNewsArticleContent.scrollTop = teamNewsState.articleScrollPositions.get(
+  elements.teamNewsArticleScroll.scrollTop = teamNewsState.articleScrollPositions.get(
     activeTeamNewsScrollKey(newsId, "both")
   ) || 0;
   setTeamNewsLanguage("both", { rememberScroll: false });
@@ -1111,8 +1112,8 @@ function activeTeamNewsScrollKey(articleId = teamNewsState.activeArticleId, lang
 
 function rememberActiveTeamNewsScrollPosition() {
   const key = activeTeamNewsScrollKey();
-  if (!key || !elements.teamNewsArticleContent) return;
-  teamNewsState.articleScrollPositions.set(key, Math.max(0, elements.teamNewsArticleContent.scrollTop));
+  if (!key) return;
+  teamNewsState.articleScrollPositions.set(key, Math.max(0, elements.teamNewsArticleScroll.scrollTop));
 }
 
 function restoreActiveTeamNewsScrollPosition() {
@@ -1122,7 +1123,7 @@ function restoreActiveTeamNewsScrollPosition() {
   const position = teamNewsState.articleScrollPositions.get(key) || 0;
   window.requestAnimationFrame(() => {
     if (teamNewsState.activeArticleId !== articleId || teamNewsState.language !== language) return;
-    elements.teamNewsArticleContent.scrollTop = position;
+    elements.teamNewsArticleScroll.scrollTop = position;
   });
 }
 
@@ -1146,6 +1147,7 @@ function renderTeamNewsArticle() {
   title.lang = useChineseTitle ? "zh-CN" : "en";
   title.textContent = titleText;
   elements.teamNewsArticleTitle = title;
+  elements.teamNewsArticleSource.textContent = item.source || getTeamNewsConfig(item.teamId)?.sourceLabel || "News";
   const meta = createTeamNewsMeta(item, language, "team-news-article-meta", "p");
   fragment.append(title, meta);
 
@@ -1153,7 +1155,14 @@ function renderTeamNewsArticle() {
   if (imageUrl) {
     const hero = document.createElement("div");
     hero.className = "team-news-article-hero";
-    hero.innerHTML = renderImage(imageUrl, titleText, { eager: true });
+    const image = document.createElement("img");
+    image.alt = titleText;
+    image.fetchPriority = "high";
+    image.decoding = "async";
+    image.referrerPolicy = "no-referrer";
+    image.addEventListener("error", () => { hero.hidden = true; }, { once: true });
+    image.src = imageUrl;
+    hero.append(image);
     fragment.append(hero);
   }
 

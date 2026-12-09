@@ -102,11 +102,17 @@ test("Guardian article parser replaces the RSS excerpt with complete body paragr
   };
   const item = parseGuardianArticle(`<!doctype html><html><head>
     <link rel="canonical" href="${feedItem.url}">
-  </head><body><main id="maincontent"><article><div data-gu-name="body">
+  </head><body><main id="maincontent"><article>
+    <figure><picture>
+      <source srcset="https://i.guim.co.uk/img/story.jpg?width=620&amp;dpr=2">
+      <img src="https://i.guim.co.uk/img/story.jpg?width=465">
+    </picture></figure>
+    <div data-gu-name="body">
     <p>Complete Guardian paragraph one.</p>
     <p>Complete Guardian paragraph two.</p>
   </div></article></main></body></html>`, feedItem);
   assert.deepEqual(item.bodyEn, ["Complete Guardian paragraph one.", "Complete Guardian paragraph two."]);
+  assert.equal(item.imageUrl, "https://i.guim.co.uk/img/story.jpg?width=620&dpr=2");
 });
 
 test("Guardian Arsenal RSS produces free-source cards with images", () => {
