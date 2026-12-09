@@ -1401,24 +1401,12 @@ body.modal-open {
 }
 
 .team-news-item h4[lang="en"],
-#teamNewsArticleTitle[lang="en"],
-.team-news-article-body p[lang="en"],
 .team-news-language-tab[lang="en"] {
   font-family: "Times New Roman", "Liberation Serif", serif;
 }
 
-#teamNewsArticleTitle[lang="en"] {
-  font-size: clamp(21px, 3vw, 29px);
-  overflow-wrap: anywhere;
-}
-
-.team-news-article-body p[lang="en"] {
-  font-size: 15px;
-  font-weight: 400;
-}
-
 .team-news-article-body .team-news-paragraph-translation {
-  margin-top: -7px;
+  margin-top: -10px;
   color: var(--muted);
 }
 
@@ -2375,10 +2363,13 @@ body.modal-open {
 
 .team-news-article-overlay {
   z-index: 60;
+  --reading-surface: #fdfcfb;
+  background: var(--reading-surface);
 }
 
 .day-modal.team-news-article-page {
   grid-template-rows: auto minmax(0, 1fr);
+  background: var(--reading-surface);
 }
 
 .team-news-article-header {
@@ -2388,7 +2379,7 @@ body.modal-open {
   max-width: 760px;
   margin-inline: auto;
   border-bottom: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
-  background: var(--paper);
+  background: var(--reading-surface);
 }
 
 .team-news-article-header .eyebrow {
@@ -2408,13 +2399,16 @@ body.modal-open {
 .team-news-article-content {
   width: min(760px, 100%);
   margin: 0 auto;
-  padding: clamp(22px, 4vw, 48px) max(18px, env(safe-area-inset-left)) calc(48px + env(safe-area-inset-bottom));
+  padding: 14px max(18px, env(safe-area-inset-left)) calc(48px + env(safe-area-inset-bottom));
 }
 
 .team-news-article-content > h3 {
   margin: 0 0 10px;
-  font-size: clamp(28px, 5vw, 46px);
-  line-height: 1.1;
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  font-size: clamp(23px, 3vw, 34px);
+  font-weight: 750;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
 }
 
 .team-news-article-hero {
@@ -2449,8 +2443,9 @@ body.modal-open {
   margin-top: 24px;
   padding: 0;
   border: 0;
-  gap: 18px;
-  font-size: 16px;
+  gap: 22px;
+  font-family: "Times New Roman", "Liberation Serif", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  font-size: 19px;
   font-weight: 400;
   line-height: 1.75;
 }
@@ -2593,7 +2588,7 @@ body.modal-open {
 
   .team-news-article-content .team-news-article-body {
     margin-top: 18px;
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.72;
   }
 }

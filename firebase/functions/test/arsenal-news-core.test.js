@@ -109,6 +109,9 @@ test("Guardian article parser replaces the RSS excerpt with complete body paragr
     </picture></figure>
     <div data-gu-name="body">
     <p>Complete Guardian paragraph one.</p>
+    <aside data-gu-name="newsletter"><p>Custom newsletter copy.</p></aside>
+    <p>Sign up to Football Daily</p>
+    <p>after newsletter promotion</p>
     <p>Complete Guardian paragraph two.</p>
   </div></article></main></body></html>`, feedItem);
   assert.deepEqual(item.bodyEn, ["Complete Guardian paragraph one.", "Complete Guardian paragraph two."]);

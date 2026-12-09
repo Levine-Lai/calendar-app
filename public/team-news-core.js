@@ -93,6 +93,24 @@
     return paragraphs;
   }
 
+  function stripGuardianPromotions(english, chinese = []) {
+    const patterns = [
+      /^(?:before|after) newsletter promotion[.!]?$/i,
+      /^sign up (?:to|for) (?:the )?football daily[.!]?$/i,
+      /^kick off your evenings with the guardian['’]s take on the world of football[.!]?$/i,
+      /^in the guardian app, tap the profile settings button\b/i,
+      /^if you already have the guardian app, make sure you['’]re on the most recent version[.!]?$/i,
+      /^if you (?:don['’]t|do not) have the guardian app, download it from the (?:ios app store|google play)\b/i
+    ];
+    const keep = english.map((paragraph) => !patterns.some((pattern) => pattern.test(paragraph)));
+    return {
+      bodyEn: english.filter((_, index) => keep[index]),
+      bodyZh: english.length === chinese.length
+        ? chinese.filter((_, index) => keep[index])
+        : chinese
+    };
+  }
+
   function isArticleLikeNews(item) {
     const title = boundedText(item?.titleEn || item?.title || "", 300).toLowerCase();
     const url = String(item?.url || "").toLowerCase();
@@ -115,16 +133,20 @@
     const titleEn = boundedText(item.titleEn, 240);
     const publishedAt = normalizeDate(item.publishedAt);
     if (!id || !url || !titleEn || !publishedAt || !isArticleLikeNews({ titleEn, url })) return null;
+    const bodyEn = normalizeArticleParagraphs(item.bodyEn);
+    const bodyZh = normalizeArticleParagraphs(item.bodyZh);
+    const bodies = hostMatches(new URL(url).hostname, "theguardian.com")
+      ? stripGuardianPromotions(bodyEn, bodyZh)
+      : { bodyEn, bodyZh };
     return {
       id,
       teamId,
       teamName: boundedText(item.teamName, 80) || definition.teamName,
       titleEn,
       summaryEn: boundedText(item.summaryEn, 900),
-      bodyEn: normalizeArticleParagraphs(item.bodyEn),
+      ...bodies,
       titleZh: boundedText(item.titleZh, 240),
       summaryZh: boundedText(item.summaryZh, 900),
-      bodyZh: normalizeArticleParagraphs(item.bodyZh),
       imageUrl: normalizeNewsImageUrl(item.imageUrl, teamId),
       translationSourceHash: boundedText(item.translationSourceHash, 64),
       translationModel: boundedText(item.translationModel, 80),
@@ -319,6 +341,7 @@
     normalizeNewsImageUrl,
     normalizeTeamId,
     normalizeArticleParagraphs,
+    stripGuardianPromotions,
     isArticleLikeNews,
     normalizeNewsItem,
     normalizeNewsPayload,

@@ -1,5 +1,6 @@
 const { XMLParser } = require("fast-xml-parser");
 const { load } = require("cheerio");
+const { stripGuardianPromotions } = require("../../public/team-news-core");
 const {
   isArticleLikeNews,
   normalizeArticleParagraphs,
@@ -260,14 +261,16 @@ function extractGuardianArticleParagraphs($, schema = {}) {
     "article [data-gu-name='body'] p"
   ];
   for (const selector of selectors) {
-    const paragraphs = $(selector).map((_, element) => $(element).text()).get();
-    const normalized = normalizeArticleParagraphs(paragraphs);
+    const paragraphs = $(selector)
+      .filter((_, element) => !$(element).closest("aside, form, [data-gu-name*='newsletter' i], [data-component*='newsletter' i]").length)
+      .map((_, element) => $(element).text()).get();
+    const normalized = stripGuardianPromotions(normalizeArticleParagraphs(paragraphs)).bodyEn;
     if (normalized.length) return normalized;
   }
   const schemaBody = typeof schema.articleBody === "string"
     ? schema.articleBody.split(/\n{2,}/)
     : [];
-  return normalizeArticleParagraphs(schemaBody);
+  return stripGuardianPromotions(normalizeArticleParagraphs(schemaBody)).bodyEn;
 }
 
 function guardianArticleImage($, fallback) {

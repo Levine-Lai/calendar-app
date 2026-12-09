@@ -267,3 +267,17 @@ test("live MLB feed keeps static bilingual content when payloads are merged", ()
   assert.deepEqual(merged.bodyZh, ["完整文章段落。"]);
   assert.match(merged.imageUrl, /^https:\/\/img\.mlbstatic\.com\//);
 });
+test("older Guardian news removes promotion and its corresponding translation", () => {
+  const core = require("../public/team-news-core");
+  const item = core.normalizeNewsItem({
+    id: "guardian-promotions",
+    teamId: "arsenal",
+    titleEn: "Arsenal news",
+    publishedAt: "2026-12-09",
+    url: "https://www.theguardian.com/football/2026/dec/09/arsenal-news",
+    bodyEn: ["First paragraph.", "Sign up to Football Daily", "Kick off your evenings with the Guardian's take on the world of football", "after newsletter promotion", "Football Daily covered the game."],
+    bodyZh: ["第一段", "订阅", "宣传语", "推广之后", "《每日足球》报道了比赛"]
+  });
+  assert.deepEqual(item.bodyEn, ["First paragraph.", "Football Daily covered the game."]);
+  assert.deepEqual(item.bodyZh, ["第一段", "《每日足球》报道了比赛"]);
+});

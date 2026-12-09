@@ -9,6 +9,7 @@ on:
       - ".github/workflows/arsenal-news.yml"
       - ".github/scripts/commit-and-push-with-rebase.sh"
       - "firebase/functions/arsenal-news-core.js"
+      - "public/team-news-core.js"
       - "firebase/functions/update-arsenal-news.js"
       - "firebase/functions/translation-core.js"
       - "firebase/functions/package.json"
