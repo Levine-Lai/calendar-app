@@ -1400,6 +1400,10 @@ body.modal-open {
   margin: 0;
 }
 
+.team-news-article-body p:lang(zh) {
+  font-weight: 700;
+}
+
 .team-news-item h4[lang="en"],
 .team-news-language-tab[lang="en"] {
   font-family: "Times New Roman", "Liberation Serif", serif;
