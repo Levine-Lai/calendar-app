@@ -1,14 +1,13 @@
 {
-  "versionCode": 51,
-  "versionName": "2.3.9",
-  "apkUrl": "https://github.com/Levine-Lai/calendar-app/releases/expanded_assets/v2.3.9",
-  "apkDirectUrl": "https://github.com/Levine-Lai/calendar-app/releases/download/v2.3.9/sports-calendar-2.3.9-debug.apk",
+  "versionCode": 53,
+  "versionName": "2.3.11",
+  "apkUrl": "https://github.com/Levine-Lai/calendar-app/releases/expanded_assets/v2.3.11",
+  "apkDirectUrl": "https://github.com/Levine-Lai/calendar-app/releases/download/v2.3.11/sports-calendar-2.3.11-debug.apk",
   "notes": [
-    "加入 NBA 完整赛程，覆盖季前赛、常规赛和季后赛",
-    "修复 ESPN 多日日期范围请求失效导致多联赛比分停止刷新",
-    "App 与桌面组件加入 ESPN 主接口、独立 CDN、GitHub 比分缓存三级兜底",
-    "比赛 ID 变化时按主客队继续匹配，避免保留旧比分",
-    "比分缓存每 10 分钟更新昨天、今天和明天的比赛"
+    "修复阿森纳和蓝鸟新闻自动刷新",
+    "文章默认逐段英中对照，支持纯英文和纯中文",
+    "优化文章排版和图片清晰度，过滤图集及订阅推广",
+    "首页新闻区精简标题并居中显示球队标签"
   ],
   "force": false
 }

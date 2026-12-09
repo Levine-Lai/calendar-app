@@ -4,17 +4,26 @@
 
 ## 当前版本状态
 
-- 本机最新已生成 APK：`2.3.9 / versionCode 51`
-- 当前源码版本：`2.3.10 / versionCode 52`
-- APK 文件：`releases/sports-calendar-2.3.9-debug.apk`
-- GitHub Release：`https://github.com/Levine-Lai/calendar-app/releases/tag/v2.3.9`
-- App 内检查更新清单已发布 `2.3.9`：旧版打开精简资产列表，新版直接启动 APK 下载。
+- 本机最新已生成 APK：`2.3.11 / versionCode 53`
+- 当前源码版本：`2.3.11 / versionCode 53`
+- APK 文件：`releases/sports-calendar-2.3.11-debug.apk`
+- GitHub Release：`https://github.com/Levine-Lai/calendar-app/releases/tag/v2.3.11`
+- App 内检查更新清单指向 `2.3.11` 的 APK 和精简资产列表。
 
-## 2.3.10（未打包）
+## 2.3.11（已发布）
+
+- 文章图片按实际比例显示，《卫报》优先选取原文提供的高清图，避免放大 RSS 缩略图。
+- 文章阅读栏居中，调整标题、图片和双语段落间距，滚动条移到窗口边缘。
+- 去除《卫报》订阅推广及对应译文，收紧标题上方留白，阅读页使用浅色背景、无衬线标题和衬线正文。
+- 中文正文加粗。新闻列表过滤图集、幕后花絮及视频导语。两队首页新闻区去掉 Latest News，联赛与球队标签居中。
+- 本机 APK 已验证历史固定签名，大小 8,162,992 字节，SHA-256 为 `926975C5CF836A6598DA8C58D8D3E142CE5C661CD9FAA69E5F35DABC7F033401`。
+
+## 2.3.10（已打包）
 
 - 首页和新闻列表自动同步阿森纳、蓝鸟新闻，内置缓存不再提前结束联网刷新，旧响应不会覆盖新文章。
 - 正文默认逐段英中对照，顶部保留 English 和中文模式，三种模式分别记住阅读位置。
 - 新闻英文标题和正文采用 Times New Roman 字体栈，窄屏标题完整换行。
+- 本机 APK 使用历史固定证书，已验证包名 `com.local.sportscalendar`、版本号及 APK v2 签名。大小 8,145,664 字节，SHA-256 为 `5C342403142C0BB53532C3027B5B4EEA48784E7FB1E14BA1DCF21F030FAA786B`。
 
 ## 2.3.9（已发布）
 

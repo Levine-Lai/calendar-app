@@ -21,7 +21,7 @@
 
 ## 必须遵守
 
-1. 用户没有明确说“打包”、要求 APK/AAB 或“发布新版本到 GitHub”时，不执行 Android 打包或签名验证；“发布新版本到 GitHub”表示执行完整 APK + Release + 更新清单流程。
+1. 用户说“打包”或要求 APK、新版本发布时，默认同时完成固定签名 APK、GitHub Release 和 App 更新清单。明确只要本地安装包时按本地交付。
 2. 如果源码完成但用户未要求打包，告知下一个版本号并等待指令。
 3. 不执行 `git reset --hard`、`git checkout -- .`、`git clean` 等会丢弃本地工作区的命令。
 4. 不提交 keystore、Firebase Admin JSON、DeepSeek Key 或其他私钥。
@@ -154,6 +154,8 @@ npm.cmd run build:android
 3. 用 `apksigner verify --verbose --print-certs` 检查 v2 签名与证书指纹。
 4. 确认原始输出和发布副本 SHA-256 相同。
 5. 把结果写入 `CHANGELOG.md` 和 `context.md`。
+6. 创建 GitHub Release，上传 APK，并核对远端资产 SHA-256 和下载地址。
+7. 下载可用后更新 `public/version.json`。`apkUrl` 使用该版本的 GitHub 精简资产页，`apkDirectUrl` 使用同一个安装包直链。确认 GitHub Raw 和 jsDelivr 都能返回新版，且旧版的 versionCode 小于清单值。
 
 ## 仍未完成的外部发布事项
 
