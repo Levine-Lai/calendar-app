@@ -33,6 +33,29 @@ test("team news accepts only official MLB article images", () => {
   );
 });
 
+test("cached Arsenal feed drops media teasers and keeps a brief factual update", () => {
+  const item = {
+    teamId: "arsenal",
+    publishedAt: "2026-12-09",
+    summaryEn: "A short club update.",
+    bodyEn: ["The goalkeeper's loan has been extended until the end of the season."]
+  };
+  function withTitle(id, titleEn, bodyEn = item.bodyEn) {
+    return { ...item, id, titleEn, bodyEn, url: "https://www.arsenal.com/news/" + id };
+  }
+  const payload = TeamNews.normalizeNewsPayload({
+    teamId: "arsenal",
+    items: [
+      withTitle("behind", "Behind the scenes as Declan Rice signs new deal"),
+      withTitle("training", "The best training images ahead of Real Madrid showdown"),
+      withTitle("media", "Arsenal prepare for Madrid", ["Swipe through the gallery below for our training photos."]),
+      withTitle("excerpt", "Arsenal club statement", [item.summaryEn]),
+      withTitle("loan", "Khari Ranson extends loan")
+    ]
+  });
+  assert.deepEqual(payload.items.map((article) => article.id), ["loan"]);
+});
+
 test("Arsenal news accepts only approved free-source domains", () => {
   assert.equal(
     TeamNews.normalizeNewsUrl("https://www.arsenal.com/news/example", "arsenal"),

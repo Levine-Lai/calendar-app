@@ -116,12 +116,22 @@
     const url = String(item?.url || "").toLowerCase();
     if (!title) return false;
     if (/\/(?:gallery|galleries|photos?|photo-gallery|videos?|live-stream)(?:\/|$)/i.test(url)) return false;
+    if (/^https:\/\/(?:www\.)?arsenal\.com\//.test(url) && /^behind the scenes\b/.test(title)) return false;
     return !(
       /^(?:gallery|photo gallery|pictures|in pictures|highlights?|watch live|watch a full match replay|full match replay|match replay|quiz|poll)\s*[:\-]/i.test(title)
+      || /^(?:in (?:pictures|photos)\b|(?:the )?best (?:training |matchday )?(?:images|pictures|photos|shots)\b|watch\s+(?:our |the |all )?(?:greatest|best) goals\b|watch\b.*\b(?:video|highlights)\b)/i.test(title)
       || /\b(?:how|where) to watch\b.*\b(?:live|tv|stream)/i.test(title)
       || /\bwatch\b.*\b(?:live|stream|free|full match replay|match replay)\b/i.test(title)
       || /\b(?:live stream|full match replay|match replay)\b/i.test(title)
     );
+  }
+
+  function hasEditorialBody(body, summary) {
+    const paragraphs = normalizeArticleParagraphs(body);
+    const excerpt = boundedText(summary, 900);
+    if (!paragraphs.some((paragraph) => paragraph !== excerpt)) return false;
+    const mediaPrompt = /^(?:swipe through the gallery|scroll through (?:the|our) (?:gallery|photos)|click through the gallery|press play on the video|watch (?:the|our) video below)\b/i;
+    return paragraphs.length > 4 || !paragraphs.some((paragraph) => mediaPrompt.test(paragraph));
   }
 
   function normalizeNewsItem(item, options = {}) {
@@ -135,6 +145,7 @@
     if (!id || !url || !titleEn || !publishedAt || !isArticleLikeNews({ titleEn, url })) return null;
     const bodyEn = normalizeArticleParagraphs(item.bodyEn);
     const bodyZh = normalizeArticleParagraphs(item.bodyZh);
+    if (hostMatches(new URL(url).hostname, "arsenal.com") && !hasEditorialBody(bodyEn, item.summaryEn)) return null;
     const bodies = hostMatches(new URL(url).hostname, "theguardian.com")
       ? stripGuardianPromotions(bodyEn, bodyZh)
       : { bodyEn, bodyZh };
@@ -343,6 +354,7 @@
     normalizeArticleParagraphs,
     stripGuardianPromotions,
     isArticleLikeNews,
+    hasEditorialBody,
     normalizeNewsItem,
     normalizeNewsPayload,
     localizeNewsItem,

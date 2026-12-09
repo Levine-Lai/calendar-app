@@ -15,7 +15,7 @@ const officialItem = {
   teamName: "阿森纳",
   titleEn: "Official Arsenal update",
   summaryEn: "Official summary.",
-  bodyEn: ["Official summary."],
+  bodyEn: ["Arsenal confirmed the fixture will take place on Sunday."],
   imageUrl: "https://assets.arsenal.com/prod/images/xl_landscape/story.webp",
   author: "Arsenal FC",
   publishedAt: "2026-08-10T08:00:00.000Z",
@@ -89,7 +89,7 @@ test("official Arsenal media cards are filtered before publishing", () => {
     image: ["https://assets.arsenal.com/prod/images/xl_landscape/story.webp"],
     isAccessibleForFree: true
   };
-  for (const headline of ["Gallery: 38 shots from away day one", "Highlights: Arsenal 1-0 Villa", "How to watch Arsenal v Villa live on TV"]) {
+  for (const headline of ["Gallery: 38 shots from away day one", "Highlights: Arsenal 1-0 Villa", "How to watch Arsenal v Villa live on TV", "Behind the scenes as Declan Rice signs new deal", "The best training images ahead of Real Madrid showdown", "Arsenal update with no article body"]) {
     const item = parseOfficialArticle(`<link rel="canonical" href="https://www.arsenal.com/news/media-a123"><script type="application/ld+json">${JSON.stringify({ ...base, headline })}</script>`);
     assert.equal(item, null);
   }
@@ -165,4 +165,13 @@ test("Arsenal static update identifies new articles for notification", () => {
   const update = buildArsenalStaticNewsUpdate(previous, [guardianItem, officialItem], new Date("2026-08-10T10:00:00Z"));
   assert.equal(update.newItems.length, 1);
   assert.equal(update.newItems[0].source, "The Guardian");
+});
+
+test("Arsenal publishes a cache refresh when an old media card is the only removal", () => {
+  const previous = buildArsenalStaticNewsUpdate(null, [officialItem]).payload;
+  previous.items.push({ ...officialItem, titleEn: "The best training images ahead of Real Madrid showdown" });
+  const update = buildArsenalStaticNewsUpdate(previous, [officialItem]);
+  assert.equal(update.changed, true);
+  assert.equal(update.newItems.length, 0);
+  assert.deepEqual(update.payload.items.map((item) => item.titleEn), [officialItem.titleEn]);
 });

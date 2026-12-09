@@ -1,6 +1,7 @@
 const crypto = require("node:crypto");
 const { XMLParser } = require("fast-xml-parser");
 const { load } = require("cheerio");
+const { isArticleLikeNews } = require("../../public/team-news-core");
 
 const TEAM_ID = "toronto-blue-jays";
 const TEAM_NAME = "多伦多蓝鸟";
@@ -24,19 +25,6 @@ function boundedText(value, maxLength) {
 
 function stripHtml(value) {
   return boundedText(String(value || "").replace(/<[^>]*>/g, " "), 900);
-}
-
-function isArticleLikeNews(item) {
-  const title = boundedText(item?.titleEn || item?.title || "", 300).toLowerCase();
-  const url = String(item?.url || "").toLowerCase();
-  if (!title) return false;
-  if (/\/(?:gallery|galleries|photos?|photo-gallery|videos?|live-stream)(?:\/|$)/i.test(url)) return false;
-  return !(
-    /^(?:gallery|photo gallery|pictures|in pictures|highlights?|watch live|watch a full match replay|full match replay|match replay|quiz|poll)\s*[:\-]/i.test(title)
-    || /\b(?:how|where) to watch\b.*\b(?:live|tv|stream)/i.test(title)
-    || /\bwatch\b.*\b(?:live|stream|free|full match replay|match replay)\b/i.test(title)
-    || /\b(?:live stream|full match replay|match replay)\b/i.test(title)
-  );
 }
 
 function normalizeMlbUrl(value) {

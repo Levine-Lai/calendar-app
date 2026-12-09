@@ -1,6 +1,6 @@
 const { XMLParser } = require("fast-xml-parser");
 const { load } = require("cheerio");
-const { stripGuardianPromotions } = require("../../public/team-news-core");
+const { stripGuardianPromotions, hasEditorialBody } = require("../../public/team-news-core");
 const {
   isArticleLikeNews,
   normalizeArticleParagraphs,
@@ -192,13 +192,14 @@ function parseOfficialArticle(html, sitemapEntry = {}) {
   const imageUrl = normalizeArsenalImageUrl(firstSchemaImage(schema) || $("meta[property='og:image']").attr("content"));
   if (!url || !titleEn || !publishedAt || !imageUrl || !isArticleLikeNews({ titleEn, url })) return null;
   const articleParagraphs = extractOfficialArticleParagraphs($);
+  if (!hasEditorialBody(articleParagraphs, summaryEn)) return null;
   return {
     id: stableNewsId(url),
     teamId: TEAM_ID,
     teamName: TEAM_NAME,
     titleEn,
     summaryEn,
-    bodyEn: articleParagraphs.length ? articleParagraphs : normalizeArticleParagraphs([summaryEn]),
+    bodyEn: articleParagraphs,
     imageUrl,
     author: boundedText($("meta[name='author']").attr("content") || schemaAuthor(schema) || "Arsenal FC", 80),
     publishedAt,
@@ -327,6 +328,7 @@ function normalizeStoredItem(item) {
   const publishedAt = normalizeIsoDate(item.publishedAt);
   const titleEn = boundedText(item.titleEn, 240);
   if (!url || !imageUrl || !publishedAt || !titleEn || !isArticleLikeNews({ titleEn, url })) return null;
+  if (source === "Arsenal.com" && !hasEditorialBody(item.bodyEn, item.summaryEn)) return null;
   return {
     ...item,
     id: stableNewsId(url),
@@ -388,7 +390,8 @@ function mergeArsenalSources(officialItems, guardianItems, previousItems = [], a
 function buildArsenalStaticNewsUpdate(previousPayload, items, updatedAt = new Date()) {
   const previousItems = asArray(previousPayload?.items).map(normalizeStoredItem).filter(Boolean);
   const nextItems = asArray(items).map(normalizeStoredItem).filter(Boolean).slice(0, MAX_ITEMS);
-  const changed = JSON.stringify(nextItems) !== JSON.stringify(previousItems);
+  const changed = previousItems.length !== asArray(previousPayload?.items).length
+    || JSON.stringify(nextItems) !== JSON.stringify(previousItems);
   const previousIds = new Set(previousItems.map((item) => item.id));
   const newItems = previousItems.length
     ? nextItems.filter((item) => !previousIds.has(item.id))

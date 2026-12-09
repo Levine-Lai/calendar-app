@@ -10,7 +10,7 @@ const refreshFunctions = app.slice(app.indexOf("async function fetchTeamNewsPayl
 test("cached Arsenal headlines do not close the refresh or overwrite a newer response", { timeout: 3000 }, async () => {
   const payload = (day) => ({
     teamId: "arsenal", updatedAt: day,
-    items: [{ id: day, titleEn: day, url: "https://www.arsenal.com/news/test-article", publishedAt: day }]
+    items: [{ id: day, titleEn: day, url: "https://www.arsenal.com/news/test-article", publishedAt: day, bodyEn: ["The club announced a change to the match schedule."] }]
   });
   const old = payload("2026-10-01");
   const latest = payload("2026-12-01");
