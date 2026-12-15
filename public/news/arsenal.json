@@ -1,12 +1,92 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-14T16:23:08.409Z",
+  "updatedAt": "2026-12-15T13:04:31.991Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "318c44714d109504b661c8006242d9fe20c1b6870fefbce51d801493d46428bf",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Fixture details confirmed for Palace Youth Cup tie",
+      "summaryEn": "We'll face the young Eagles at the 360 Engage Stadium in Sutton for a place in Round Five",
+      "bodyEn": [
+        "Our Fourth Round tie against Crystal Palace in this season's FA Youth Cup will take place on Thursday, January 27 at Sutton United's 360 Engage Stadium, with a 7pm kick-off time (UK).",
+        "We were drawn against the Eagles after a hard-fought 2-1 win over Cardiff City at Mangata Developments Stadium, where goals from Vincent Joseph and Emerson Nwaneri booked our place in Round Four.",
+        "Palace joined us in the hat the following evening, beating London rivals Millwall on penalties after a thrilling 2-2 draw at Selhurst Park.",
+        "Ticket details and streaming information for the tie will be confirmed in due course."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/7d5b2e8aabf1-borehamwood-england-emerson-nwaneri-celebrates-scoring-arsenals-2nd-goal-with-v.webp",
+      "author": "Connor Booth",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "url": "https://www.arsenal.com/news/fixture-details-confirmed-for-palace-youth-cup-tie-ahIeU3d9iY3v",
+      "source": "Arsenal.com",
+      "titleZh": "青年足总杯对阵水晶宫赛程确定",
+      "summaryZh": "我们将客场对阵水晶宫青年队，争夺第五轮晋级资格。",
+      "bodyZh": [
+        "本赛季青年足总杯第四轮对阵水晶宫的比赛将于1月27日星期四在萨顿联队的360 Engage体育场举行，开球时间为英国时间晚上7点。",
+        "此前我们在曼加塔发展体育场以2比1艰难战胜卡迪夫城，文森特·约瑟夫和埃默森·恩瓦内里的进球帮助我们锁定第四轮席位，从而与水晶宫相遇。",
+        "水晶宫在次日晚上的比赛中，在塞尔赫斯特公园球场经历2比2惊险平局后通过点球大战击败伦敦死敌米尔沃尔，晋级下一轮。",
+        "本场比赛的门票详情和直播信息将在随后公布。"
+      ],
+      "translationSourceHash": "5d15e4b1286a3ced038b524458663f27082f6e156057ec58ba098ce1a8aae875",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-15T13:00:51.030Z"
+    },
+    {
+      "id": "dc589ca2bae90fb59d31a2d3a730a423a756871fc09b499c1963372ea2b2a277",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Bench Cam: Mikel reacts to big win over Bournemouth",
+      "summaryEn": "Check out our Bench Cam feature, looking at Mikel Arteta's reactions to our 4-1 win over Bournemouth",
+      "bodyEn": [
+        "We returned to winning ways with a stunning 4-1 win over Bournemouth in the Premier League, and you can see how Mikel reacted to the victory in our latest episode of Bench Cam!",
+        "The boss saw his side convert two penalties, through Kai Havertz and Martin Odegaard, celebrated Bruno Guimaraes finding the net before our skipper bagged his 50th goal in Arsenal colours.",
+        "See what else the boss got up to on the sidelines by pressing play in the video below!"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/daf1a276ce0c-london-england-marco-rose-manager-of-bournemouth-and-mikel-arteta-manager-of-ar.webp",
+      "author": "Charlie Peat",
+      "publishedAt": "2026-12-15T09:58:38.417Z",
+      "url": "https://www.arsenal.com/news/bench-cam-mikel-reacts-to-big-win-over-bournemouth-aNGBp4J03JcI",
+      "source": "Arsenal.com",
+      "titleZh": "",
+      "summaryZh": "",
+      "bodyZh": []
+    },
+    {
+      "id": "2747724509cbeb46c38873dbcc6176dfc427c7925f6953ca7cb0d91e6989ea43",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Women’s FA Cup fourth round draw made",
+      "summaryEn": "The draw has now been made for the fourth round of the Adobe Women’s FA Cup.",
+      "bodyEn": [
+        "The draw has now been made for the fourth round of the Adobe Women’s FA Cup.",
+        "We will be away to Southampton, with fixtures set to be played across the weekend the weekend of January 16 and 17.",
+        "Ticket information will be released in due course.",
+        "We’re entering the competition at this stage and are looking to go beyond last season’s efforts, when we were knocked out of the quarter-finals by Brighton & Hove Albion.",
+        "We are the competition’s most successful club with 14 titles, but haven’t won it since 2016."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/00dd0b025f2f-gettyimages-2279041832.webp",
+      "author": "Stephen Wright",
+      "publishedAt": "2026-12-14T19:10:52.393Z",
+      "url": "https://www.arsenal.com/news/womens-fa-cup-fourth-round-draw-made-aAamJ9J256mB",
+      "source": "Arsenal.com",
+      "titleZh": "女子足总杯第四轮抽签结果揭晓",
+      "summaryZh": "阿森纳将在女子足总杯第四轮客场对阵南安普顿。",
+      "bodyZh": [
+        "Adobe女子足总杯第四轮抽签结果现已揭晓。",
+        "我们将客场对阵南安普顿，比赛将于1月16日和17日这个周末进行。",
+        "门票信息将择期公布。",
+        "我们从这一阶段开始参加这项赛事，并希望超越上赛季的表现，当时我们在四分之一决赛中被布赖顿淘汰。",
+        "我们是该项赛事中最成功的俱乐部，共获得14次冠军，但自2016年以来尚未夺冠。"
+      ],
+      "translationSourceHash": "131d5923c8402cbedc44e70ec6d5e834424c97cfe4d3991aca66101942227648",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-15T13:02:20.889Z"
+    },
     {
       "id": "2fd92dae5291735632b1dba701d600a4940252a291404926c539a3ee653f2d30",
       "teamId": "arsenal",
@@ -78,9 +158,44 @@
       "publishedAt": "2026-12-14T11:00:00.000Z",
       "url": "https://www.arsenal.com/news/beyond-hale-end-jermaine-anderson-masters-sport-psychology-aTfZp1B72fyC",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "超越黑尔端：杰曼·安德森精通运动心理学",
+      "summaryZh": "前阿森纳青训球员杰曼·安德森战胜伤病打击，转型成立心理支持业务以帮助球员。",
+      "bodyZh": [
+        "杰曼·安德森已经成为化逆境为动力去帮助他人的榜样。",
+        "这位前黑尔端青训小将在阿森纳青训营时曾备受瞩目，但在25岁时，他的双膝前十字韧带（ACL）均已撕裂，并遭遇过一次严重的跟腱伤势。",
+        "但杰曼是逆境重生的代表——他第一次经历这种转变是在离开阿森纳后不久，当时一段不确定的时期迅速转化为16岁时的英冠联赛踢球经历。",
+        "快进到2026年，这位前彼得堡联和布拉德福德城中场已将自己的足球苦难转化为一项针对球员的心理支持业务，他现在可以帮助球员解决相关问题。",
+        "“我当时在沃金效力，撕裂了跟腱，”杰曼回忆道。“我知道2022年的那次受伤是一个转折点。现实告诉我，我的身体无法像正常情况那样在足球场上持久支撑下去。”",
+        "“在彼得堡效力期间，我在2016年遭遇了一次ACL伤病，当时我本周正准备加入布伦特福德的一支很有前途的球队，经历了所有的康复过程，然后另一侧ACL又断了。我的心理真的陷入了困境。”",
+        "“在25岁之前经历三次重大伤病，给了我开始学习的动力。我一直对大脑的工作原理很感兴趣，我阅读过心态方面的书籍，并在效力沃金期间专注攻读了开放大学心理学专业的全日制学位。”",
+        "出生于卡姆登的杰曼是伊斯灵顿马克路球场的产物，他在那里被阿森纳球探发掘。他在他少年时代支持的俱乐部里步步高升，与一些受人尊敬的天才并肩作战，并回忆起一些引导他走上正确道路的关键人物。",
+        "“我在图夫内尔公园长大，当我周五放学后在马克路参加夜间联赛时，一位阿森纳球探和我的妈妈交谈了。”",
+        "“对于一个从小支持阿森纳的球迷来说，能在黑尔端踢球梦想成真了。我穿上球衣时感到非常兴奋，这是一种乐趣而不是一种压力。”",
+        "“史蒂夫·莱昂纳德是个传奇人物——他过去常常开车送我往返于训练场和申利。还有奥齐，他鼓励我成为一名更加全面的球员。”",
+        "随着队友水平的提高，竞争也随之加剧——这是杰曼在中学年龄段开始注意到的事情。他在学业上表现优异，这为他后来在大学取得成功奠定了良好的基础。",
+        "他说：“这项业务的本质大约在12岁时就会显现出来，当时你开始看到一些长期并肩作战的队友被淘汰。”",
+        "“我很有学术天赋，所以我把它与学校生活平衡得很好，阿森纳总是确保你能在每周的一天假期里补上任何落下的功课。”",
+        "“我们有一个很好的团队，里面有亚历克斯·伊沃比和丘巴·阿克蓬等球员。在我最后一年，我听到了一些关于奖学金的风声，但最终没有提供给我。被解约对我的打击很大，但我抬起头来，阿森纳帮我分发了足球简历，帮助我在其他地方获得试训机会。”",
+        "虽然绝大多数年轻球员都是在U18和U21足球中崭露头角，但在告别了他热爱的俱乐部后，杰曼职业生涯的步伐在他眼前飞速闪过。",
+        "彼得堡联在试训后为这位中场新星提供了一份奖学金，在三个月内，他完成了超过250次一线队出场中的第一次——最终代表英格兰各级青年队出场，并在彼得堡联降入第三级别联赛后持续进入一线队，甚至在21岁时就担任过球队队长。",
+        "杰曼微笑着说：“作为一个来自卡姆登的孩子，我根本不知道彼得堡在哪里——但我全身心投入其中，住进宿舍并踢出了我最好的足球。”",
+        "“我在2012年11月主场对阵布莱克林的比赛中替补登场，完成了我的处子秀。我当时非常紧张，但没有踢糟糕的比赛，一切都发生得太快了，我只有在事后才注意到这一点。达伦·弗格森对我很重要，并在我十几岁时对我有信心。”",
+        "“在彼得堡效力期间，我代表英格兰参加了胜利盾比赛。与本·奇尔韦尔、德勒·阿里和鲁本·洛夫图斯-奇克这样的人一起经历是一次很棒的体验，尤其是作为一名英甲球员。”",
+        "在经历了两段漫长的伤病康复后，杰曼沿着A1公路北上租借加盟唐卡斯特流浪者，后来又加盟了同为约克郡球队的布拉德福德城——这笔交易后来演变成了永久转会。",
+        "然而，在新冠大流行期间出现了并发症，是时候在奥尔德肖特镇和沃金的带领下闯荡非联赛金字塔的高层了——正是在后者效力期间，他遭受了改变生活轨迹的跟腱重创。",
+        "他宣称：“我很喜欢布拉德福德的生活。我以前就已经离家生活并经历过艰难困苦，所以我可以欣然接受这一切。”",
+        "“球迷们很喜欢我，但客观环境意味着足球并不总是最好的。我曾计划从非联赛重新打回高水平联赛，但正如我所说，第三次重大的伤病挫折让我看到了球场之外的未来。”",
+        "从那里诞生了他的公司Sentra。这家新成立的咨询公司于今年早些时候在杰曼退役的同时创立，专注于健康和心理健康，以及这如何塑造运动员的表现。",
+        "正如阿森纳青训营的其他校友利用自己的经验向当前和新兴的足球人才传授智慧一样，现年30岁并拥有理学士学位的杰曼渴望将这个项目发展成为一个获得全国认可的机构。",
+        "他解释说：“我试图把我遭受的心理挑战变成富有成效的事情，Sentra真的是从那里开始的。多年来我交谈过的心理学家和治疗师确实很有帮助，但他们都没有真正踢过球，也无法认出那些足球专属的细微差别。”",
+        "“俱乐部正在向先进的心理护理迈进，这太棒了。如果我们的大脑不正常，我们就无法发挥出全部潜力。我们目前正在举办一对一的课程和公开工作坊。我们的项目为客户提供针对运动的解决方案，我们希望扩展到更多的俱乐部、青训营和基金会。”",
+        "“我对踢了14年的球感到满意，现在我为这个新篇章充满了动力。我现在的动力是让Sentra尽可能显眼和无障碍，并尽可能多地帮助足球运动员。我将永远把史蒂夫·莱昂纳德在阿森纳引导我的方式运用到我如何去帮助别人中。”",
+        "你可以在Instagram上关注杰曼 @anderson15_，Sentra的官方网站点击这里即可访问。",
+        "如果你是曾效力阿森纳的青训毕业生并有兴趣加入我们的青训校友计划，请通过 creid@arsenal.co.uk 联系 Chantelle Reid，或通过 sshipp@arsenal.co.uk 联系 Sue Shipp。"
+      ],
+      "translationSourceHash": "6084ba769adcebf7379c7a1a6d1c038aa6178bf383e5aff6f6f5d3baa8d16efa",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-15T13:04:24.121Z"
     },
     {
       "id": "8d2338b3f495145d1660e024bc90445737570072dd09ee764ff5188da1120028",
@@ -1002,6 +1117,9 @@
     "92ed660c975115424632690b89a995204f4c2af22b7b404f8d4bd8157da420ae",
     "3498e18a5017a4fb36138e1045613711fea8d3600eb449b9d88e28244936aefc",
     "82ee856df7bf10d5100ff798e04d6ec98a227378f3d51447e9f114429bde59b9",
-    "feef5b2c6f920ecf4ff76e66aeafb24e02c8c8066a081e85b412bdd395f05cae"
+    "feef5b2c6f920ecf4ff76e66aeafb24e02c8c8066a081e85b412bdd395f05cae",
+    "318c44714d109504b661c8006242d9fe20c1b6870fefbce51d801493d46428bf",
+    "dc589ca2bae90fb59d31a2d3a730a423a756871fc09b499c1963372ea2b2a277",
+    "2747724509cbeb46c38873dbcc6176dfc427c7925f6953ca7cb0d91e6989ea43"
   ]
 }
