@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-16T23:34:58.609Z",
+  "updatedAt": "2026-12-17T03:32:15.814Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -882,6 +882,59 @@
       "translatedAt": "2026-12-14T01:22:14.389Z"
     },
     {
+      "id": "79898f2acd11c684ed9cf34f3b9aa49c58a776b3b6c1509fb1325cd37f121dc1",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Josh Smith reflects on dramatic victory over Birmingham City",
+      "summaryEn": "Hear from Arsenal under-18s coach Josh Smith after our win over Birmingham City",
+      "bodyEn": [
+        "Josh Smith praised our players' resilience after we came from behind to secure a dramatic 3-2 victory over Birmingham City in the West Midlands.",
+        "Mylo Bernard gave us an early lead before the hosts turned the game around in the second half. However, Callan Hamill restored parity before Vincent Joseph struck late on to complete our comeback and secure all three points.",
+        "Reflecting on the performance, Smith acknowledged the challenge posed by a stubborn Birmingham side, who made it difficult for us to play through their defensive shape. He felt our final pass and movement in the attacking third could have been better, but was pleased with the different approaches his players used to create opportunities.",
+        "\"We felt as staff that it was a performance that was up and down and inconsistent at times, but credit to Birmingham, they were extremely stubborn,\" he explained.",
+        "\"They didn't give us a lot of space to play through, so we had to try different options. I thought the execution in our final pass or that final run was slightly off today.",
+        "\"But we said to the players at half-time that there's more than one way to score. In terms of counter-pressing, counter-attacks and set-pieces, we had to find different ways.\"",
+        "Smith also highlighted the impact of our substitutes, who helped turn the game in our favour, while praising the players who had recovered from Wednesday's fixture against Real Madrid to feature again.",
+        "\"The substitutes who came on made a real impact and contributed to the second and third goals. It was a positive team performance, and we give credit to the boys because quite a few of them played on Wednesday against Real Madrid.",
+        "\"For them to bounce back and go again, we're pleased.\"",
+        "Our three goals came through different attacking situations, something Smith believes is an important part of the players' development as they continue their journey through the Academy. He stressed the importance of being adaptable in possession and developing the confidence to vary their approach depending on the opposition.",
+        "\"It's about trusting the process of what we're doing, especially our behaviours around the box,\" he said.",
+        "\"Having that variation to sometimes play short and sometimes play longer, whether that's through counter-pressing or set-pieces, is important. When you look at the first team, teams quite often sit off against them. It's about trying to provide opportunities for these boys to make that next step up in terms of the experiences they'll get here.\"",
+        "We now turn our attention to next week's trip to Fulham, with Smith keen to see his players maintain their standards and approach the final fixture before the Christmas break with the right mentality.",
+        "\"It's about having that mentality again. I thought there was a little bit of complacency that set in today, so it's about resetting our attitude and making sure we're ready to go again,\" he said.",
+        "\"The first half of the season has been outstanding for some of these players. They've had experiences across the under-17s, under-18s and under-19s, with a few also featuring for the Under-21s.",
+        "\"It's about that final push this week before the players start to have a little break over Christmas.\""
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/b61338175e10-gettyimages-2298953147.webp",
+      "author": "Brian Matovu",
+      "publishedAt": "2026-12-12T14:45:00.000Z",
+      "url": "https://www.arsenal.com/news/josh-smith-reflects-on-dramatic-victory-over-birmingham-city-asuTr8e4M2Fq",
+      "source": "Arsenal.com",
+      "titleZh": "乔什·史密斯谈逆转击败伯明翰城",
+      "summaryZh": "阿森纳U18教练乔什·史密斯谈球队逆转取胜",
+      "bodyZh": [
+        "在西米德兰兹郡以3比2逆转战胜伯明翰城后，乔什·史密斯称赞了球员们的韧性。",
+        "迈洛·伯纳德率先为我们取得领先，随后主队在下半场将比分反超。然而，卡兰·哈米尔扳平了比分，接着文森特·约瑟夫在尾声阶段绝杀，完成了我们的逆转并全取三分。",
+        "回顾这场比赛，史密斯承认顽强的伯明翰城给我们制造了挑战，他们让我们很难通过传球来打破防守阵型。他认为我们在进攻三区最后的传球和跑位本可以更好，但对球员们为创造机会所采用的不同战术方式感到满意。",
+        "他解释道：“教练组认为这是一场表现起伏不定、有时不够稳定的比赛，但我们要称赞伯明翰，他们极其顽强。”",
+        "“他们没有给我们留下太多传球空间，所以我们必须尝试不同的选择。我认为今天我们最后一脚传球或最后一下插上的执行力稍微欠缺了一点。”",
+        "“但我们在中场休息时告诉球员们，进球不止一种方式。在反抢、反击和定位球方面，我们必须找到不同的方法。”",
+        "史密斯还强调了替补球员的作用，他们帮助球队扭转了局势，同时他也称赞了从周三对阵皇家马德里的比赛中恢复过来并再次出场的球员。",
+        "“替补上场的球员产生了真正的效果，并为第二和第三粒进球做出了贡献。这是一场积极的团队表现，我们要赞扬这些小伙子们，因为其中不少人在周三刚踢了对阵皇家马德里的比赛。”",
+        "“对于他们能够调整状态再次出战，我们感到很高兴。”",
+        "我们的三个进球来自不同的进攻情况，史密斯认为这是球员们在青训营不断成长过程中重要的一部分。他强调了在控球时保持适应能力以及培养根据不同对手调整战术的信心的重要性。",
+        "他说：“这是关于信任我们正在做的事情的进程，尤其是我们在禁区周围的行为。”",
+        "“拥有这种多样性，有时短传，有时长传，无论是通过反抢还是定位球，都是很重要的。当你看看一线队时，对手往往会回收防守。这是为了给这些男孩们提供机会，让他们在未来的经历中迈出通往下一步的步伐。”",
+        "现在我们将注意力转向下周客场对阵富勒姆的比赛，史密斯希望球员们能保持标准，以正确的心态迎接圣诞假期前的最后一场比赛。",
+        "他说：“关键是要再次具备这种心态。我认为今天出现了一点自满情绪，所以我们要重置心态，确保我们准备好再次出发。”",
+        "“对于其中一些球员来说，赛季的上半程是出色的。他们经历过U17、U18和U19的比赛，还有几个人为U21出场过。”",
+        "“在球员们开始享受圣诞假期之前，这周是最后的冲刺。”"
+      ],
+      "translationSourceHash": "c4f817287250e04438ee086480dc1e499e5bc46bea7f1f1cded62a6c207ed338",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-17T03:32:15.812Z"
+    },
+    {
       "id": "549801b818fcaa232402ba1aabbcdff86a02b917d03ac22674c1866d1faa8103",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -985,6 +1038,7 @@
   ],
   "pendingNotificationIds": [
     "011bae3b1a0c8e9c511b1843a8c3274d1f23e63f4ad64cf839ad1b8afa3ed466",
-    "ef03b2202aa139e815459443b3b12f8d62e40f3f97200447fbb4f65c4e1cdd6f"
+    "ef03b2202aa139e815459443b3b12f8d62e40f3f97200447fbb4f65c4e1cdd6f",
+    "79898f2acd11c684ed9cf34f3b9aa49c58a776b3b6c1509fb1325cd37f121dc1"
   ]
 }
