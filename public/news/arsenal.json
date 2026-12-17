@@ -1,12 +1,104 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-17T03:32:15.814Z",
+  "updatedAt": "2026-12-17T10:32:39.466Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "33794d1c58571e80cd659f021e7e9b84cc8fde6123dd91e8ac908f689cd06d89",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Match of the Week: Henry downs Red Devils",
+      "summaryEn": "Watch every moment from our incredible match v Manchester United in the Premier League on November 25, 2001",
+      "bodyEn": [
+        "Every week, we'll revisit a classic fixture from our past and give you the chance to watch it all over again. This week, we're going back to November 25, 2001, when we took on title rivals Manchester United.",
+        "Having gone toe-to-toe over the past four seasons, we took on Manchester United in November 2001 for the latest instalment for a heated rivalry.",
+        "Neither side had started the season in their usual groove, but this showdown at Highbury was a chance for one of these heavyweight boxers to land the first blow in the formative title race.",
+        "Let's set the scene on what proved to be a classic Highbury night!",
+        "SETTING THE SCENE",
+        "We may have gone into this huge clash as the league's second top scorers, but we found ourselves down in seventh place after going winless in our last three matches.",
+        "That included giving up leads against Blackburn, Sunderland and Tottenham, as well as losing 4-2 at home to Charlton Athletic.",
+        "Manchester United came into the season off the back of three straight Premier League titles, but their pursuit of four-in-a-row had also hit a wall following defeats to Newcastle, Bolton and league leaders Liverpool.",
+        "However, with the top nine teams all separated by just three points, a victory at Highbury could see us return to the top of the table.",
+        "THE LINE-UPS",
+        "Arsene Wenger made a few changes after we were pegged back late at White Hart Lane.",
+        "Stuart Taylor replaced Richard Wright in goal, youngster Matt Upson came in for Martin Keown in defence to partner Sol Campbell, Freddie Ljungberg was in for Giles Grimandi and there was the return of Thierry Henry, who partnered Nwankwo Kanu as the pair replaced Sylvain Wiltord and Dennis Bergkamp.",
+        "Sir Alex Ferguson also made changes to his Man United line-up after beating Leicester the week before. Mikael Silvestre was in for Dennis Irwin at full-back, with Juan Sebastian Veron and Quinton Fortune coming in for Dwight Yorke and Ryan Giggs.",
+        "Arsenal: Stuart Taylor, Ashley Cole, Lauren, Sol Campbell, Matt Upson, Ray Parlour, Patrick Vieira, Freddie Ljungberg, Robert Pires, Thierry Henry, Nwankwo Kanu.",
+        "Substitutes: Graham Stack, Gio van Bronckhorst, Giles Grimandi, Dennis Bergkamp, Sylvain Wiltord.",
+        "Manchester United: Fabien Barthez, Gary Neville, Laurent Blanc, Wes Brown, Mikael Silvestre, David Beckham, Juan Sebastian Veron, Roy Keane, Quinton Fortune, Paul Scholes, Ruud van Nistelrooy.",
+        "Substitutes: Roy Carroll, Nicky Butt, Phil Neville, Ole-Gunnar Solskjaer, Dwight Yorke.",
+        "HOW THE TABLE LOOKED",
+        "UK NUMBER ONE",
+        "S Club 7's new track, Have You Ever, came straight in at UK number one the night we played Manchester United, knocking If You Come Back, by Blue, off top spot.",
+        "After watching this classic, check out our previous Match of the Week, when we played out an incredible 5-4 win over Tottenham in 2004!"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/5c4d487d89a3-london-united-kingdom-arsenals-french-striker-thierry-henry-rounds-manchester-u.webp",
+      "author": "Charlie Peat",
+      "publishedAt": "2026-12-17T09:51:02.287Z",
+      "url": "https://www.arsenal.com/news/match-of-the-week-henry-downs-red-devils-aD1Q78Z4vfJH",
+      "source": "Arsenal.com",
+      "titleZh": "本周比赛：亨利击溃红魔",
+      "summaryZh": "重温2001年11月25日英超对阵曼联的精彩瞬间。",
+      "bodyZh": [
+        "每周，我们都会回顾一场过去的经典比赛，并让你有机会再次观看。本周，我们将回到2001年11月25日，当时我们迎战争冠对手曼联。",
+        "在过去四个赛季里展开激烈角逐后，我们在2001年11月迎来了这场火药味十足的宿敌对决。",
+        "双方本赛季的开局均未达到平时最佳状态，但在海布里的这场对决是这两支重量级球队在早期争冠战中拔得头筹的机会。",
+        "让我们回顾一下那个注定成为海布里经典的夜晚！",
+        "赛前背景",
+        "尽管我们以联赛第二多进球数进入这场焦点战，但在经历各项赛事三场不胜后，我们的排名下滑到了第七位。",
+        "这包括在对阵布莱克本、桑德兰和托特纳姆热刺时痛失领先优势，以及主场2-4不敌查尔顿。",
+        "曼联带着英超三连冠的背景进入本赛季，但在输给纽卡斯尔、博尔顿和领头羊利物浦后，他们冲击四连冠的脚步也遭遇了挫折。",
+        "然而，积分榜前九名的球队仅相差三分，如果在海布里取胜，我们将重返积分榜榜首。",
+        "双方首发阵容",
+        "在白鹿巷遭遇对手绝平后，温格对阵容做出了一些调整。",
+        "斯图尔特·泰勒顶替理查德·赖特把守大门，年轻球员马修·厄普森顶替马丁·基翁与索尔·坎贝尔搭档防线，弗雷德里克·永贝里顶替吉勒·格里芒迪，蒂埃里·亨利伤愈复出与恩万科沃·卡努搭档，两人取代了西尔万·维尔托德和丹尼斯·博格坎普。",
+        "在击败莱斯特城一周后，亚历克斯·弗格森爵士也对曼联首发阵容进行了调整。米卡埃尔·西尔维斯特顶替丹尼斯·欧文出任边后卫，胡安·塞巴斯蒂安·贝隆和昆顿·福琼顶替德怀特·约克和瑞安·吉格斯。",
+        "阿森纳：斯图尔特·泰勒、阿什利·科尔、劳伦、索尔·坎贝尔、马修·厄普森、雷·帕洛尔、帕特里克·维埃拉、弗雷德里克·永贝里、罗伯特·皮雷、蒂埃里·亨利、恩万科沃·卡努。",
+        "替补：格雷厄姆·斯塔克、乔瓦尼·范布隆克霍斯特、吉勒·格里芒迪、丹尼斯·博格坎普、西尔万·维尔托德。",
+        "曼联：法比安·巴特兹、加里·内维尔、洛朗·布兰科、韦斯·布朗、米卡埃尔·西尔维斯特、大卫·贝克汉姆、胡安·塞巴斯蒂安·贝隆、罗伊·基恩、昆顿·福琼、保罗·斯科尔斯、鲁德·范尼斯特鲁伊。",
+        "替补：罗伊·卡罗尔、尼基·巴特、菲尔·内维尔、奥勒-贡纳尔·索尔斯克亚、德怀特·约克。",
+        "积分榜形势",
+        "英国单曲榜首",
+        "在我们对阵曼联的当晚，S Club 7的新歌《Have You Ever》空降英国单曲榜榜首，拉下了Blue的《If You Come Back》。",
+        "在观看完这场经典比赛后，快来看看我们之前的本周比赛回顾，我们在2004年以5-4的比分惊天击败托特纳姆热刺！"
+      ],
+      "translationSourceHash": "8877a5571f0a7b5a3f513c86c71b97e740618e6214026edc3995a459b345caa2",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-17T10:32:38.245Z"
+    },
+    {
+      "id": "9f9d8d893e69f9f576393f76cba6e9dc7aede7aceb526df3b40106dea326f758",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Stream U21s against Manchester City on Friday night",
+      "summaryEn": "Our young Gunners face the Citizens looking to close the gap on the top 16",
+      "bodyEn": [
+        "Our under-21s face Manchester City in the Premier League 2 on Friday night, and you can stream the action live on The Arsenal and Arsenal.com.",
+        "A 2-0 defeat to Newcastle United last time out dropped us to 25th in the table, but in a very tight league, we're only four points off the top 16 play-off places.",
+        "We'll face rivals City at Mangata Developments Stadium on Friday, looking to strike a blow to the side that has eliminated us from the play-offs in each of the last two seasons.",
+        "Coverage of the match will start from 6.55pm (UK) ahead of the 7pm kick-off, so make sure to tune in live on The Arsenal or on Arsenal.com to start your weekend with some PL2 football!"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/a39439f8410d-borehamwood-england-elijah-upson-of-arsenal-during-the-pl2-match-between-arsena.webp",
+      "author": "Connor Booth",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://www.arsenal.com/news/stream-u21s-against-manchester-city-on-friday-night-aW0K27y3dzXH",
+      "source": "Arsenal.com",
+      "titleZh": "周五晚观看U21对阵曼城的比赛直播",
+      "summaryZh": "我们的年轻枪手将迎战曼城，力争缩小与前16名的差距。",
+      "bodyZh": [
+        "周五晚，我们的U21青年队将在英超2级联赛中对阵曼城，您可以通过The Arsenal和Arsenal.com观看比赛的现场直播。",
+        "上一场以0-2不敌纽卡斯尔联后，我们的排名下滑至积分榜第25位，但在竞争激烈的联赛中，我们距离前16名附加赛区仅有4分之差。",
+        "周五，我们将在曼加塔发展体育场（Mangata Developments Stadium）迎战死敌曼城，力求给在过去两个赛季中将我们淘汰出附加赛的对手沉重一击。",
+        "比赛转播将于英国时间下午6点55分开始，7点正式开球，请务必准时锁定The Arsenal或Arsenal.com观看直播，开启您的英超2级联赛周末时光！"
+      ],
+      "translationSourceHash": "cc58f33457d7986ef022fe3e8dc8f559f9d5923e56691e658a453c646eb9afc6",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-17T10:32:39.459Z"
+    },
     {
       "id": "0b7beb2e587ed67dbd1837214f1e67361afb089a46aad077b51f1b30eaa02531",
       "teamId": "arsenal",
@@ -459,33 +551,6 @@
       "translatedAt": "2026-12-16T23:34:58.605Z"
     },
     {
-      "id": "dc589ca2bae90fb59d31a2d3a730a423a756871fc09b499c1963372ea2b2a277",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Bench Cam: Mikel reacts to big win over Bournemouth",
-      "summaryEn": "Check out our Bench Cam feature, looking at Mikel Arteta's reactions to our 4-1 win over Bournemouth",
-      "bodyEn": [
-        "We returned to winning ways with a stunning 4-1 win over Bournemouth in the Premier League, and you can see how Mikel reacted to the victory in our latest episode of Bench Cam!",
-        "The boss saw his side convert two penalties, through Kai Havertz and Martin Odegaard, celebrated Bruno Guimaraes finding the net before our skipper bagged his 50th goal in Arsenal colours.",
-        "See what else the boss got up to on the sidelines by pressing play in the video above!"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/daf1a276ce0c-london-england-marco-rose-manager-of-bournemouth-and-mikel-arteta-manager-of-ar.webp",
-      "author": "Charlie Peat",
-      "publishedAt": "2026-12-15T09:58:38.417Z",
-      "url": "https://www.arsenal.com/news/bench-cam-mikel-reacts-to-big-win-over-bournemouth-aNGBp4J03JcI",
-      "source": "Arsenal.com",
-      "titleZh": "替补席镜头：米克尔对大胜伯恩茅斯的反应",
-      "summaryZh": "观看替补席镜头，关注米克尔·阿尔特塔对4-1大胜伯恩茅斯的反应。",
-      "bodyZh": [
-        "我们在英超联赛中以4-1的比分大胜伯恩茅斯重回胜轨，您可以在最新一期的替补席镜头中看到米克尔对这场胜利的反应！",
-        "主帅看到他的球队通过凯·哈弗茨和马丁·厄德高罚入两粒点球，在我们的队长攻入其阿森纳生涯的第50球之前，庆祝了进球。",
-        "点击上方视频，看看主帅在场边还有哪些举动！"
-      ],
-      "translationSourceHash": "a807f65b6c7515f02796099089d012b480d0b6437f3994a2076b408d5b15edbc",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-16T17:36:46.193Z"
-    },
-    {
       "id": "797bc46ea5ce8dc06461a458c25e354b157892af25cf8c5d896ba8fecc033c8f",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -882,59 +947,6 @@
       "translatedAt": "2026-12-14T01:22:14.389Z"
     },
     {
-      "id": "79898f2acd11c684ed9cf34f3b9aa49c58a776b3b6c1509fb1325cd37f121dc1",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Josh Smith reflects on dramatic victory over Birmingham City",
-      "summaryEn": "Hear from Arsenal under-18s coach Josh Smith after our win over Birmingham City",
-      "bodyEn": [
-        "Josh Smith praised our players' resilience after we came from behind to secure a dramatic 3-2 victory over Birmingham City in the West Midlands.",
-        "Mylo Bernard gave us an early lead before the hosts turned the game around in the second half. However, Callan Hamill restored parity before Vincent Joseph struck late on to complete our comeback and secure all three points.",
-        "Reflecting on the performance, Smith acknowledged the challenge posed by a stubborn Birmingham side, who made it difficult for us to play through their defensive shape. He felt our final pass and movement in the attacking third could have been better, but was pleased with the different approaches his players used to create opportunities.",
-        "\"We felt as staff that it was a performance that was up and down and inconsistent at times, but credit to Birmingham, they were extremely stubborn,\" he explained.",
-        "\"They didn't give us a lot of space to play through, so we had to try different options. I thought the execution in our final pass or that final run was slightly off today.",
-        "\"But we said to the players at half-time that there's more than one way to score. In terms of counter-pressing, counter-attacks and set-pieces, we had to find different ways.\"",
-        "Smith also highlighted the impact of our substitutes, who helped turn the game in our favour, while praising the players who had recovered from Wednesday's fixture against Real Madrid to feature again.",
-        "\"The substitutes who came on made a real impact and contributed to the second and third goals. It was a positive team performance, and we give credit to the boys because quite a few of them played on Wednesday against Real Madrid.",
-        "\"For them to bounce back and go again, we're pleased.\"",
-        "Our three goals came through different attacking situations, something Smith believes is an important part of the players' development as they continue their journey through the Academy. He stressed the importance of being adaptable in possession and developing the confidence to vary their approach depending on the opposition.",
-        "\"It's about trusting the process of what we're doing, especially our behaviours around the box,\" he said.",
-        "\"Having that variation to sometimes play short and sometimes play longer, whether that's through counter-pressing or set-pieces, is important. When you look at the first team, teams quite often sit off against them. It's about trying to provide opportunities for these boys to make that next step up in terms of the experiences they'll get here.\"",
-        "We now turn our attention to next week's trip to Fulham, with Smith keen to see his players maintain their standards and approach the final fixture before the Christmas break with the right mentality.",
-        "\"It's about having that mentality again. I thought there was a little bit of complacency that set in today, so it's about resetting our attitude and making sure we're ready to go again,\" he said.",
-        "\"The first half of the season has been outstanding for some of these players. They've had experiences across the under-17s, under-18s and under-19s, with a few also featuring for the Under-21s.",
-        "\"It's about that final push this week before the players start to have a little break over Christmas.\""
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/b61338175e10-gettyimages-2298953147.webp",
-      "author": "Brian Matovu",
-      "publishedAt": "2026-12-12T14:45:00.000Z",
-      "url": "https://www.arsenal.com/news/josh-smith-reflects-on-dramatic-victory-over-birmingham-city-asuTr8e4M2Fq",
-      "source": "Arsenal.com",
-      "titleZh": "乔什·史密斯谈逆转击败伯明翰城",
-      "summaryZh": "阿森纳U18教练乔什·史密斯谈球队逆转取胜",
-      "bodyZh": [
-        "在西米德兰兹郡以3比2逆转战胜伯明翰城后，乔什·史密斯称赞了球员们的韧性。",
-        "迈洛·伯纳德率先为我们取得领先，随后主队在下半场将比分反超。然而，卡兰·哈米尔扳平了比分，接着文森特·约瑟夫在尾声阶段绝杀，完成了我们的逆转并全取三分。",
-        "回顾这场比赛，史密斯承认顽强的伯明翰城给我们制造了挑战，他们让我们很难通过传球来打破防守阵型。他认为我们在进攻三区最后的传球和跑位本可以更好，但对球员们为创造机会所采用的不同战术方式感到满意。",
-        "他解释道：“教练组认为这是一场表现起伏不定、有时不够稳定的比赛，但我们要称赞伯明翰，他们极其顽强。”",
-        "“他们没有给我们留下太多传球空间，所以我们必须尝试不同的选择。我认为今天我们最后一脚传球或最后一下插上的执行力稍微欠缺了一点。”",
-        "“但我们在中场休息时告诉球员们，进球不止一种方式。在反抢、反击和定位球方面，我们必须找到不同的方法。”",
-        "史密斯还强调了替补球员的作用，他们帮助球队扭转了局势，同时他也称赞了从周三对阵皇家马德里的比赛中恢复过来并再次出场的球员。",
-        "“替补上场的球员产生了真正的效果，并为第二和第三粒进球做出了贡献。这是一场积极的团队表现，我们要赞扬这些小伙子们，因为其中不少人在周三刚踢了对阵皇家马德里的比赛。”",
-        "“对于他们能够调整状态再次出战，我们感到很高兴。”",
-        "我们的三个进球来自不同的进攻情况，史密斯认为这是球员们在青训营不断成长过程中重要的一部分。他强调了在控球时保持适应能力以及培养根据不同对手调整战术的信心的重要性。",
-        "他说：“这是关于信任我们正在做的事情的进程，尤其是我们在禁区周围的行为。”",
-        "“拥有这种多样性，有时短传，有时长传，无论是通过反抢还是定位球，都是很重要的。当你看看一线队时，对手往往会回收防守。这是为了给这些男孩们提供机会，让他们在未来的经历中迈出通往下一步的步伐。”",
-        "现在我们将注意力转向下周客场对阵富勒姆的比赛，史密斯希望球员们能保持标准，以正确的心态迎接圣诞假期前的最后一场比赛。",
-        "他说：“关键是要再次具备这种心态。我认为今天出现了一点自满情绪，所以我们要重置心态，确保我们准备好再次出发。”",
-        "“对于其中一些球员来说，赛季的上半程是出色的。他们经历过U17、U18和U19的比赛，还有几个人为U21出场过。”",
-        "“在球员们开始享受圣诞假期之前，这周是最后的冲刺。”"
-      ],
-      "translationSourceHash": "c4f817287250e04438ee086480dc1e499e5bc46bea7f1f1cded62a6c207ed338",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-17T03:32:15.812Z"
-    },
-    {
       "id": "549801b818fcaa232402ba1aabbcdff86a02b917d03ac22674c1866d1faa8103",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -1036,5 +1048,8 @@
       "translatedAt": "2026-12-12T05:50:25.878Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "33794d1c58571e80cd659f021e7e9b84cc8fde6123dd91e8ac908f689cd06d89",
+    "9f9d8d893e69f9f576393f76cba6e9dc7aede7aceb526df3b40106dea326f758"
+  ]
 }
