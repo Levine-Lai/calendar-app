@@ -1,12 +1,81 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-18T17:54:54.606Z",
+  "updatedAt": "2026-12-18T21:55:18.896Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "07f6bca70c9be36f73edd4fccf6bac2b9fb00ca20101cf35e0551b40ee980814",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "U21s report: Arsenal 2-3 Manchester City",
+      "summaryEn": "Our young Gunners lose out in a closely fought Premier League 2 contest",
+      "bodyEn": [
+        "Our young Gunners were narrowly beaten 3-2 by Manchester City in a closely fought Premier League 2 contest at the Mangata Developments Stadium.",
+        "Ife Ibrahim headed us into the lead after 20 minutes from a corner delivery, before Brooklyn Feuba and Ryan McAidoo turned the game around before half-time.",
+        "Harriman-Annous got on the scoresheet midway through the second half, but Feuba struck in the closing minutes to snatch a late win and take all three points back north.",
+        "FIRST HALF",
+        "A quick attack from kick-off saw Harriman-Annous run in behind the visitors' back line before opening up his body to aim for the far post. His effort beat a diving Max Chabot but narrowly missed the target.",
+        "We found our opener from an inch-perfect James Scanlon corner, with his inswinging delivery met perfectly by Ibrahim, who directed his header down into the bottom-left corner.",
+        "City found an equaliser five minutes later, when McAidoo sent a low cross into the area and picked out an unmarked Feuba, who smashed an effort centrally past Jack Porter.",
+        "Harriman-Annous used his lightning pace to get in behind once again, shrugging off Kaden Braithwaite before firing towards the near post, but Chabot was equal to his effort and palmed it behind.",
+        "A lively McAidoo cut inside from the right in first-half stoppage time and beat Porter from a tight angle, with the goalkeeper having only just returned to his feet after taking a boot to the face. The finish gave the Mancunians a narrow lead heading into the break.",
+        "SECOND HALF",
+        "Another chance from a corner came through Scanlon, whose delivery was met at the back post by Harriman-Annou and brought down neatly, but our striker snatched at his shot, giving the City no. 1 a comfortable save.",
+        "A superb last-ditch tackle from Josh Ogunnaike denied McAidoo a golden opportunity, as he caught the winger unawares, picked his pocket and coolly turned over possession.",
+        "A superb counter-attack saw Harriman-Annous find space in behind our opponents' defence, a move quickly becoming his trademark, before slotting his shot inside the near post to level at 2-2.",
+        "An end-to-end finish saw both sides push for all three points, but City found the decisive goal, with Feuba completing his brace at the back post.",
+        "WHAT IT MEANS",
+        "The defeat sees us stay in 25th place on 7 points, just outside the cross-category play-off qualifying positions.",
+        "WHAT'S NEXT",
+        "We travel to Wycombe Wanderers for our EFL Trophy Round of 32 clash on Tuesday, December 22, as we compete in the knockout stages for the first time since the competition's reformat.",
+        "​Kick-off at Adams Park is scheduled for 7pm (UK time).",
+        "LINE-UPS",
+        "Arsenal XI: Porter (Nygaard 45), Hamill, Ogunnaike, Clarke (Murisa 72), Upson (Mbala 62), Ibrahim (Hashi 78), Nwaneri, Julienne, Harriman-Annous, Agustien (Bernard 78), Scanlon.",
+        "Subs: Mooney.",
+        "Manchester City XI: Chabot, Henderson-Hall, Parker, Braithwaite, Headley (Thomas 81), Miles (Fapetu 90), McAidoo, F. Samba (T. Samba 81), Lamb, Oliver, Feuba.",
+        "Subs: Vickery, Courtman, Midwood, Dunbar-McDonald."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/b440555d0272-whatsapp-image-2026-12-18-at-193640.webp",
+      "author": "Tom Keens",
+      "publishedAt": "2026-12-18T20:56:56.696Z",
+      "url": "https://www.arsenal.com/news/u21s-report-arsenal-2-3-manchester-city-a2XDp5I5yIHA",
+      "source": "Arsenal.com",
+      "titleZh": "U21青年队战报：阿森纳 2-3 曼城",
+      "summaryZh": "阿森纳U21在英超2联赛中以2-3惜败于曼城。",
+      "bodyZh": [
+        "在曼加塔发展球场进行的英超2联赛中，我们的年轻枪手以2-3的微弱劣势不敌曼城。",
+        "比赛进行到第20分钟时，易卜拉欣接角球头球破门为我们取得领先，随后布鲁克林·弗伊巴和瑞安·麦卡杜在半场结束前逆转了比分。",
+        "哈里曼-阿努斯在下半场中段取得进球，但弗伊巴在比赛尾声阶段破门完成绝杀，将三分带回北方。",
+        "上半场",
+        "开场后的快速进攻中，哈里曼-阿努斯反越位插入客队防线身后，随后调整身体远射球门远角。他的射门越过了扑救的马克斯·沙博特，但稍稍偏出目标。",
+        "我们通过詹姆斯·斯坎龙精准的角球取得了首开纪录的进球，他开出的内旋球准确找到易卜拉欣，后者头球攻门直入左下角。",
+        "五分钟后曼城扳平了比分，当时麦卡杜送出低平球传中找到无人盯防的弗伊巴，后者中路抽射攻破杰克·波特的十指关。",
+        "哈里曼-阿努斯利用闪电般的速度再次突破至防线身后，甩开卡登·布雷思韦特后近角抽射，但沙博特做出神扑将球托出底线。",
+        "活跃的麦卡杜在上半场补时阶段从右路内切，在小角度击败了波特，此时这位门将因面部遭到鞋钉踢击才刚刚站起身来。这个进球让曼彻斯特球队带着微弱领先进入中场休息。",
+        "下半场",
+        "另一次角球机会同样来自斯坎龙，他的传球在后点被哈里曼-阿努斯接到并稳稳卸下，但我们的前锋仓促起脚，被曼城门将轻松没收。",
+        "乔什·奥古奈克一次精彩的门线前解围阻止了麦卡杜的绝佳机会，他神不知鬼听地断下这名边锋的球并冷静化解了危机。",
+        "一次出色的反击中，哈里曼-阿努斯在对手防线身后找到空间（这一招正逐渐成为他的招牌），随后将球推入近角，将比分扳为2-2。",
+        "随后的对攻战中双方都在全力争夺三分，但曼城打入了制胜球，弗伊巴在后点完成了梅开二度。",
+        "积分榜形势",
+        "这场失利后我们积7分继续排名第25位，处于跨级别附加赛资格区之外。",
+        "接下来",
+        "我们将于12月22日星期二客场对阵韦康比流浪者，进行英格兰联赛锦标赛32强战，这也是自该赛事改制以来我们首次晋级淘汰赛阶段。",
+        "亚当斯公园球场的比赛定于英国时间晚上7点开球。",
+        "首发阵容",
+        "阿森纳首发：波特（尼高尔 45）、哈米尔、奥古奈克、克拉克（穆里萨 72）、厄普森（姆巴拉 62）、易卜拉欣（哈希 78）、恩瓦内里、朱利安、哈里曼-阿努斯、阿古斯蒂安（伯纳德 78）、斯坎龙。",
+        "替补：穆尼。",
+        "曼城首发：沙博特、亨德森-霍尔、帕克、布雷思韦特、海德利（托马斯 81）、迈尔斯（法佩图 90）、麦卡杜、F·桑巴（T·桑巴 81）、兰姆、奥利弗、弗伊巴。",
+        "替补：维克里、科特曼、米德伍德、邓巴-麦克唐纳。"
+      ],
+      "translationSourceHash": "c6dd387054ebfcb5bb9bc764a56bf8d28ac51093aa4c29be19ade876fa817e1a",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-18T21:54:50.043Z"
+    },
     {
       "id": "0e02234bc45343703967537e4af59f8ce8e6460d7bd804d4ba51361f9463b616",
       "teamId": "arsenal",
@@ -31,9 +100,24 @@
       "publishedAt": "2026-12-18T17:00:00.000Z",
       "url": "https://www.arsenal.com/news/nick-cushing-appointed-arsenal-women-head-coach-abCBG9C5mLjq",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "尼克·库什林出任阿森纳女足主教练",
+      "summaryZh": "我们高兴地确认，尼克·库什林被任命为阿森纳女足一线队主教练。",
+      "bodyZh": [
+        "我们非常高兴地确认，尼克·库什林（Nick Cushing）已被任命为我们女足一线队的主教练。",
+        "尼克从NWSL球队丹佛峰加盟，他与阿森纳签约至2028/29赛季结束。他将在球队结束冬歇期回归之前正式接手球队。",
+        "“我非常自豪能来到这里，”尼克表示。“阿森纳是一家伟大的俱乐部，也是女足界最大的俱乐部之一。长期以来，它在这个国家树立了行业标准，我对这段历史以及所有建立这一切的人充满敬意。”",
+        "“我要感谢俱乐部给我这个机会。我很高兴能重返英超（WSL）。我很了解这个联赛，也知道赢得冠军有多么艰难。我会将在国内以及美国多年来学到的所有经验带到这里，来帮助这支团队。”",
+        "“这支球队拥有真正的实力。我会对自己、球员以及周围的每个人提出最高的要求。我们希望不断进步、不断前行，并最终赢得冠军。这就是阿森纳的意义所在。”",
+        "“这里的球迷非常了不起。酋长球场的上座人数改变了英国女足运动的发展可能，我等不及要站在场边，感受到身后源源不断的支持。”",
+        "尼克在女足领域拥有丰富的经验。在2013年至2020年执教曼城七年期间，他赢得了国内女子足坛的三项主要锦标，其中包括在2016年以不败战绩夺得英超（WSL）冠军。",
+        "尼克还拥有男子足球的执教经验。他于2020年加入纽约城担任助理教练，并于2022年被任命为主教练，在美职联（MLS）季后赛和中北美洲及加勒比海冠军联赛中积累了宝贵经验。",
+        "在重返曼城担任临时主教练之后，尼克于2025年8月出任丹佛峰主教练，带队征战其在NWSL的处子赛季。丹佛在经历了进球如潮的首个赛季后，以新俱乐部的最高积分纪录遗憾错失季后赛。",
+        "“尼克拥有丰富的经验，是引领我们女足一线队进入下一个篇章的正确人选，”我们的首席执行官理查德·加利克（Richard Garlick）表示。“我们的目标是在我们伟大球迷的激励下，持续为赢得重要奖杯而战，球迷们对球队的支持我们永远铭记在心。有尼克担任我们的新主教练，我们对本赛季余下的比赛充满乐观和雄心。”",
+        "“我们很高兴任命尼克为我们的新主教练，”我们的女足总监克莱尔·惠特利（Clare Wheatley）表示。“尼克是一位极具才华且备受尊敬的主教练，在球员培养和提升精英足球环境标准方面有着出色的战绩。我们欢迎尼克和他的家人来到阿森纳，并祝愿他在一切顺利。”"
+      ],
+      "translationSourceHash": "4f70c26f0898c2c9d0a4e5c27acc09bb94ff02b97c415d53da1ef857fdd3a242",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-18T21:54:53.168Z"
     },
     {
       "id": "16c647e42e6f0aac33ab384f23fb7b7c200a632293fb46eb4512b42d1cb9418a",
@@ -54,9 +138,19 @@
       "publishedAt": "2026-12-18T15:51:22.000Z",
       "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
       "source": "The Guardian",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "阿尔特塔坚信“危险”的曼联不会降级",
+      "summaryZh": "阿尔特塔认为曼联不会降级，并警告球队周日不可轻敌。",
+      "bodyZh": [
+        "在周日于酋长球场进行的英超比赛之前，阿尔特塔表达了对老朋友波切蒂诺的支持，相信他能带领曼联摆脱降级区，并警惕不能低估对手的威胁。",
+        "上赛季在迈克尔·卡里克的带领下，曼联在客场以3-2击败了阿森纳，但本赛季他们尚未在客场取得联赛胜利。波切蒂诺在少年时期曾与阿尔特塔在巴黎圣日耳曼租借效力时做过队友，他于上个月接替了卡里克的职务。在执教曼联各项赛事七场比赛遭遇四场失利后，他将率领曼联做客酋长球场。曼联各项赛事已经连续18场比赛都有失球，这是他们自1964年2月以来最长的连续不零封纪录，目前排名积分榜第19位，在酋长球场开球时甚至可能垫底。",
+        "阿尔特塔表示：“不会的（曼联不会降级）。首先，因为我对这位主教练相当了解。考虑到这家足球俱乐部的历史，当他们需要竞争并齐心协力取得成果时，我认为他们会做到的。而且考虑到他们的阵容、个人球员以及赢得比赛的能力，就是这样。”",
+        "马修斯·库尼亚在今年1月攻入绝杀进球，帮助曼联爆冷击败阿森纳。阿尔特塔表示，部分由于这个结果，尽管他们领先排名第二的曼城6分，球队在周日的比赛中也不能把胜利视为理所当然。“（曼联）非常危险。我们已经和球员们讨论过这一点，并且对此有着清醒的认识，”他说，“毫无疑问。我们也有去年的例子，看看酋长球场发生了什么。所以我们不需要别的了。我们现在完全清楚这一点。这也取决于我们在周日以应有的方式去比赛、去竞争，并全取三分。”",
+        "阿尔特塔透露，萨卡应该“很快”恢复训练，但由于腿部肌肉受伤已缺阵两个月，目前尚不确定这位英格兰前锋何时能重返赛场。他还确认，阿森纳已经与队长厄德高就续约问题展开了谈判。厄德高的合同将于2028年到期。",
+        "阿尔特塔说：“这就是目标。他非常清楚我们对他的看法，我对他的看法，以及他的球队对他的看法，我希望把这件事办妥。”"
+      ],
+      "translationSourceHash": "1e37af0c8571d8256aa661ce797f9c3578be48dcebfb0726fcad03e5589316d5",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-18T21:55:05.172Z"
     },
     {
       "id": "42283a6585546ecbcbd40317b1353cec3ee1ef2fd17036fda97c3b787d586043",
@@ -166,9 +260,26 @@
       "publishedAt": "2026-12-18T14:32:11.685Z",
       "url": "https://www.arsenal.com/news/mikel-reflects-on-seven-special-years-in-charge-aT8yK5z9Xg0e",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "阿尔特塔回顾执教阿森纳七年的“特殊”时光",
+      "summaryZh": "阿尔特塔谈到执教阿森纳七年的感悟，并表达了为俱乐部带来更多成功的雄心。",
+      "bodyZh": [
+        "米克尔·阿尔特塔自2019年12月上任以来即将迎来执教阿森纳的第七个年头。在对阵曼联的比赛前，主教练对一路上支持他的人们表达了感激之情。",
+        "阿尔特塔在酋长球场收获了执教红魔的第一场胜利，此后他带领球队取得了200多场胜利，并赢得了足总杯和英超联赛冠军。",
+        "阿尔特塔在谈到执教时光时表示：“这很特殊，我热爱其中的每一分钟。时间过得真快。”",
+        "“发生了很多事，有很多值得感激的人，尤其是那些迄今为止分享这段旅程的人，当然，还有很多事情要做。”",
+        "这位主教练于10月在北伦敦续签了合同，在赢得英超联赛几个月后，他将自己的长期未来交给了我们。",
+        "用他自己的话说，虽然他热爱其中的每一分钟，但米克尔承认，当年刚加入我们时，他并不知道自己是否会成为顶级联赛中任职时间最长的教练。",
+        "“如果你一周前问我这个问题，我会说是的。七年前，我毫无头绪。”",
+        "“这是一份在各个层面上都有着非凡要求的工作和角色。首先是你对自己提出的要求，然后是球员、教练组以及周围每个人提出的要求，你几乎必须一天一天来过。”",
+        "“你需要通过行动、行为、对待他人以及激励他人的方式，尤其是赢得大量足球比赛，来赢得第二天继续留在这里的权利。否则，在这个级别的俱乐部待这么久是不可能的。”",
+        "在执教满七年之际，主教练多次表达了渴望带来更多成功和奖杯的愿望。",
+        "当被问及未来的心态时，主教练重申，在俱乐部本赛季追逐更多荣誉的过程中，他的雄心与俱乐部每个人的目标是一致的。",
+        "“显然我已经和俱乐部长期签约了，因为这是我的意愿，这也是俱乐部想要的。”",
+        "“我们拥有前进的雄心和愿景，但话说回来，这并不意味着你不需要每天都去争取留在这里的权利。”"
+      ],
+      "translationSourceHash": "a4710f2ea8cbc962c73de0a4a7c20e65eac61f31d02e329ede690dd1548871ca",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-18T21:55:08.165Z"
     },
     {
       "id": "0de40bb3094710cfc38a69766eeefbe39b44ee474ec04115249f301a6e4f39fa",
@@ -211,9 +322,41 @@
       "publishedAt": "2026-12-18T14:16:23.942Z",
       "url": "https://www.arsenal.com/news/every-word-of-mikels-pre-manchester-united-press-conference-aP4sq3h9x6Mk",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "阿尔特塔赛前新闻发布会全文",
+      "summaryZh": "阿森纳主帅阿尔特塔出席对阵曼联的赛前新闻发布会，谈到了球队伤情、合同情况及对手近况。",
+      "bodyZh": [
+        "米克尔·阿尔特塔周五在索布哈地产训练基地出席了对阵曼联的赛前新闻发布会。",
+        "我们的主帅分享了最新的球队动态，谈到了对毛里西奥·波切蒂诺麾下球队的看法等等。",
+        "以下是他针对以下话题的发言……",
+        "关于周日迎来执掌球队七周年纪念：这很特别。我享受每一分钟。时间过得真快，发生了许多事，有很多值得感激的人，特别是那些迄今为止与我同行的人，当然未来还有更多的事情要做。",
+        "关于萨卡的恢复情况：他很快就会回来参加训练。",
+        "关于他是否会出场：我不知道他能否出场或进入大名单，但能够回到训练场附近，我想这很快就会实现。",
+        "关于廷贝尔续约：同样，我要说这很特别，因为他不仅具备很多作为球员的素质，还拥有出色的性格和个性。我认为俱乐部为官宣制作的视频很好地反映了尤里恩的为人以及他对俱乐部的代表性。",
+        "关于厄德高的续约进展：是的，显然谈判正在进行中。我认为对于俱乐部来说，特别是安德烈（贝尔塔），与他的经纪人进行这种沟通，马丁在这里非常非常开心。我们很高兴，我也为拥有他在队中感到骄傲，我们将继续推进，希望最终能有一个好的结果。",
+        "关于这是否会在一月到夏天之间完成：是的，我希望如此。这就是目标。他非常清楚我们对他的看法、我对他的看法以及他的队友对他的看法，我们需要把这件事办成。",
+        "关于谁来主罚点球：我们采取责任共担。这不由我决定，我们有三名罚点球手，取决于当时的心情和比赛的走势。他们有能力做到这一点，并且在成功时承担起了责任。",
+        "关于米克尔是最后一个在单场比赛中打入两粒点球的阿森纳球员：那已经是过去的事了。",
+        "关于同一名球员在单场比赛中罚两个点球是否可以：如果他们有这种感觉，那就是正确的做法。",
+        "关于为什么曼联遇到困难：这不是我能评判的。如果我必须评估我最近看到的比赛，特别是他们的表现以及他们取得的结果，他们本该得到比现在多得多的东西。我认为有很多证据可以支持这一点，但正如我所见以及所有分析过他们的教练所见，他们在某些时刻运气不佳，未能从比赛中收获更多，特别是他们开局的方式以及比赛对他们局势的转变。因此，首先我对这家俱乐部、对他们拥有的球队以及对我非常了解的主帅致以崇高的敬意，因为当你处于那种情况时你会有很多需求，这也确保了我们的雄心要大得多。",
+        "关于他是否认为他们会降级：不会。",
+        "关于左翼是否是一月份我们正在寻找的位置：这是给斯坦和约什的问题。",
+        "关于谁帮助球员对场上变化做出快速反应：这需要时间，取决于你场上的人员配置。但这是一个重要观点，基于此，通过不同位置的球员，我们可以产生他们将要做什么、将选择谁的不可预测性。我们在这方面做了工作，以便能够朝着有利于我们的方向解决任何情况。这也是我们与许多主帅和球队共同面临的挑战。",
+        "关于我们是否预期会面对曼联的大量射门：肯定会阻止。因为你知道他们锋线具备的实力以及他们的能力。当你看到统计数据时，他们在英超顶级球队中所创造的数据表明他们是这方面最好的球队之一。我并不感到惊讶，因为他们有能力做到这一点。",
+        "关于本·怀特如何影响他身旁队友的表现：进攻球员显然深受他们身后发生事情的影响。当他们传球时，他们产生的默契以及时机。就像我几天前所说的那样，我认为本表现得非常出色。在防守端也是如此，我认为他非常投入，整场比赛在那个位置上毫无保留。这就是我们所需要的。我们拥有四名具备不可思议多面性且根据对手不同拥有不同特质的边后卫。我们必须加以利用。",
+        "关于他是否想过自己会执教阿森纳七年：如果你一周前问我这个问题，我会说是的。七年前，我毫无头绪。这只是一份工作，一个在各个层面上都有着极高要求的角色。首先是你给自己的个人要求，然后是球员、教练组以及周围所有人带来的要求。你几乎必须过一天算一天。你需要用行动、行为、对待他人以及激励他人的方式，尤其是赢得许多场足球比赛，来赢得第二天继续留在这里的权利。否则，要在这样水平的俱乐部待这么久是不可能的。",
+        "关于这是否改变了他对能在这个岗位上呆多久的看法：没有，显然我已经和俱乐部签下了长期合同。因为这是我的意愿，也是俱乐部的愿望。我们有着向前发展的共同雄心和愿景。但话说回来，这并不意味着你不需要每天都赢得留在这里的权利。",
+        "关于我们是否希望在转会窗口保持活跃：我们需要做的是寻找补强球队的机会。如果我们有这个机会，我们就必须努力抓住它。如果没有，我们就继续做我们一直在做的事情并提升球队。",
+        "关于英超的水准以及是否有所下滑：没有，没有下滑。就你每周面对的竞争、主帅、球员、球队、解决方案以及比赛中发生的变数而言，这是我21或22年来见过的最高水准。",
+        "关于波切蒂诺通过训练时间能在多大程度上改造曼联：这是我无法控制的事情。我知道他的职业道德，我知道他通过执教所展现的品质以及他能带给球队的心态。他在一周内如何将这一点最大化是我无法回答的，但我们已经为此做好了准备。特别是我们本周必须为我们所要做的事情做好准备，共同努力成为一支更好的球队——这真的很有意义。",
+        "关于认识到曼联有多危险有多重要：他们非常危险。我们已经和球员讨论过了，毫无疑问我们清楚他们能做什么。我们也有去年在酋长球场发生的事情作为前车之鉴，所以我们要靠自己去竞争并以应有的方式踢球。",
+        "关于我们是否将上赛季对阵他们的失利作为动力：我认为它说明了当你缺乏某种纪律并没有做好某些事情时，他们有能力将比赛从你手中夺走。他们在场上拥有如此强大的实力。",
+        "关于厄德高作为队长是如何成长的：他在各个方面都在进化，首先是在他的个人生活中，他的家庭和身边许多事情的变化和改善。我们也看到了这名球员的蜕变，作为一名队长，同时也展现出他在球队中作为球员的品质和稳定性。",
+        "关于他为什么认为曼联不会降级：首先，我相当了解这位主帅，我也了解这家足球俱乐部的历史——当他们必须去竞争并凝聚在一起时，他们往往能做到。凭借他们阵容的实力，他们也有能力赢得足球比赛，就是这样。",
+        "关于俱乐部最近在社区分享英超奖杯：我认为俱乐部与社区的工作和联系是不可思议的。我没见过多少类似的事情。我认为这是我们文化的一部分——每个人都认识到这一点，并希望支持使其变得更强大、更有影响力——看到这一点真是太棒了。我认为在我们生活的环境和社会中，人们需要帮助、支持和好消息——如果我们能传播正能量并通过这种方式提供帮助，让人们脸上露出笑容，这是一件很棒的事情。"
+      ],
+      "translationSourceHash": "ebc2b4e19f71701977b93691ed0645c1c4717616e705d1bcbb646b76f76f4158",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-18T21:55:18.893Z"
     },
     {
       "id": "a3a9ac9be34260f8ea22c8182763bf1e8a135367e91a2fdf54edf2a440ca2dcf",
@@ -842,6 +985,7 @@
     }
   ],
   "pendingNotificationIds": [
-    "0de40bb3094710cfc38a69766eeefbe39b44ee474ec04115249f301a6e4f39fa"
+    "0de40bb3094710cfc38a69766eeefbe39b44ee474ec04115249f301a6e4f39fa",
+    "07f6bca70c9be36f73edd4fccf6bac2b9fb00ca20101cf35e0551b40ee980814"
   ]
 }
