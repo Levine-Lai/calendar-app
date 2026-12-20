@@ -1,12 +1,59 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-20T00:00:27.546Z",
+  "updatedAt": "2026-12-20T10:47:19.680Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "3e858e6c77a1e7d1d34fdbab10e1039df06dcac0a06e8051a240d33beed09d08",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Odegaard on patience, calm and 50 goals for Arsenal",
+      "summaryEn": "In his captain's column, Martin Odegaard looks ahead to our Premier League meeting with Manchester United",
+      "bodyEn": [
+        "Throughout the season, Martin Odegaard will open the door to life in our changing room via his captain's column in the official Arsenal matchday programme.",
+        "Before he faces Manchester United, the skipper reflects on putting in a really strong performance last weekend, which was just what we needed. Here is a snippet:",
+        "It was a good win against Bournemouth, and a solid performance, especially in the second half. We needed a game like that after our results in recent weeks, so it was great to get something for all the hard work we’ve been putting in. It felt really good so I’m proud of what the team produced.",
+        "In the second half it was just a case of trying to stay patient and calm. I thought we did a lot of good things in the first half as well, but of course their goal changed the momentum a bit.",
+        "So from then on it’s important that you just stay calm, and we showed that in the second half. We knew if we kept on playing, kept creating chances, that the goals would come.",
+        "I was really pleased to score twice as well. The first one was the penalty and we spoke about who would take it between us on the pitch. Kai felt up for the first one and I was really keen on the second one, so that was it. We’ve done that many times before in games, and I think we’ve both been really good with the penalties. In fact I can’t remember when we’ve ever had one player scoring two penalties in the same game since I’ve been here, so it’s not usual for us.",
+        "I was pleased with my second goal as well, and I read afterwards that was my 50th goal for Arsenal – so that’s a cool number!",
+        "I saw how it compares to other midfielders here in the past as well, so it’s really good to be up on that list with some big players like that – hopefully there’s many more to come!",
+        "Once we got that third goal I think it brought some extra confidence to us and to the stadium too. That was a key goal, and that’s what we’ve been talking about recently – killing off teams when we have the chance, so it was really good to be able to do that on Sunday.",
+        "Then we’ve had a full week to recover and prepare for today’s match against Manchester United. It’s the first time we’ve had that for a while, so we are feeling fresh and ready to go again.",
+        "It’s always a big game against Manchester United, whatever form they are in. When you look at their league position and then see the quality in their squad, it just tells you that the level in the Premier League is crazy right now.",
+        "We know how tough this league is – we see it every week – but when you look at the players they have there, you expect them to be in a completely different position. That’s the reality though in this league – every game lives its own life and you have to make it happen for you.",
+        "Read Martin's notes, along with a host of other fantastic content, by buying the Arsenal v Manchester United programme at the stadium or online, or subscribe to receive every issue delivered to your door throughout the season."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/de695fcd4df2-gettyimages-2309724987.webp",
+      "author": "Josh James",
+      "publishedAt": "2026-12-20T10:30:00.000Z",
+      "url": "https://www.arsenal.com/news/odegaard-on-patience-calm-and-50-goals-for-arsenal-alRCT3p4tpHK",
+      "source": "Arsenal.com",
+      "titleZh": "厄德高谈耐心、冷静以及为阿森纳打进50球",
+      "summaryZh": "队长厄德高在专栏中展望了对阵曼联的英超比赛。",
+      "bodyZh": [
+        "在整个赛季中，马丁·厄德高将通过他在阿森纳官方比赛日特刊中的队长专栏，带大家走入我们的更衣室。",
+        "在面对曼联之前，队长回顾了上周末的出色表现，这正是我们所需要的。以下是节选：",
+        "这是一场对阵伯恩茅斯的精彩胜利，表现十分稳健，尤其是下半场。在经历了最近几周的战绩后，我们需要这样一场比赛，因此看到我们付出的努力得到回报感觉太棒了。这感觉真的很好，我为球队的发挥感到骄傲。",
+        "在下半场，关键在于努力保持耐心和冷静。我认为我们在上半场也做了很多出色的事情，但他们的进球当然稍微改变了比赛的势头。",
+        "因此从那时起，保持冷静就很重要，我们在下半场展现了这一点。我们知道只要继续传导、继续创造机会，进球就会到来。",
+        "我很高兴能打进两球。第一个是点球，我们在场上商量了谁来主罚。凯感觉第一个球他来罚没问题，而我非常想罚第二个，事情就是这样。我们以前在比赛中多次这样做过，而且我认为我们在罚点球方面一直做得很好。事实上，自我来到这里以来，我不记得有过哪场比赛同一个球员能罚进两个点球，所以这对我来说并不常见。",
+        "我也很高兴打进第二球，事后我看到那是我的第50粒阿森纳进球——所以这是一个很酷的数字！",
+        "我还看到它与过去这里其他中场球员的对比，能和那些伟大球员一起名列其中真的很好——希望未来还会有更多进球！",
+        "一旦我们打进第三球，我认为它给球队和球场都带来了额外的信心。这是一个关键进球，这也是我们最近一直在谈论的——在有机会时彻底杀死比赛，所以很高兴能在周日做到这一点。",
+        "然后我们有了一整周的时间来恢复并备战今天对阵曼联的比赛。这是我们一段时间以来首次享有这样的时间，所以我们感到神清气爽，随时准备再次出发。",
+        "无论曼联的状态如何，对阵他们的比赛总是重头戏。当你看到他们的联赛排名再看看他们阵容中的实力，就会发现如今英超的竞争水平太疯狂了。",
+        "我们知道这个联赛有多艰难——我们每周都能看到——但当你看到他们拥有的球员时，你会期待他们处于完全不同的位置。不过这就是这个联赛的现实——每场比赛都有其自身的走势，你必须靠自己去争取结果。",
+        "您可以在球场或网上购买阿森纳对阵曼联的比赛特刊，阅读马丁的笔记以及其他丰富精彩的内容，或者订阅以在整个赛季中将每期特刊送到您的家门口。"
+      ],
+      "translationSourceHash": "e9b3b4e85eac3a6d4c7c7661efe591ac8273d4ce1bbb4151e3b2bd361bf4f336",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-20T10:47:06.793Z"
+    },
     {
       "id": "8aa29cc42a9a74961a3c38e43791efad85d64971445ad415c9400db75edc5910",
       "teamId": "arsenal",
@@ -18,7 +65,7 @@
         "It is a ritual that provides the Spaniard with a rare moment of serenity in a role he describes as having made “extraordinary demands” on him and his family since he took over from Unai Emery on 20 December 2019.",
         "“I feel fresher in the mornings than in the evenings. I’m an early bird, as you say here. In the evenings I always get my family upset because I fall asleep watching movies. But in the mornings I’m fresh and I feel much better,” says Arteta, who often refers back to his old notebooks when Arsenal come up against a particular opponent.",
         "“A lot of things get repeated. A lot of things that you say you are going to do you still haven’t done it. It’s a good reflection. History is a great way to learn from what has already happened. Sometimes innovation comes from understanding the past.”",
-        "As Arteta prepares to celebrate his anniversary on Sunday by facing his old friend Mauricio Pochettino and his struggling Manchester United side at the Emirates, there is certainly no comparison with the Arsenal he inherited. They are six points clear at the top of the Premier League having finally ended a 22-year wait to be crowned champions in May.",
+        "As Arteta prepares to celebrate his anniversary on Sunday by facing his old friend Mauricio Pochettino and his struggling Manchester United side at the Emirates, there is certainly no comparison with the Arsenal he inherited. They are three points clear at the top of the Premier League having finally ended a 22-year wait to be crowned champions in May.",
         "In his first managerial role, Arteta has been instrumental in transforming the club’s culture. While he has never watched the Amazon All or Nothing documentary that followed Arsenal during the 2021-22 season, he credits the framework established with his assistant, Albert Stuivenberg, and the rest of their staff in those early days for allowing him to feel much more in control these days.",
         "“The danger here is that you are in such a chaotic way of working and expecting things to be delivered in the moment – everybody needs two minutes with you – that you don’t really enjoy the moment and you are not really present in what you have to do,” he says. “I am very grateful for where I am and I have learned to enjoy it better.”",
         "Still only 44 years old but with flecks of grey hair now starting to appear, Arteta is growing into his new status as the Premier League’s longest serving manager. In a rare opportunity to sit down with him in the less formal surroundings of Arsenal’s canteen at their training ground in Hertfordshire, he is engaging company. Once the interview is over, Arteta even takes the opportunity to pick the brains of the assembled journalists about what he could do to improve.",
@@ -34,27 +81,27 @@
       "publishedAt": "2026-12-19T22:30:48.000Z",
       "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
       "source": "The Guardian",
-      "titleZh": "阿尔特塔执教阿森纳满七周年：我非常感激",
-      "summaryZh": "阿森纳主帅阿尔特塔迎来执教七周年，他回顾了执教心路历程与晨间习惯。",
+      "titleZh": "“我非常感激”：执教阿森纳满七年，阿尔特塔状态正佳",
+      "summaryZh": "阿尔特塔迎来执教阿森纳七周年，他表示自己依然充满激情，并享受在俱乐部的时光。",
       "bodyZh": [
-        "在过去几年里，阿尔特塔养成了一个在清晨开始一天工作前帮助自己理清思绪的习惯。“今天我早上5点半醒来，没有闹钟，我很清醒，”阿森纳主帅在执教七周年纪念日前夕说道。“我下楼喝了一杯茶——今天喝的是生姜柠檬茶——然后写点东西。我点上独立壁炉，坐在它旁边写点东西：脑子里想的事情、内心的感受，以及我希望大家如何开启新的一天。”",
-        "这个仪式感为这位西班牙人提供了一天中难得的宁静时刻。自从2019年12月20日接替埃梅里以来，他形容这份工作对自己和家人提出了“非同寻常的要求”。",
-        "“我在早晨比晚上感觉更清醒。如你们这里所说，我是个早起的人。到了晚上，我总是让家人很不高兴，因为我看电影时会睡着。但在早晨我很清醒，感觉好多了，”阿尔特塔说道。每当阿森纳遇到特定的对手时，他经常会翻看自己过去的笔记本。",
-        "“很多事情都在重复。很多你说过要去做的事情，其实还没有做。这是一个很好的反思。历史是向已经发生的事情学习的好方法。有时创新来自于对过去的理解。”",
-        "正当阿尔特塔准备在周日迎来执教纪念日，在酋长球场迎战老朋友波切蒂诺及其陷入困境的曼联时，现在的阿森纳与他刚接手时已完全不可同日而语。他们在英超积分榜上以6分优势领跑，并在5月终于结束了长达22年的联赛冠军等待。",
-        "在自己的第一份主教练工作，阿尔特塔在重塑俱乐部文化方面发挥了关键作用。虽然他从未看过2021-22赛季跟拍阿森纳的亚马逊纪录片《all or nothing》，但他将早期与助教阿尔伯特·斯图威伯格以及其他教练组建立的架构，归功于这让自己如今能够拥有更多的掌控感。",
-        "“这里的危险在于，你的工作方式非常混乱，期望事情能够当下就解决——每个人都需要占用你两分钟——以至于你无法真正享受当下，也无法真正专注你必须做的事情，”他说。“我很感激能有今天，我也学会了更好地享受它。”",
-        "年仅44岁但头发已开始出现斑白，阿尔特塔正逐渐适应他作为英超现任执教时间最长主帅的新身份。在赫特福德郡训练基地阿森纳餐厅相对轻松的环境中与他进行了一次难得的坐访，他是一个很有吸引力的对话伙伴。采访结束后，阿尔特塔甚至借此机会向在场的记者征求他可以做些什么来改进。",
-        "他在10月份签下了一份为期四年的新合同，将自己的未来交托给阿森纳直到2030年。这将使阿尔特塔的服务时间超过十年，而在职业足球领域的生涯超过三十年，且从未有过长假。2016年7月，在34岁结束阿森纳中场球员生涯仅仅几周后，他就接受了曼城主帅瓜迪奥拉助教的角色。",
-        "当被问及是否担心在高强度环境中工作最终会带来损耗时，他说：“我们昨晚吃晚饭时，我的孩子们问：‘爸爸，你16岁就开始了。你在16、17岁时签了职业合同。你就一直在那儿。所以差不多28年了。’但这是我的激情所在。这是我热爱做的事情。”",
-        "“这就是我能量的来源。并且如果有一天感觉不再是这样，那我就必须去做别的事。我不觉得自己会被它‘燃烧殆尽’。我的意思是，我刚刚和一个球员谈了25分钟。作为一名主教练，这带给你的能量是不可思议的。显然，如果你一味地付出、付出、付出、付出，你就会筋疲力尽。但实际上，你进行的对话，你每天看到的事情，我认为这会给你带来很多能量。”",
-        "他是否有足够的耐力追随温格的脚步并超越执教二十周年还有待观察。考虑到这份工作的强度，阿尔特塔对能够整个执教生涯都在阿森纳度过的建议耸了耸肩，称其为“不可想象的事”。但如果说他在过去七年中学到了什么，那就是坚持自己的原则。",
-        "“我爷爷总是说：‘当一门关上时，一扇窗就会打开’。在一家足球俱乐部里发生的事情太多了，如果你阅读发生的一切，会让你发疯，”他说。“你无法控制一切，所以如果你无法控制那件事，你可以从不同的方面控制或创造其他东西。”",
-        "“还有就是不要把事情放在心上，如果你在做我这样的工作，这极具破坏性。你需要能够迅速翻篇并进入下一件事，对自己必须做的事情保持清晰和清醒。”"
+        "在过去几年里，米克尔·阿尔特塔养成了一个早起的习惯，以便在一天开始前理清思绪。“今天我早上5点30分醒来，没有闹钟。我很清醒，”这位阿森纳主帅在即将迎来执教七周年之际说道，“我下楼喝了一杯茶——今天是生姜柠檬茶——然后写点东西。我只是点燃了室外壁炉，坐在它旁边写下脑海中的想法、内心的感受，以及我希望大家如何开启新的一天。”",
+        "自2019年12月20日接替乌奈·埃梅里以来，阿尔特塔形容这个职位给他和他的家人带来了“非凡的要求”，而这个晨间仪式为这位西班牙教头提供了难得的平静时刻。",
+        "“我早上比晚上感觉更清醒。正如你们这里所说，我是个早起的人。到了晚上，我总是因为看电影时睡着而让家人扫兴。但在早上我很清醒，感觉好多了，”阿尔特塔说道。每当阿森纳对阵特定对手时，他经常会翻阅自己以前的笔记本。",
+        "“很多事情都在重复。很多你说过要去做的事情其实还没做。这是一个很好的反思。历史是向已经发生的事情学习的好方法。有时创新来自于对过去的理解。”",
+        "当阿尔特塔准备在周日通过在酋长球场对阵他的老朋友毛里西奥·波切蒂诺及其挣扎中的曼联来庆祝他的周年纪念日时，这支球队与他接手时相比已不可同日而语。他们目前在英超积分榜上以三分优势领跑，并在五月份终于结束了22年未夺联赛冠军的等待。",
+        "作为他的第一份主教练工作，阿尔特塔在重塑俱乐部文化方面发挥了重要作用。虽然他从未看过记录阿森纳2021-22赛季的亚马逊纪录片《All or Nothing》，但他将早期与助教阿尔伯特·斯图伊文贝格以及其他教练组建立的工作框架归功于此，这让他如今感觉更有掌控力。",
+        "“这里的危险在于，你的工作方式如此混乱，期望事情能当即完成——每个人都想占用你两分钟——以至于你无法真正享受当下，也无法真正专注于你必须做的事情，”他说，“我对我现在的处境非常感激，而且我学会了更好地享受它。”",
+        "年仅44岁但已经开始出现白发，阿尔特塔正在适应他作为英超资历最老主帅的新身份。在赫特福德郡阿森纳训练基地相对轻松的食堂环境中，他有着难得的坐下来交流的机会，展现出了极佳的亲和力。采访结束后，阿尔特塔甚至借此机会向在场的记者们讨教如何做得更好。",
+        "他在10月份签下了一份为期四年的丰厚新合同，将他的未来与阿森纳绑定至2030年。这将使阿尔特塔的服务时间超过十年，在从未有过长假的情况下，他在职业足球领域的生涯已超过30年。2016年7月，在以34岁之龄结束阿森纳中场球员生涯的几周后，他接受了曼城主帅瓜德罗普助理教练的职位。",
+        "当被问及是否担心在高强度环境中工作最终会透支自己时，他说：“我们昨晚在吃晚餐，我的孩子们问：‘爸爸，你16岁就开始了。你在16、17岁时签了职业合同。你就一直在那里。所以将近28年了。’但这是我的激情所在。这是我热爱做的事情。”",
+        "“这就是我能量的来源。（如果）有一天感觉变了，那我就得做点别的。我不觉得这会把我‘烧尽’。我的意思是，我刚刚和一名球员谈了25分钟。作为一名教练，这带给你的能量是不可思议的。显然，如果你一味地付出、付出、付出、付出，你会筋疲力尽。但实际上，你进行的对话，你每天看到的事情，我认为这给了你很多能量。”",
+        "他是否有足够的耐力效仿温斯·温格跨过执教20周年的大关，还有待观察。考虑到这份工作的强度，阿尔特塔对能够整个执教生涯都留在阿森纳的设想付诸一笑，称其为“不可想象的事”。但如果说他在过去七年里学到了什么，那就是坚持自己的原则。",
+        "“我外祖父过去常常说：‘当一扇门关闭时，一扇窗户就会打开’。在一家足球俱乐部里发生的事情太多了，如果你阅读所有发生的事情，你会发疯的，”他说，“你无法控制一切，所以如果你无法控制那件事，你可以从不同的方面控制或创造其他东西。”",
+        "“这一点，加上不把事情放在心上，如果你做着我这样的工作，这是极具破坏性的。你需要能够迅速继续前进并转向下一件事，对你必须做的事情保持清晰和清醒。”"
       ],
-      "translationSourceHash": "e53ef337e64fa6bfca3e217daeb7f2e83f0b6f0f6d182b31d73ea2549bb1a916",
+      "translationSourceHash": "e5c176bec6ab3b9cf27e92f643c84211b2b84d9e99cd0d45fe5cd2ab9e5c86f8",
       "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-20T00:00:27.541Z"
+      "translatedAt": "2026-12-20T10:47:19.674Z"
     },
     {
       "id": "dc35b99ded3379eaea4e62081c80d154a9082072fab11ac5f2009e9641268558",
@@ -508,35 +555,6 @@
       "translationSourceHash": "9b20dc2db2773eac98e28b93eef6e79e6fde56914cbdddd4670de8339148ff5a",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-19T13:12:52.522Z"
-    },
-    {
-      "id": "415a1ca92880b1268af39c69050593ca9218b42e3f99bed67518cbe83e61560a",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "U21s highlights: Arsenal 2-3 Manchester City",
-      "summaryEn": "Our young Gunners fell to a narrow PL2 defeat against the Citizens",
-      "bodyEn": [
-        "Our under-21s suffered a late 3-2 defeat against Manchester City in the Premier League 2 at the Mangata Developments Stadium.",
-        "Ife Ibrahim headed us in front in the first half, before City struck twice to take the lead into the break.",
-        "Andre Harriman-Annous brought us level through a swift counter-attack as both sides battled for the points, only for the visitors to find a late winner just minutes from full-time.",
-        "You can watch the best of the highlights from the north London clash in the video above."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/29fd0b38a630-borehamwood-england-andre-harriman-annous-scores-arsenals-2nd-goal-during-the-p.webp",
-      "author": "Tom Keens",
-      "publishedAt": "2026-12-18T23:00:00.000Z",
-      "url": "https://www.arsenal.com/news/u21s-highlights-arsenal-2-3-manchester-city-ay9Me6c1XqfO",
-      "source": "Arsenal.com",
-      "titleZh": "U21集锦：阿森纳 2-3 曼城",
-      "summaryZh": "我们的年轻枪手在英超2中以微弱劣势不敌曼城。",
-      "bodyZh": [
-        "在曼加塔发展体育场进行的英超2比赛中，我们的U21梯队以2比3遭曼城补时绝杀。",
-        "伊费·易卜拉欣在上半场头球破门为我们取得领先，随后曼城连进两球将比分反超进入中场休息。",
-        "安德烈·哈里曼-安努斯通过一次快速反击扳平比分，双方全力争夺积分，但客队在比赛结束前几分钟打入了绝杀球。",
-        "您可以在上面的视频中观看这场北伦敦对决的精彩集锦。"
-      ],
-      "translationSourceHash": "e469c43158d84000b1d8932c6ff7656f049c40b2606d2ce03ecb281d908e2df9",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-19T01:15:04.064Z"
     },
     {
       "id": "feef7eef60d5b4060188ac686981062e216ccf3d3d771e2aaf679040d31d5876",
@@ -1085,5 +1103,7 @@
       "translatedAt": "2026-12-16T06:32:23.029Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "3e858e6c77a1e7d1d34fdbab10e1039df06dcac0a06e8051a240d33beed09d08"
+  ]
 }
