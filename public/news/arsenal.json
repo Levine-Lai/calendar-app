@@ -1,12 +1,61 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-19T21:13:06.018Z",
+  "updatedAt": "2026-12-20T00:00:27.546Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "8aa29cc42a9a74961a3c38e43791efad85d64971445ad415c9400db75edc5910",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "summaryEn": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tankOver the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,” says the Arsenal manager on the eve of his seventh anniversary in charge. “I went down and had a cup of tea – some ginger and lemon tea today – and did some writing. I just put the chiminea [a free-standing fireplace] on, sit next to it and do some writing: things that I have in my head, things I am feeling, the way I want everyone to approach the day.”It is a ritual that provides the Spaniard with a rare moment of serenity in a role he describes as having made “extraordinary demands” on him and his family since he took over from Unai Emery on 20 December 2019. Continue reading...",
+      "bodyEn": [
+        "Over the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,” says the Arsenal manager on the eve of his seventh anniversary in charge. “I went down and had a cup of tea – some ginger and lemon tea today – and did some writing. I just put the chiminea [a free-standing fireplace] on, sit next to it and do some writing: things that I have in my head, things I am feeling, the way I want everyone to approach the day.”",
+        "It is a ritual that provides the Spaniard with a rare moment of serenity in a role he describes as having made “extraordinary demands” on him and his family since he took over from Unai Emery on 20 December 2019.",
+        "“I feel fresher in the mornings than in the evenings. I’m an early bird, as you say here. In the evenings I always get my family upset because I fall asleep watching movies. But in the mornings I’m fresh and I feel much better,” says Arteta, who often refers back to his old notebooks when Arsenal come up against a particular opponent.",
+        "“A lot of things get repeated. A lot of things that you say you are going to do you still haven’t done it. It’s a good reflection. History is a great way to learn from what has already happened. Sometimes innovation comes from understanding the past.”",
+        "As Arteta prepares to celebrate his anniversary on Sunday by facing his old friend Mauricio Pochettino and his struggling Manchester United side at the Emirates, there is certainly no comparison with the Arsenal he inherited. They are six points clear at the top of the Premier League having finally ended a 22-year wait to be crowned champions in May.",
+        "In his first managerial role, Arteta has been instrumental in transforming the club’s culture. While he has never watched the Amazon All or Nothing documentary that followed Arsenal during the 2021-22 season, he credits the framework established with his assistant, Albert Stuivenberg, and the rest of their staff in those early days for allowing him to feel much more in control these days.",
+        "“The danger here is that you are in such a chaotic way of working and expecting things to be delivered in the moment – everybody needs two minutes with you – that you don’t really enjoy the moment and you are not really present in what you have to do,” he says. “I am very grateful for where I am and I have learned to enjoy it better.”",
+        "Still only 44 years old but with flecks of grey hair now starting to appear, Arteta is growing into his new status as the Premier League’s longest serving manager. In a rare opportunity to sit down with him in the less formal surroundings of Arsenal’s canteen at their training ground in Hertfordshire, he is engaging company. Once the interview is over, Arteta even takes the opportunity to pick the brains of the assembled journalists about what he could do to improve.",
+        "The bumper new four-year contract he signed in October commits his future to Arsenal until 2030. That would take Arteta to beyond a decade’s service and more than 30 years in professional football having never had a significant break. He took on the role of assistant to Pep Guardiola at Manchester City in July 2016, only a few weeks after retiring from playing in Arsenal’s midfield at the age of 34.",
+        "“We were having dinner last night and my kids were asking: ‘Dad, you started when you were 16. You signed the professional contract at 16, 17. You were there. So it’s almost 28 [years].’ But it’s my passion. It’s what I love doing,” he says when asked whether he fears working in such an intense environment will eventually take its toll.",
+        "“So that’s where my energy is coming from. And [if] one day it doesn’t feel that way, then I have to do something else. I don’t feel that it’s going to burn myself [out] there. I mean, I just spent 25 minutes with a player. The energy that that brings to you as a manager is incredible. Obviously if you give, give, give, give, you get exhausted. But actually the conversation that you have, the things that you see daily, I think that gives you a lot of energy.”",
+        "Whether he has the stamina to follow Arsène Wenger and make it past his 20th anniversary remains to be seen. Arteta shrugs off the suggestion that he could spend his entire managerial career at Arsenal as “impossible to think about” given the intensity of the job. But if there is one thing that he has learned in the past seven years it is to stick to his principles.",
+        "“My grandfather used to say all the time: ‘When a door closes, a window opens’. In a football club there are so many things happening and if you read everything that happens it drives you mad,” he says. “You cannot control everything, so if you cannot control that thing, you can control or create something else from a different aspect.",
+        "“That and not taking things personally, which is extremely damaging if you are doing what I’m doing. You need to be able to move on quickly and go to the next thing, being clear and fresh on what you have to do.”"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/cc68950cd4ebc6054175380ccd6c68fa6ac03901/0_181_3330_2663/master/3330.jpg?width=605&dpr=2&s=none&crop=none",
+      "author": "Ed Aarons",
+      "publishedAt": "2026-12-19T22:30:48.000Z",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "source": "The Guardian",
+      "titleZh": "阿尔特塔执教阿森纳满七周年：我非常感激",
+      "summaryZh": "阿森纳主帅阿尔特塔迎来执教七周年，他回顾了执教心路历程与晨间习惯。",
+      "bodyZh": [
+        "在过去几年里，阿尔特塔养成了一个在清晨开始一天工作前帮助自己理清思绪的习惯。“今天我早上5点半醒来，没有闹钟，我很清醒，”阿森纳主帅在执教七周年纪念日前夕说道。“我下楼喝了一杯茶——今天喝的是生姜柠檬茶——然后写点东西。我点上独立壁炉，坐在它旁边写点东西：脑子里想的事情、内心的感受，以及我希望大家如何开启新的一天。”",
+        "这个仪式感为这位西班牙人提供了一天中难得的宁静时刻。自从2019年12月20日接替埃梅里以来，他形容这份工作对自己和家人提出了“非同寻常的要求”。",
+        "“我在早晨比晚上感觉更清醒。如你们这里所说，我是个早起的人。到了晚上，我总是让家人很不高兴，因为我看电影时会睡着。但在早晨我很清醒，感觉好多了，”阿尔特塔说道。每当阿森纳遇到特定的对手时，他经常会翻看自己过去的笔记本。",
+        "“很多事情都在重复。很多你说过要去做的事情，其实还没有做。这是一个很好的反思。历史是向已经发生的事情学习的好方法。有时创新来自于对过去的理解。”",
+        "正当阿尔特塔准备在周日迎来执教纪念日，在酋长球场迎战老朋友波切蒂诺及其陷入困境的曼联时，现在的阿森纳与他刚接手时已完全不可同日而语。他们在英超积分榜上以6分优势领跑，并在5月终于结束了长达22年的联赛冠军等待。",
+        "在自己的第一份主教练工作，阿尔特塔在重塑俱乐部文化方面发挥了关键作用。虽然他从未看过2021-22赛季跟拍阿森纳的亚马逊纪录片《all or nothing》，但他将早期与助教阿尔伯特·斯图威伯格以及其他教练组建立的架构，归功于这让自己如今能够拥有更多的掌控感。",
+        "“这里的危险在于，你的工作方式非常混乱，期望事情能够当下就解决——每个人都需要占用你两分钟——以至于你无法真正享受当下，也无法真正专注你必须做的事情，”他说。“我很感激能有今天，我也学会了更好地享受它。”",
+        "年仅44岁但头发已开始出现斑白，阿尔特塔正逐渐适应他作为英超现任执教时间最长主帅的新身份。在赫特福德郡训练基地阿森纳餐厅相对轻松的环境中与他进行了一次难得的坐访，他是一个很有吸引力的对话伙伴。采访结束后，阿尔特塔甚至借此机会向在场的记者征求他可以做些什么来改进。",
+        "他在10月份签下了一份为期四年的新合同，将自己的未来交托给阿森纳直到2030年。这将使阿尔特塔的服务时间超过十年，而在职业足球领域的生涯超过三十年，且从未有过长假。2016年7月，在34岁结束阿森纳中场球员生涯仅仅几周后，他就接受了曼城主帅瓜迪奥拉助教的角色。",
+        "当被问及是否担心在高强度环境中工作最终会带来损耗时，他说：“我们昨晚吃晚饭时，我的孩子们问：‘爸爸，你16岁就开始了。你在16、17岁时签了职业合同。你就一直在那儿。所以差不多28年了。’但这是我的激情所在。这是我热爱做的事情。”",
+        "“这就是我能量的来源。并且如果有一天感觉不再是这样，那我就必须去做别的事。我不觉得自己会被它‘燃烧殆尽’。我的意思是，我刚刚和一个球员谈了25分钟。作为一名主教练，这带给你的能量是不可思议的。显然，如果你一味地付出、付出、付出、付出，你就会筋疲力尽。但实际上，你进行的对话，你每天看到的事情，我认为这会给你带来很多能量。”",
+        "他是否有足够的耐力追随温格的脚步并超越执教二十周年还有待观察。考虑到这份工作的强度，阿尔特塔对能够整个执教生涯都在阿森纳度过的建议耸了耸肩，称其为“不可想象的事”。但如果说他在过去七年中学到了什么，那就是坚持自己的原则。",
+        "“我爷爷总是说：‘当一门关上时，一扇窗就会打开’。在一家足球俱乐部里发生的事情太多了，如果你阅读发生的一切，会让你发疯，”他说。“你无法控制一切，所以如果你无法控制那件事，你可以从不同的方面控制或创造其他东西。”",
+        "“还有就是不要把事情放在心上，如果你在做我这样的工作，这极具破坏性。你需要能够迅速翻篇并进入下一件事，对自己必须做的事情保持清晰和清醒。”"
+      ],
+      "translationSourceHash": "e53ef337e64fa6bfca3e217daeb7f2e83f0b6f0f6d182b31d73ea2549bb1a916",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-20T00:00:27.541Z"
+    },
     {
       "id": "dc35b99ded3379eaea4e62081c80d154a9082072fab11ac5f2009e9641268558",
       "teamId": "arsenal",
@@ -1034,66 +1083,9 @@
       "translationSourceHash": "3b61a873452b5a4807f501796c6abebf2340ba529fe83281b18d3bacd59c5323",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-16T06:32:23.029Z"
-    },
-    {
-      "id": "92ed660c975115424632690b89a995204f4c2af22b7b404f8d4bd8157da420ae",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-      "summaryEn": "The former Celtic star answers your questions about his big move to London, why he should have chosen Anfield and his relationship with George GrahamYou’ve spoken about Danny McGrain being almost a father figure to you coming through at Celtic. Is there a story about him supporters might not have heard? Conleth Gordon, ArizonaThe greatest Celtic player of my lifetime. I was a very fortunate boy. I lived in a working-class area in Maryhill, and Danny used to drive past there and pick me up. I remember we got beat in my Old Firm debut, 3-0, and the game passed me by. I couldn’t breathe, it just suffocated me. And I was really on the floor for about four or five days and he picked me up every day and encouraged me. We played the next game at Celtic Park and I scored two and we won 3-1 and you can’t actually explain it truly because it was the game you always wanted to be involved in as a Ce",
-      "bodyEn": [
-        "You’ve spoken about Danny McGrain being almost a father figure to you coming through at Celtic. Is there a story about him supporters might not have heard? Conleth Gordon, Arizona",
-        "The greatest Celtic player of my lifetime. I was a very fortunate boy. I lived in a working-class area in Maryhill, and Danny used to drive past there and pick me up. I remember we got beat in my Old Firm debut, 3-0, and the game passed me by. I couldn’t breathe, it just suffocated me. And I was really on the floor for about four or five days and he picked me up every day and encouraged me. We played the next game at Celtic Park and I scored two and we won 3-1 and you can’t actually explain it truly because it was the game you always wanted to be involved in as a Celtic fan. Everyone was patting me on the back, patting me on the head, saying: ‘Well done, that was fantastic.’ And he just looked at me and said: ‘Why did it take you one extra game to do it?’ It was simple, ruthless. This guy just had different standards.",
-        "I read that your dad made your lunch on matchdays – four hot dogs. Was footballers’ game preparation really so haphazard back then? Barrie Robertson, Edinburgh",
-        "We weren’t told about nutrition or anything. My dad was always the cook in our house because he did night-shift work – he was a printer with the Daily Express – so I’d just have what my dad would make me. Yes, he made me hot dogs on several occasions. It was followed occasionally by toast and beans. Just the basics. It was carbs. My dad was a PT instructor in the army when he was young so he understood about energy and carbs. I didn’t, no one at the club I think, did.",
-        "Last game for Celtic, won 4-2 at Rangers in 1983. Must have been a real day of mixed emotions, coming back from 2-0 down at half-time, but still losing the title, scoring twice, but knowing you were leaving all the Celtic adulation behind. How did it feel? Did you consider staying longer? Vincent Connolly, Dumbarton",
-        "Going into that match, I didn’t know where I was going that summer. I’d met the chair, Desmond White, on two occasions in his office and I knew they were looking to sell me and I was broken a little bit by that. I wanted to stay at Celtic for a good while yet, but I had no control. Knowing it was my last match was tough and it was very, very emotional for me. I think there were quite a few banners saying, please stay, and that type of stuff. I wasn’t allowed to tell the media what was happening, I just had to zip it and take it. I don’t know if I can really blame the club, they were a selling club and they still are. I just thought it was really harsh the way they treated me.",
-        "What’s the inside story on you nearly joining Liverpool? Marzipan71, Umbria (and many others).",
-        "The first club that came in was Tottenham. I think it was in January and at that time I didn’t even know Celtic weren’t going to make me a contractual offer. I found it flattering, more than anything. But Spurs told Celtic they needed to sell one striker before they would come for me – I think they were thinking about potentially myself and Stevie Archibald being a partnership – but they didn’t move anybody on, so there was no conversation there. Later, I was allowed to speak to Manchester United, Liverpool, Arsenal and Inter Milan. I met Inter in Glasgow and I was tremendously excited about that prospect, but that drifted off. I wasn’t encouraged by my conversations with Ron Atkinson at United; I don’t think he quite knew what he wanted me to do in the team. Really, Liverpool made all the sense – they were the best team in the world in my opinion, they had my hero up front [Kenny Dalglish], they had Ian Rush. But Frank McGarvey, my teammate at Celtic, had already been to Liverpool and he hadn’t got a game. He told me it was so hard, being patient while you’re waiting for these two to run out of form, which they never did. I went to Arsenal and met Don Howe and Terry Neill. Don was very, very impressive. Everything was “the Arsenal” – it was as if there was something magical about this club. My dad came with me and he said: ‘They are very impressive people, Charles, and you’ll need to consider it.’ I had the best part of six weeks to consider it. Arsenal came in quite late for another conversation. They were trying to bring Liam Brady back from Italy, they thought they had Ray Wilkins signed and they wanted a style change. I thought it could be an interesting time and I decided I was going to join this project. In the end, we didn’t get Liam back, we didn’t get Ray Wilkins and they never really did change.",
-        "I overheard Ian St John at a drinks party say he thought you might have made a mistake joining Arsenal rather than Liverpool. He thought there would be too many distractions off the field. Was he right? David, London",
-        "Yes, of course he was. It was a whole new world. I had no real agent. Suddenly I was getting offers to do photoshoots and go to music festivals. All sorts of different celebrity parties I was going to. I just thought this was part of the life. There were temptations everywhere and sometimes you’d forget you were a footballer. For the first six months in London, I was tremendously lonely. My teammates had nothing to do with that, I was going to their houses occasionally for dinner and they were trying to blend me in, but it’s weird when a lot of your teammates are living an hour away from where you live. At the time, I was in digs. I did feel as if I was struggling to get friends. And that’s what led me in to the other side of it, where you’re invited to a music event, you’re invited to a party, and it’s as if that’s where I could meet people and have a conversation. At Liverpool, the boys would have been around you, they might have stayed five minutes away. I love London, but it was a big learning curve. I did query a few times whether I’d made a good decision. The Arsenal fans were tremendous with me. They kept loyal to me and that’s what kept me at it and helped me get through it. I love Arsenal Football Club, I’ve not got a bad word to say about them.",
-        "Do you think your days were numbered at Arsenal the day George Graham took over [in 1986] because of his apparent dislike of flair players? Anon",
-        "Oh yeah, I knew they were numbered as soon as George got the job. I remember the World Cup in 1986 with Scotland. Alex Ferguson was still the Aberdeen manager but I think he’d reached an agreement with them that he was potentially moving. In the buildup to the World Cup, we were in Santa Fe doing a bit of high-altitude training and we were quite social. We’d go for a few beers and Fergie would come with us. Arsenal were searching for a manager and there were four or five guys mentioned. They spoke to Fergie, who was quite inquisitive about Arsenal, to me. I thought it could be amazing for me if he came, but he told me he’d been approached by United for a second time, been offered the job and he was going to take it. So George was given it. I’d met George on numerous occasions. Myself, Kenny Sansom and a few of the Arsenal boys used to go to a pub in Winchmore Hill after a match. George and Frank McLintock, who was one of my great friends, were at Millwall at the time and they used to come in after their game and we’d have a glass of wine and a conversation about how the games had gone. George would always say to me: ‘Why did you sign for Arsenal? You’re not suited to Arsenal. The style is wrong for you.’ He was always very negative about the whole thing. He came in and was quite rigid, absolutely focused on his pattern, the structure of the defence. So I knew it was going to be a hard time for me. I had my best season under George, but it was tough. I’ve always respected George as a coach, not so much as a person. He was an excellent coach and I enjoyed training under him. But I always knew my time was going to come to a sad ending at Arsenal and unlike Celtic it was a decision made by the football people rather than the business people.",
-        "Thank you for your professionalism in the 1990 Scottish Cup final [Aberdeen v Celtic] when you scored for Aberdeen in the shootout when it was common knowledge you were going to head back to Celtic after this game. Did you have any additional thoughts going through your mind as you walked up to take it? David Rennie, Glasgow",
-        "I had more or less agreed in principle to go back to Celtic and it was after that game we confirmed everything. I was just hoping the game would never get to penalties. I was supposed to take the fourth, but Brian Grant, my teammate and another Celtic fan, decided he wanted to take No 4. If he scored and Celtic missed, it meant I didn’t need to take one. Brian missed and then I’ve got to score to keep Aberdeen in it. But there’s a tremendous pride within me looking back on that. I can say to Aberdonians and Celtic fans, I had to be professional; I had to score that goal for myself, for my personal reasons. The guy in goal was my great mate, and still is, Packie Bonner. We’d practise hours after hours after hours together, so we knew each other so well. It’s probably the best penalty I hit. I remember not celebrating. I’m coming up to 65 and I still feel strong emotions about that day.",
-        "As a kid growing up in Scotland in the 80s, it’s fair to say you were a cultural icon. Did you realise that wearing no socks with your outfit was referred to as a ‘Charlie Nic’? Do you still avoid socks? Paul Cowan, Stirling",
-        "As I’ve got older, I’ve had to keep the feet a little bit hotter, but I do very occasionally go without. I didn’t mean it to be a conscious fashion thing. My mates were all the same age as me and we had a love of music. All of a sudden the New Romantics came in and everybody started to get into the world of fashion and I thought: ‘I quite like a bit of that.’ I was just a confused young man thinking: ‘I like that style, I’ll wear it.’ I don’t tend to dress up very much now. I’m very much a casual dresser.",
-        "Do you remember taking us to the Copthorne Hotel in Glasgow in 1993 with Packie Bonner? My da was pals with him and you drove us to the hotel after a 3-0 win v Partick Thistle at Parkhead. I was 17 and you bought me my first pint. Neil Waters, Ireland",
-        "I don’t remember that, but it’s a lovely message. I think about my upbringing. My mum and dad were … I don’t know how you break down working-class any more, but they were just normal people. My upbringing was: it doesn’t cost you anything to be nice. Especially when you’re in the spotlight. It’s how you handle criticism and I got a lot of that. Going back to the fashion thing, and the stick I used to get in the dressing room, I took a lot of pain. A lot of pain. But it makes you stronger, it makes you the personality you become.",
-        "Truly, Madly, Charlie is published by Pitch"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/d6c80e59d69610c94282e86e06a0b373befce491/154_146_4145_3806/master/4145.jpg?width=605&dpr=2&s=none&crop=none",
-      "author": "As told to Simon Burnton",
-      "publishedAt": "2026-12-14T08:00:27.000Z",
-      "url": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
-      "source": "The Guardian",
-      "titleZh": "查理·尼古拉斯：乔治·格拉汉姆接手阿森纳时，我就知道自己在队里的日子不多了",
-      "summaryZh": "前凯尔特人球星查理·尼古拉斯回顾了自己加盟阿森纳、伦敦生活以及与乔治·格拉汉姆的关系。",
-      "bodyZh": [
-        "你曾说过丹尼·麦格雷恩在凯尔特人对你而言就像父亲一样。有没有什么球迷可能没听过的关于他的故事？康莱斯·戈登，亚利桑那",
-        "在我有生之年最伟大的凯尔特人球员。我是一个非常幸运的孩子。我住在马利希尔的一个工人阶级区，丹尼过去常常开车路过那里接我。我记得在我的老字号德比首秀中我们以0-3输了，比赛与我擦肩而过。我无法呼吸，它让我窒息。我在随后的四五天里真的情绪低落，他每天都来接我并鼓励我。我们在凯尔特公园球场踢了下一场比赛，我进了两个球，我们以3-1取胜，你无法真正解释那种感觉，因为那是你作为凯尔特人球迷一直想参与的比赛。每个人都在拍我的背，拍我的头，说：‘干得好，那太棒了。’而他只是看着我说：‘为什么你多用了一场比赛才做到？’很简单，冷酷。这家伙有着不同的标准。",
-        "我读到你父亲在比赛日给你做午餐——四个热狗。当时足球运动员的赛前准备真的这么随随便便吗？巴里·罗伯逊，爱丁堡",
-        "我们没有被告知关于营养或任何事情。我父亲一直是我们家的厨师，因为他做夜班工作——他是《每日快报》的印刷工——所以我吃的就是我父亲给我做的。是的，他好几次给我做了热狗。接下来有时是吐司和豆子。只是基础的东西。那是碳水化合物。我父亲年轻时是军队的体能教官，所以他懂能量和碳水化合物。我不懂，我想俱乐部里的任何人都不懂。",
-        "在凯尔特人的最后一场比赛，1983年在流浪者主场4-2取胜。那一定是一个百感交集的日子，半场落后两球后反超，却仍然失去了冠军，打进两球却知道自己要离开凯尔特人的赞誉。感觉如何？你有没有考虑过多留一段时间？文森特·康诺利，邓巴顿",
-        "进入那场比赛时，我不知道那个夏天我要去哪里。我在他的办公室里见过主席德斯蒙德·怀特两次，我知道他们想卖掉我，我对此感到有点心碎。我还想在凯尔特人多待一段时间，但我无法控制。知道这是我的最后一场比赛很难，对我和非常非常情绪化。我想当时有相当多的横幅写着请留下来之类的内容。我不被允许告诉媒体发生了什么，我只能闭嘴并承受。我不知道我是否真的能责怪俱乐部，他们过去是一家靠卖人为生的俱乐部，现在依然是。我只是觉得他们对待我的方式非常残酷。",
-        "关于你差点加盟利物浦的内幕是什么？玛士曼71，翁布里亚（以及许多其他人）",
-        "第一个来找我的俱乐部是热刺。我想那是在一月份，当时我甚至不知道凯尔特人不会给我提供合同。与其说是别的，不如说我感到受宠若惊。但热刺告诉凯尔特人，在他们来找我之前他们需要卖掉一名中锋——我想他们当时在考虑我和史蒂夫·阿奇博尔德可能成为锋线搭档——但他们没有卖掉任何人，所以没有后续对话。后来，我被允许与曼联、利物浦、阿森纳和国际米兰进行对话。我在格拉斯哥会见了国米，我对这个前景感到非常兴奋，但后来不了了之。我对与曼联的罗恩·阿特金森的对话并不感到鼓舞；我想他并不太清楚他希望我在球队里做什么。真的，利物浦是最合理的选择——在我看来他们是世界上最好的球队，他们有我的偶像在前场【肯尼·达格利什】，他们有伊恩·拉什。但我在凯尔特人的队友弗兰克·麦加维已经去过利物浦，而且他踢不上比赛。他告诉我，在等待这两人状态下滑的漫长过程中保持耐心是多么困难，而他们从未状态下滑。我去了阿森纳，见到了唐·豪和特里·尼尔。唐非常非常让人印象深刻。一切都是“阿森纳”——就好像这家俱乐部有什么神奇之处。我父亲跟我一起去了，他说：‘查尔斯，他们是非常令人印象深刻的人，你需要考虑一下。’我有差不多六周的时间来考虑。阿森纳很晚才来谈第二次。他们试图把利亚姆·布拉迪从意大利带回来，他们以为已经签下了雷·威尔金斯，他们想要改变风格。我认为这会是一个有趣的时刻，我决定加入这个计划。最后，我们没有找回利亚姆，没有签下雷·威尔金斯，他们也从未真正改变风格。",
-        "我在一次酒会上无意听到伊恩·圣约翰说他认为你加盟阿森纳而不是利物浦可能是一个错误。他认为场外会有太多分心的事情。他说得对吗？大卫，伦敦",
-        "是的，他当然说得对。这是一个全新世界。我没有真正的经纪人。突然之间我接到邀请去拍照片、去音乐节。我参加各种各样的名人派对。我只是认为这是生活的一部分。到处都是诱惑，有时你会忘记自己是一名足球运动员。在伦敦的前六个月，我感到非常孤独。我的队友们与此无关，我偶尔去他们家里吃晚饭，他们试图让我融入，但当你的很多队友住得离你居住的地方有一个小时车程时，这就很奇怪了。当时，我住在寄宿公寓。我确实觉得我很难交到朋友。这就是把我引入另一面原因，你被邀请参加音乐活动，你被邀请参加派对，就好像正是在那里我可以结识人们并进行交流。在利物浦，小伙子们会围在你身边，他们可能就住在离你五分钟路程的地方。我爱伦敦，但这是一个巨大的学习过程。我确实好几次怀疑自己是否做出了一个好的决定。阿森纳球迷对我都很好。他们对我很忠诚，正是这一点让我坚持下去并帮我度过了难关。我爱阿森纳足球俱乐部，我对他们没有任何怨言。",
-        "你认为自己在【1986年】乔治·格拉汉姆接手阿森纳的那天起就日子不多了吗？因为他明显不喜欢有天赋的球员？匿名",
-        "哦，是的，自从乔治得到这份工作，我就知道我的日子不多了。我记得1986年代表苏格兰参加世界杯。亚历克斯·弗格森当时仍然是阿伯丁的主教练，但我认为他与他们达成了一项协议，他可能要离开。在世界杯的筹备阶段，我们在圣达菲进行了一点高原训练，我们的社交活动挺多。我们会去喝几杯啤酒，弗格森会和我们一起去。阿森纳在寻找主教练，当时提到了四五个人。他们和弗格森谈过，他对阿森纳很感兴趣。我认为如果他来，对我会非常棒，但他告诉我曼联第二次接洽了他，并向他提供了这份工作，他打算接受。所以乔治得到了这份工作。我和乔治见过很多次面。我和肯尼·萨森以及一些阿森纳的小伙子过去常常在比赛后去温奇莫尔希尔的一家酒吧。乔治和弗兰克·麦克林托克（我的好朋友之一）当时在米尔沃尔，他们过去常常在比赛结束后进来，我们会喝一杯葡萄酒，讨论比赛的进展。乔治总是对我说：‘你为什么要签约阿森纳？你不适合阿森纳。这种风格不适合你。’他对整件事总是非常消极。他上任后表现得相当死板，绝对专注于他的战术阵型和防守结构。所以我知道我要度过一段艰难的时期。我在乔治手下度过了我最好的赛季，但那很艰难。我一直尊重乔治作为一名教练，作为一个人则没那么多。他是一位优秀的教练，我很享受在他手下训练。但我一直知道我在阿森纳的日子会有一个悲伤的结局，与凯尔特人不同，这是一个由足球专业人士而不是商业人士做出的决定。",
-        "感谢你在1990年苏格兰足总杯决赛【阿伯丁对阵凯尔特人】中的职业精神，当时在众所周知你赛后将重返凯尔特人的情况下，你在点球大战中为阿伯丁罚进点球。当你走过去罚球时，你脑海里有什么额外的想法吗？大卫·雷尼，格拉斯哥",
-        "我多多少少已经原则上同意回到凯尔特人了，正是在那场比赛之后我们确认了所有事情。我当时只希望比赛永远不要进入点球大战。我本该罚第四个，但我的队友、另一个凯尔特人球迷布赖恩·格兰特决定他想罚第四个。如果他罚进而凯尔特人罚失，那就意味着我不需要罚了。布赖恩罚丢了，然后我必须罚进才能让阿伯丁留在比赛中。但回想起那段经历，我内心有一种极大的自豪感。我可以对阿伯丁人和凯尔特人球迷说，我必须保持职业；我必须为自己、为我的个人原因罚进那个球。门将是我的好朋友，现在仍然是，帕基·邦纳。我们一起训练了几个小时又几个小时，所以我们对彼此太了解了。这可能是我踢得最好的一个点球。我记得当时没有庆祝。我快65岁了，对那一天仍然有着强烈的感情。",
-        "作为80年代在苏格兰长大的孩子，可以说你是一个文化偶像。你有没有意识到你穿衣服不穿袜子被称为“查理·尼克”？你现在还光脚吗？保罗·科万，斯特灵",
-        "随着年龄的增长，我得让脚保暖一点，但我偶尔还是会不穿袜子。我不是故意要把它当作一种有意识的时尚。我的朋友们和我同龄，我们都热爱音乐。突然之间，新浪漫主义兴起，每个人都开始涉足时尚界，我想：‘我挺喜欢这个的。’我只是一个迷茫的年轻人，心想：‘我喜欢这种风格，我要穿它。’我现在往往不怎么打扮。我非常喜欢休闲装。",
-        "你还记得1993年带我们去格拉斯哥科普索恩酒店与帕基·邦纳见面吗？我爸爸和他很熟，我们在帕克黑德以3-0战胜帕蒂蓟后，你开车送我们去了酒店。我当时17岁，你给我买了我人生第一品脱啤酒。尼尔·沃特斯，爱尔兰",
-        "我不记得了，但这是一条美好的信息。我想到了我的成长经历。我的爸爸妈妈是……我不知道该怎么形容工人阶级，但他们只是普通人。我的成长教育是：待人友善是不花钱的。特别是当你处于聚光灯下的时候。这是你如何处理批评的方式，我得到了很多批评。回到时尚这件事上，以及我在更衣室里习惯受到的嘲笑，我承受了很多痛苦。很多痛苦。但这让你变得更强大，造就了现在的你。",
-        "《真正、疯狂的查理》由Pitch出版"
-      ],
-      "translationSourceHash": "71467da8df856b91379cdaf13e237e8fbe54a9d9c34584299fe1a16611ccb404",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-14T16:22:21.225Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "8aa29cc42a9a74961a3c38e43791efad85d64971445ad415c9400db75edc5910"
+  ]
 }
