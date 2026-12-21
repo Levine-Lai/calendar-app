@@ -1,8 +1,65 @@
 {
   "teamId": "toronto-blue-jays",
   "teamName": "多伦多蓝鸟",
-  "updatedAt": "2026-12-21T02:36:57.448Z",
+  "updatedAt": "2026-12-21T19:33:24.487Z",
   "items": [
+    {
+      "id": "2d79fca99e5f40ca23ed43ffb4a960604f3f85f3d79495b22db8818228f4efc7",
+      "teamId": "toronto-blue-jays",
+      "teamName": "多伦多蓝鸟",
+      "titleEn": "Blue Jays' Top 5 2Bs: Matheson’s take",
+      "summaryEn": "",
+      "bodyEn": [
+        "Here is Keegan Matheson’s ranking of the top five second basemen in Blue Jays history.",
+        "1) Roberto Alomar, 1991-95Key fact: Inducted into the Hall of Fame in 2011",
+        "Alomar came to the Blue Jays along with Joe Carter prior to the 1991 season in a blockbuster deal that sent Tony Fernandez and Fred McGriff to San Diego. To this day, it’s viewed as arguably the most important trade in this franchise’s history.",
+        "Alomar played five seasons with the Blue Jays and was part of the back-to-back World Series-winning clubs in 1992-’93. He won the Gold Glove Award in all five seasons with the Blue Jays, as well, posting a .307 average and an .833 OPS at the plate.",
+        "The Blue Jays organization severed all ties with Alomar in 2021, however, following an MLB investigation into allegations of sexual misconduct. Alomar’s No. 12, once retired by the organization, was put back into circulation, and any references to his career were removed from Rogers Centre.",
+        "2) Aaron Hill, 2005-11Key fact: Became the second Blue Jays player to pull off a straight steal of home in 2007",
+        "Hill’s time in Toronto was a slow build to a big 2009 season, when he fully tapped into his offensive potential and earned a trip to the All-Star Game. That season, Hill launched 36 home runs with an .829 OPS, good for a value of 4.0 fWAR.",
+        "Known as a strong defender, Hill was a steady presence in Blue Jays lineups over his seven years with the club before being dealt to the D-backs in August 2011. In Arizona, Hill famously hit for the cycle twice in just 12 days, becoming the first player to achieve the feat twice in the same season since Babe Herman in 1931.",
+        "3) Orlando Hudson, 2002-05Key fact: Selected in the 43rd round of the 1997 MLB Draft",
+        "Few Blue Jays have ever played the field with more style than \"O-Dog.\" Hudson’s defensive mastery was eventually recognized with four Gold Glove Awards over a span of five seasons, the first of which came in Toronto in 2005.",
+        "Hudson was particularly brilliant around the bag at second, whether it be ranging back into the hole to make a play or flipping the ball to his shortstop in a way you’ve never seen before. He was eventually dealt to the D-backs in the trade that brought back Troy Glaus and Sergio Santos, finishing up his 11-year MLB career with the White Sox in 2012.",
+        "4) Damaso Garcia, 1980-86Key fact: Garcia was once captain of the Dominican Republic national soccer team",
+        "Signed out of the Dominican Republic by the great scout Epy Guerrero, Garcia transferred his athleticism on the soccer pitch to the baseball diamond as he became a strong defender up the middle for the Blue Jays.",
+        "A contact hitter whose strikeout percentage was never higher than 12.2 percent in a season with Toronto -- a stunning number to look back on given today’s game -- Garcia enjoyed a two-year peak in 1982 and '83, when he combined to hit .308 with a .732 OPS. Along with the Silver Slugger Award in '82, he was later named to All-Star Games in '84 and '85.",
+        "5) Ernie Clement, 2023-presentKey fact: Set MLB’s all-time record for hits in a single postseason with 30 in 2025",
+        "When the Blue Jays acquired Clement in March 2023, it felt like just another depth signing for Triple-A Buffalo, but he’s a shining example of why every move matters. Since then, Clement has become a crucial piece of Toronto's success and a fan favorite. At the height of the Blue Jays’ 2025 World Series run, you could have made a fine argument that Clement was one of the most famous and beloved athletes in Canada.",
+        "Clement was named an All-Star for the first time in 2026, and while his numbers down the stretch dragged down his overall stat line, he still owns a career .270 average with the Blue Jays along with a .689 OPS. He has also proven to be an excellent, versatile defender and one of the club’s better baserunners.",
+        "Honorable mentionsManuel Lee was known more for his glove, but he hit .254 with a .627 OPS over eight seasons in Toronto and saved his best for last, posting a 2.9 WAR season in 1992. … Devon Travis was held back due to appearing in just 316 games with the Blue Jays after a series of unfortunate injuries, but he’s right on the edge. … If Cavan Biggio puts up a sophomore season similar to his 2019 debut, he’ll already challenge Lee’s career 5.6 WAR in Toronto (Biggio was worth 2.4 WAR in 2019). … Garth Iorg appeared in 338 games at second base for the Blue Jays, but 556 at third. … Munenori Kawasaki's 1.2 career WAR with the Blue Jays is always deserving of an honorable mention, while also proving that postgame interviews are not yet factored into WAR value."
+      ],
+      "titleZh": "蓝鸟队史最佳二垒手盘点：Matheson的观点",
+      "summaryZh": "记者的多伦多蓝鸟队史五大二垒手排名。",
+      "bodyZh": [
+        "以下是Keegan Matheson评选出的多伦多蓝鸟队史前五名二垒手。",
+        "1) Roberto Alomar, 1991-95关键事实：2011年入选名人堂",
+        "Alomar在1991赛季之前与Joe Carter一同通过一桩重磅交易来到多伦多蓝鸟，该交易将Tony Fernandez和Fred McGriff送往圣迭戈。直到今天，它仍被视为该队史上最重要的交易之一。",
+        "Alomar在多伦多蓝鸟效力了五个赛季，是1992-93年背靠背世界大赛冠军球队的成员。他在效力多伦多蓝鸟的五个赛季中全部荣获金手套奖，打击时交出.307的打击率和.833的长打率。",
+        "不过，在MLB对性行为不端指控的调查之后，多伦多蓝鸟组织在2021年切断了与Alomar的一切联系。Alomar曾被球团退役的12号球衣重新投入使用，罗杰斯中心内所有与其职业生涯相关的痕迹也被移除。",
+        "2) Aaron Hill, 2005-11关键事实：在2007年成为第二位完成直接盗本垒的蓝鸟球员",
+        "Hill在多伦多的时光是一个缓慢积累的过程，直到2009赛季迎来大爆发，当时他充分挖掘了进攻潜力并入选全明星赛。那个赛季，Hill轰出36支本垒打，长打率达.829，贡献了4.0的fWAR值。",
+        "Hill以防守强悍著称，在效力该球队的七年间一直是多伦多蓝鸟阵容中的稳定力量，直到2011年8月被交易至亚利桑那响尾蛇。在亚利桑那，Hill曾在短短12天内两次达成完全打击，成为自1931年Babe Herman以来首位在同一年内两次达成此壮举的球员。",
+        "3) Orlando Hudson, 2002-05关键事实：在1997年MLB选秀中于第43轮被选中",
+        "很少有蓝鸟球员能比“O-Dog”更具风格地镇守球场。Hudson的防守造诣最终在五个赛季内赢得了四座金手套奖，其中第一座于2005年在多伦多获得。",
+        "Hudson在二垒垒包周围的表现尤为出色，无论是退防到深远区完成守备，还是以你从未见过的姿势将球抛给游击手。他最终在换回Troy Glaus和Sergio Santos的交易中被送往亚利桑那响尾蛇，并于2012年在芝加哥白袜结束了其11年的MLB生涯。",
+        "4) Damaso Garcia, 1980-86关键事实：Garcia曾任多米尼加共和国国家足球队队长",
+        "Garcia被伟大的球探Epy Guerrero从多米尼加共和国签下，他将自己在足球场上的运动能力带到了棒球场上，成为了多伦多蓝鸟中线的一名强悍防守者。",
+        "作为一名安打型打者，他在多伦多效力期间单季三振率从未超过12.2%——考虑到当今的比赛，这是一个令人惊叹的数字——Garcia在1982和83年迎来了两年的巅峰期，期间合计打击率达到.308，长打率.732。除了82年的银棒奖外，他随后还入选了84和85年的全明星赛。",
+        "5) Ernie Clement, 2023-至今关键事实：在2025年创下MLB单届季后赛安打数历史纪录（30支）",
+        "多伦多蓝鸟在2023年3月得到Clement时，感觉只是一次针对小联盟3A布法罗的深度补强，但他却是为什么每一笔运作都很关键的闪亮例子。自那以后，Clement已经成为多伦多成功不可或缺的关键部分以及球迷的最爱。在多伦多蓝鸟2025年世界大赛征程的高潮期，你完全可以说Clement是加拿大最著名、最受喜爱的运动员之一。",
+        "Clement在2026年首次入选全明星赛，尽管他在收官阶段的数据拉低了整体数据表现，但他在多伦多蓝鸟仍拥有生涯.270的打击率和.689的长打率。事实证明，他也是一名极其优秀且全能的防守者，并且是球队中较为出色的跑垒员之一。",
+        "荣誉提名Manuel Lee以手套功夫闻名，但他在多伦多效力八个赛季期间交出.254打击率和.627长打率，并将最佳状态留到了最后，在1992赛季打出了2.9 WAR的赛季。……Devon Travis由于遭遇一系列不幸伤病，在多伦多蓝鸟仅出场316场比赛而受到限制，但他已经在边缘。……如果Cavan Biggio的第二个赛季能像2019年处子秀那样，他将对Lee在多伦多的生涯5.6 WAR发起挑战（Biggio在2019年贡献了2.4 WAR）。……Garth Iorg在多伦多蓝鸟担任二垒手出场338场，但在三垒出场556场。……Munenori Kawasaki在多伦多蓝鸟生涯的1.2 WAR总是值得荣誉提名，同时也证明了赛后采访尚未被计入WAR价值中。"
+      ],
+      "imageUrl": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w640/mlb/keyhpmc0ltnrnkyxjabp",
+      "translationSourceHash": "591c4cd58d26760116f0cdfb6f1c7161d96cb6d5a730832936008f75c6bca2b3",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-21T19:33:07.133Z",
+      "author": "Keegan Matheson",
+      "publishedAt": "2026-12-21T15:55:00.000Z",
+      "url": "https://www.mlb.com/bluejays/news/blue-jays-all-time-best-second-basemen",
+      "source": "MLB.com"
+    },
     {
       "id": "cc7cfe6d78ed88663fdf4bd9e004e3e396c1272a08a1e4f55e1bb67d419c47c5",
       "teamId": "toronto-blue-jays",
@@ -1486,40 +1543,9 @@
       "publishedAt": "2026-08-31T17:10:23.000Z",
       "url": "https://www.mlb.com/bluejays/news/blue-jays-legends-who-could-join-hall-of-excellence",
       "source": "MLB.com"
-    },
-    {
-      "id": "29c00a0c7ed2837da4153fea22005b36c7e0862556a2626241e71a8da7dbee2f",
-      "teamId": "toronto-blue-jays",
-      "teamName": "多伦多蓝鸟",
-      "titleEn": "Blue Jays' all-time retired numbers",
-      "summaryEn": "",
-      "bodyEn": [
-        "TORONTO -- Toronto has 11 names on its Level of Excellence, but late Hall of Famer Roy Halladay is the only former Blue Jays star who currently has his jersey retired by the club.",
-        "MLB.com is taking a closer look at retired numbers from all 30 teams around Major League Baseball, and here's the lone franchise icon to qualify for Toronto:",
-        "Roy Halladay, RHP: No. 32Number retired: March 29, 2018",
-        "Halladay made his Major League debut in 1998 but struggled during the early stages of his career and didn't become a mainstay until 2002. He turned into the best pitcher in Blue Jays history by making six All-Star teams, winning the 2003 AL Cy Young Award and compiling a 148-76 record with a 3.43 ERA over 12 seasons in Toronto. Halladay's success continued in Philadelphia, where he won another Cy Young Award and went to the postseason in back-to-back years.",
-        "But his loyalty remained with the Blue Jays, and he signed a one-day contract in 2013 to retire with the team that raised him.",
-        "On Nov. 7, 2017, Halladay passed away in a plane crash off the coast of Florida. Halladay's number was retired during an emotional on-field ceremony at Rogers Centre with his wife and two sons on Opening Day of 2018. He was inducted posthumously into the Hall of Fame one year later."
-      ],
-      "titleZh": "多伦多蓝鸟队史退役球衣号码",
-      "summaryZh": "多伦多蓝鸟队史目前仅退役了已故名人堂球星Roy Halladay的32号球衣。",
-      "bodyZh": [
-        "多伦多消息——多伦多的卓越之层（Level of Excellence）上有11个名字，而已故名人堂成员Roy Halladay是目前唯一一位球衣被该俱乐部退役的前多伦多蓝鸟球星。",
-        "MLB.com正在深入盘点美国联盟和国家联盟全部30支球队的退役球衣号码，以下是多伦多蓝鸟队唯一符合条件的球队传奇：",
-        "Roy Halladay，右投手：32号 球衣退役日期：2018年3月29日",
-        "Halladay于1998年完成大联盟初登板，但在职业生涯初期表现挣扎，直到2002年才成为球队主力。他在多伦多效力的12个赛季中，6次入选全明星阵容，荣膺2003年美联赛扬奖，并取得了148胜76负、自责分率3.43的战绩，成为了多伦多蓝鸟队史上最优秀的投手。Halladay的辉煌延续到了费城，他在那里赢得了另一座赛扬奖，并连续两年打进季后赛。",
-        "但他的忠诚始终属于多伦多蓝鸟，他在2013年签下一份为期一天的合同，选择在培养他的球队退役。",
-        "2017年11月7日，Halladay在佛罗里达州海岸附近的一场飞机失事中不幸去世。2018年揭幕战当天，多伦多蓝鸟在罗杰斯中心（Rogers Centre）为他的妻子和两个儿子举行了一场感人的球衣退役仪式。一年后，他入选了美国棒球名人堂。"
-      ],
-      "imageUrl": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w640/mlb/cnonlz7q2meoq6xjidu5",
-      "translationSourceHash": "e78f2eff0c08d8131d4d60dc8363a99e825343ef6d31200dc258401446c075b3",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-03T03:19:34.440Z",
-      "author": "Gregor Chisholm",
-      "publishedAt": "2026-02-16T17:46:00.000Z",
-      "url": "https://www.mlb.com/bluejays/news/blue-jays-retired-numbers-c300064072",
-      "source": "MLB.com"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "2d79fca99e5f40ca23ed43ffb4a960604f3f85f3d79495b22db8818228f4efc7"
+  ]
 }
