@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-20T23:29:23.010Z",
+  "updatedAt": "2026-12-21T02:39:45.237Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -690,43 +690,6 @@
       "translationSourceHash": "84936776fed895d08f44080f71532d3ad2c49a7635c981b9473e0877bbb6dbd3",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-20T20:01:29.168Z"
-    },
-    {
-      "id": "8ac2b1ec6aea6201de026eeb94f8df4b3bc03a06d5290ab781b8947a41db65e4",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Team news: Two changes at The Valley",
-      "summaryEn": "Melissa has made two changes to the starting line-up for our final Women’s Super League game of 2026 away to Charlton Athletic",
-      "bodyEn": [
-        "Interim head coach Melissa Clarke-Reed has made two changes to the starting line-up for our final Women’s Super League game of 2026 away to Charlton Athletic.",
-        "Following Wednesday’s 6-1 win away to Inter Milan, Daphne van Domselaar replaces Misa Rodriguez in goal, while Lisa Baum starts ahead of Olivia Smith.",
-        "Mariona Caldentey has completed her return from injury for a spot on the bench.",
-        "Otherwise it’s as you were, with Emily Fox, Leah Williamson, Lotte Wubben-Moy and Taylor Hinds making up the back four behind a midfield of Kim Little, Georgia Stanway and Frida Maanum.",
-        "Alessia Russo again starts up top with Caitlin Foord to her left.",
-        "LINE-UP",
-        "Arsenal XI: Van Domselaar, Fox, Williamson, Wubben-Moy, Hinds, Little (C), Stanway, Maanum, Baum, Foord, Russo",
-        "Substitutes: Misa, De Almeida, Mariona, Smith, Kelly, Batlle, Blackstenius, Holmberg, Cooney-Cross"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/334c8e57b4ce-gettyimages-2309483648.webp",
-      "author": "Stephen Wright",
-      "publishedAt": "2026-12-20T11:00:00.000Z",
-      "url": "https://www.arsenal.com/news/team-news-two-changes-at-the-valley-aHQiG2W3abif",
-      "source": "Arsenal.com",
-      "titleZh": "球队动态：山谷球场之战做出两处调整",
-      "summaryZh": "梅丽莎对客场对阵查尔顿竞技的首发阵容做出两处调整。",
-      "bodyZh": [
-        "临时主教练梅丽莎·克拉克-里德对客场对阵查尔顿竞技的2026年最后一场女足超级联赛首发阵容进行了两处调整。",
-        "在周三客场6比1战胜国际米兰之后，达芙妮·范多姆瑟拉尔顶替米萨·罗德里格斯出任门将，同时莉萨·鲍姆首发出场，取代奥利维亚·史密斯。",
-        "马里奥娜·卡尔登泰已伤愈复出并进入替补席。",
-        "其余阵容保持不变，埃米莉·福克斯、莉亚·威廉姆森、洛特·温本-莫伊和泰勒·海因斯组成后卫线，坐镇基姆·利特尔、乔治娅·斯坦韦和弗里达·马努姆组成的中场身后。",
-        "阿莱西亚·鲁索继续领衔锋线，卡特琳·福德在其左侧。",
-        "首发阵容",
-        "阿森纳首发：范多姆瑟拉尔、福克斯、威廉姆森、温本-莫伊、海因斯、利特尔（队长）、斯坦韦、马努姆、鲍姆、福德、鲁索",
-        "替补：米萨、德阿尔梅达、马里奥娜、史密斯、凯利、巴特尔、布莱克斯特纽斯、霍尔姆贝里、库尼-克罗斯"
-      ],
-      "translationSourceHash": "15281aff6cf45d618a9608d883ae071f900e004677ea89b182e85a5a5da11d31",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-20T16:06:44.851Z"
     },
     {
       "id": "8aa29cc42a9a74961a3c38e43791efad85d64971445ad415c9400db75edc5910",
