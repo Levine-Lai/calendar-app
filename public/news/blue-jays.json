@@ -1,8 +1,48 @@
 {
   "teamId": "toronto-blue-jays",
   "teamName": "多伦多蓝鸟",
-  "updatedAt": "2026-12-20T05:21:45.562Z",
+  "updatedAt": "2026-12-21T02:36:57.448Z",
   "items": [
+    {
+      "id": "cc7cfe6d78ed88663fdf4bd9e004e3e396c1272a08a1e4f55e1bb67d419c47c5",
+      "teamId": "toronto-blue-jays",
+      "teamName": "多伦多蓝鸟",
+      "titleEn": "2026 by the numbers: The Year in Prospects",
+      "summaryEn": "",
+      "bodyEn": [
+        "2026 was one for the record books.",
+        "At all levels, the future stars of the game grabbed headlines and made history. While hitters took center stage, a few young pitchers made waves as well.",
+        "Here's a look at several notable facts and figures from the world of MLB Pipeline:",
+        "By just about every metric, this was one of the best seasons for Minor League hitters this century. Each of these overall marks was the highest since at least 2005:.358 on-base percentage.407 slugging percentage.765 OPS78.4 stolen-base rate5.21 ERA1.52 WHIP3,504 balks",
+        "MiLB batters also reached the highest marks this decade (since the reduction in the number of teams) in several counting stats:749,939 plate appearances169,584 hits99,145 walks20,485 home runs33,769 stolen bases116,599 runs",
+        "With the increased stolen bases also came an increase in caught stealings at 9,327 -- the highest since 2019.",
+        "Despite total innings pitched being down this decade due to there being fewer teams, pitchers totaled 185,119 strikeouts, the fifth-most since at least 2005. This followed a trend as the 10 most recent seasons all rank among the top 10 in K’s over the past 21 years, with four of the top five coming since ’20 and the ’19 season ranking second.",
+        "613 players were selected in the 2026 MLB Draft, and 567 signed with big league clubs -- all but two in the first 10 rounds. The draftees represented seven countries -- United States, Canada, Japan, Venezuela, Panama, Aruba and Switzerland -- and 48 states, plus Puerto Rico. Led by the top three picks, Roch Cholowsky (White Sox), Grady Emerson (Rays) and Vahn Lackey (Twins), 233 selectees from the 2026 Draft made their Minor League debuts this summer.",
+        "Based off fWAR, the 2026 class was the best crop of rookies since at least 1947, accruing 128.6, or 12.9 percent of the total for all MLB players. 255 players made their MLB debuts in 2026 while Chase DeLauter made his regular-season bow. 106 rookies homered in the Majors, and 231 rookie pitchers recorded a strikeout.",
+        "The class contributed seven All-Stars, highlighted by Kevin McGonigle, Sal Stewart, Parker Messick and Travis Bazzana. DeLauter and McGonigle became the third pair of rookies to win Silver Slugger Awards in the same year while Nolan McLean became the first rookie pitcher to win a Gold Glove.",
+        "Exit velo: 119.0 mph home run, Andrew Pinckney (WSH)Longest homer: 481 feet, Adrian Del Castillo (AZ)Pitch velo: 103.8 mph, Ben Joyce (LAA)Avg. spin rate: 3247 rpm curveball, Yu-Min Lin (AZ)Arm strength: 101.1 mph, SS Cole Carrigg (COL)Sprint speed: 34.0 ft/sec, double by Petey Halpin (CLE); groundout by Nate Eaton (BOS, now with ATH)Home-to-home: 14.43 second inside-the-park HR, Carlos Jorge (CIN)",
+        "48 home runs -- Andrew Fischer (MIL)Fischer hit more homers than any Minor Leaguer since Ron Kittle in 1982 (50), then went to the playoffs and launched two more. The 2025 first-rounder credited his boom to adapting to \"the Brewer way,\" which kept him focused on swinging at strikes and metrics like barrel percentage instead of on-field results. The powerful campaign earned Fischer the Minor League Hitting Prospect of the Year Award.",
+        "1.06 ERA -- Kade Anderson (SEA)On route to making his Major League debut in his first pro season, Anderson was lights-out in the Minors. MLB's top pitching prospect registered a 1.06 ERA in 93 1/3 innings -- the lowest Minor League mark for a pitcher with at least 90 frames since 1974 (Mikey Scott). After being selected third in the 2025 Draft out of LSU, Anderson handled Double-A hitters with ease en route to being named the Minor League Pitching Prospect of the Year.",
+        "72-game on-base streak -- Mike Sirota (LAD)Sirota started the season 1-for-17 with five walks in his first five games for a .273 on-base percentage. Then a switch flipped and he went on the second longest single-season on-base streak in the Minors since at least 1996. Only Andrew Velázquez's 74 games in 2014 bested MLB's No. 17 prospect. From April 9 to July 10, Sirota hit .336/.488/.595 across High-A and Double-A.",
+        "54 three-homer games",
+        "One 4-HR game",
+        "37 no-hitters, including a combined Single-A San Jose (SF) no-hitter in the California League playoffs",
+        "One perfect game",
+        "20 cycles",
+        "16 triple plays"
+      ],
+      "titleZh": "",
+      "summaryZh": "",
+      "bodyZh": [],
+      "imageUrl": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w640/mlb/m2hluggtpqzzvilzwruh",
+      "translationSourceHash": "",
+      "translationModel": "",
+      "translatedAt": "",
+      "author": "Kelsie Heneghan",
+      "publishedAt": "2026-12-20T23:55:00.000Z",
+      "url": "https://www.mlb.com/bluejays/news/mlb-pipeline-2026-by-the-numbers",
+      "source": "MLB.com"
+    },
     {
       "id": "9085237242a8246c34450b8e909715e9a63a8b1b12b6ecc5da6d3b9b54d27cbc",
       "teamId": "toronto-blue-jays",
@@ -1479,60 +1519,9 @@
       "publishedAt": "2026-02-16T17:46:00.000Z",
       "url": "https://www.mlb.com/bluejays/news/blue-jays-retired-numbers-c300064072",
       "source": "MLB.com"
-    },
-    {
-      "id": "cfc45b2d59c859dedf619969c90977d2ee89cc3eb0496f23ea6d64006db33386",
-      "teamId": "toronto-blue-jays",
-      "teamName": "多伦多蓝鸟",
-      "titleEn": "5 all-time best moments at Rogers Centre",
-      "summaryEn": "",
-      "bodyEn": [
-        "TORONTO -- When the Blue Jays have been at their best, downtown Toronto orbits around Rogers Centre.",
-        "With one of the best ballpark locations in baseball, Rogers Centre, which opened as SkyDome in 1989, has been home to the Blue Jays for over 30 years and hosted a long list of major events outside of baseball. The CFL, NFL, WWE and UFC have all packed the stadium at one point along with major concerts and stadium tours.",
-        "Even the NBA’s Toronto Raptors called the stadium home for their inaugural season in 1995. It wasn’t aesthetically pleasing, to say the least, but it was the backdrop to one of the greatest wins in that franchise’s history, when the lowly expansion Raptors shocked Michael Jordan’s incredible Chicago Bulls team, which won 72 games that season, 109-108.",
-        "Depending on which way your fandom leans, there’s no shortage of options for the greatest moments in the history of Rogers Centre. Here’s a look at some of the best, including some all-time Blue Jays moments and a memorable moment on the track.",
-        "1. 'Touch ‘em all, Joe'Date: Oct. 23, 1993Can this ever be topped? Joe Carter’s walk-off home run to win the 1993 World Series stands above all other moments in Blue Jays history. It’s the scenario we all re-enact in the back yard, throwing the ball up in the air as we call our own play-by-play, but Carter lived it out on the game’s biggest stage.",
-        "It also gave Blue Jays fans this famous radio call from the late, great broadcaster Tom Cheek:",
-        "“The Blue Jays are World Series champions as Joe Carter hits a three-run home run in the ninth inning and the Blue Jays have repeated as World Series champions. Touch ‘em all, Joe! You’ll never hit a bigger home run in your life!”",
-        "2. George Springer’s moment, at lastDate: Oct. 20, 2025The Blue Jays brought George Springer to Toronto on a six-year, $150 million deal to deliver in the postseason. With one swing, it was all worth it.",
-        "On the brink of elimination in Game 7 of the 2025 ALCS, Springer launched a three-run home run to left field in the seventh inning to put the Blue Jays up, 4-3, and send them to their first World Series since ‘93. The image of Springer bouncing up the first-base line, arms stretched down by his sides as he screamed into the air above, will be remembered forever.",
-        "3. The Bat FlipDate: Oct. 14, 2015While one generation of Blue Jays fans has Carter’s home run to look back on as their moment, another has José Bautista’s famous bat flip. With Game 5 of the American League Division Series against the Rangers tied 3-3 in the bottom of the seventh inning and Rogers Centre bubbling over with tension, Bautista delivered his trademark moment.",
-        "“One-one from Dyson. Bautista with a drive …”",
-        "This was the Blue Jays' grand return to postseason competition after a long drought. The edge and energy that 2015 club played with was perfectly encapsulated by Bautista, who was better than you and he knew it. Has Rogers Centre ever been louder?",
-        "4. Bo Bichette’s Game 7 shot off OhtaniDate: Nov. 1, 2026It’s tragic that this home run isn’t nestled behind Carter’s walk-off as the second-greatest moment in Blue Jays history. After missing seven weeks with a knee injury, Bichette battled back for the World Series, even playing second base for the first time in the big leagues because he was severely limited. For Bichette to deliver that swing in that moment against Ohtani, arguably the greatest player the game has ever seen, was stunning.",
-        "The crushing loss that came later will cloud how we remember that night, but for a moment, it felt like Bichette would be a hero forever. The moment is still worthy of living among the all-time greats, though, and we’ll be seeing replays forever.",
-        "5. Encarnacion walks it offDate: Oct. 4, 2016If it weren’t for Bautista’s blast just a year prior, we’d talk about Edwin Encarnacion’s Wild Card walk-off even more. This underrated moment in Blue Jays history came with the Blue Jays and Orioles tied 2-2 in the bottom of the 11th inning of the AL Wild Card Game. The Blue Jays were trying for another deep playoff run after falling just short in 2015 and, just as things grew tense in extras, Encarnacion launched a no-doubt shot off Ubaldo Jiménez.",
-        "Within a split-second of the ball leaving Encarnacion’s bat, it was clear to everyone watching that the Blue Jays were moving on. The great Blue Jays slugger standing on home plate, bat dropped to the ground with his arms raised straight to the sky is one of the great images from the past decade. Just like The Bat Flip, Encarnacion’s home run convinced you that those Blue Jays teams had some magic to them."
-      ],
-      "titleZh": "罗杰斯中心历史最佳时刻盘点",
-      "summaryZh": "盘点多伦多蓝鸟主场罗杰斯中心历史上的五个高光时刻，包括乔·卡特的世界大赛再见本垒打及巴蒂斯塔的甩棒等经典瞬间。",
-      "bodyZh": [
-        "多伦多报道——当多伦多蓝鸟表现出色时，多伦多市中心便会围绕着罗杰斯中心运转。",
-        "罗杰斯中心拥有棒球界最好的球场位置之一，于1989年以SkyDome之名开幕，作为多伦多蓝鸟的主场已超过30年，并举办过棒球以外的大量重大活动。加拿大橄榄球联盟、国家美式橄榄球联盟、世界摔角娱乐和终极格斗冠军赛都曾让这座体育场座无虚席，此外还有大型演唱会和体育场巡演。",
-        "甚至NBA的多伦多猛龙在1995年的首个赛季也将这座体育场作为主场。退一步讲，它在美学上并不算出色，但它是该球队历史上最伟大胜利之一的背景——当时实力孱弱的扩张球队猛龙爆冷击败了迈克尔·乔丹那支在那个赛季赢得72场比赛的不可思议的芝加哥公牛，比分为109比108。",
-        "无论你的球迷倾向如何，罗杰斯中心历史上的最伟大时刻绝对不缺选项。以下是其中一些精彩瞬间的盘点，包括一些多伦多蓝鸟的历史时刻以及赛道上的难忘记忆。",
-        "1. “绕完全垒，Joe”日期：1993年10月23日这能被超越吗？Joe Carter赢得1993年世界大赛的再见本垒打在多伦多蓝鸟历史的所有其他时刻之上。这是我们所有人在后院都会重新上演的场景，一边把球抛向空中，一边自己进行实况转播，而Carter在棒球最大的舞台上将其实现了。",
-        "这也给多伦多蓝鸟球迷留下了已故伟大播音员Tom Cheek的这句著名电台转播名言：",
-        "“多伦多蓝鸟是世界大赛冠军，因为Joe Carter在第九局打出了一支三分本垒打，多伦多蓝鸟蝉联了世界大赛冠军。绕完全垒，Joe！你这一生中绝不会再打出比这更伟大的本垒打！”",
-        "2. George Springer的时刻，终于来了日期：2025年10月20日多伦多蓝鸟用一份六年1.5亿美元的合同将George Springer带到多伦多，以在季后赛中兑现价值。只需轻轻一挥，这一切就都值了。",
-        "在2025年美联冠军赛第七场面临被淘汰边缘时，Springer在第七局将一支三分本垒打轰向左外野，帮助多伦多蓝鸟以4比3反超比分，并将他们送入自1993年以来的首次世界大赛。Springer沿着一垒边蹦跳着、双手垂在身体两侧并向空中尖叫的画面，将被永远铭记。",
-        "3. 甩棒日期：2015年10月14日虽然一代多伦多蓝鸟球迷将Carterの本垒打作为他们的标志性时刻回味，但另一代人则拥有José Bautista著名的甩棒。在美联分区赛对阵得克萨斯游骑兵的第五场比赛中，双方在第七局下半战成3比3平，罗杰斯中心充斥着紧张的气氛，Bautista奉献了他标志性的时刻。",
-        "“Dyson投出1-1球。Bautista击出深远……”",
-        "这是多伦多蓝鸟在经历漫长低谷后重返季后赛。2015年那支球队所展现出的锐气和能量被Bautista完美地概括了，他比你更强，而且他自己也知道这一点。罗杰斯中心曾经有过更大的欢呼声吗？",
-        "4. Bo Bichette从Ohtani手中轰出的第七场安打日期：2026年11月1日令人痛心的是，这支本垒打没有排在Carter的再见本垒打之后成为多伦多蓝鸟历史上的第二伟大时刻。在因膝伤缺阵七周后，Bichette顽强复出参加世界大赛，甚至由于伤势严重限制了行动而职业生涯首次防守二垒。Bichette能在那种时刻从堪称史上最伟大球员Ohtani手中挥出那一击，实在是令人惊叹。",
-        "后来发生的痛彻心扉的失利会给人们回忆那个夜晚蒙上阴影，但在那一刻，人们觉得Bichette将永远是英雄。不过，这个时刻依然配得上跻身历史最伟大行列，而我们也将永远看到重播。",
-        "5. Encarnacion再见安打日期：2016年10月4日如果不是因为Bautista就在一年前的那记轰炸，我们会更多地讨论Edwin Encarnacion的外卡赛再见安打。多伦多蓝鸟历史上的这个被低估的时刻发生在美联外卡赛第十一局下半，当时多伦多蓝鸟和巴尔的摩金莺战成2比2平。在2015年功亏一篑后，多伦多蓝鸟正试图再次向季后赛深处挺进，正如加时赛中气氛逐渐紧张时一样，Encarnacion从Ubaldo Jiménez手中轰出了一记毫无悬念的本垒打。",
-        "在球离开Encarnacion球棒的极短时间内，所有观看比赛的人都清楚多伦多蓝鸟要晋级了。这位伟大的多伦多蓝鸟强打者站在本垒板上，球棒落地，双臂直举向天空，这是过去十年中最伟大的画面之一。就像甩棒一样，Encarnacionの本垒打让你坚信当年的那些多伦多蓝鸟球队确实带有某种魔力。"
-      ],
-      "imageUrl": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w640/mlb/ck8wdwieqjcy6qnaosbc",
-      "translationSourceHash": "c7fdaf148977103f19aaf79aaf12296dfaa835d4202b53330039d0d60f05d839",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-03T03:19:41.610Z",
-      "author": "Keegan Matheson",
-      "publishedAt": "2026-02-16T17:25:00.000Z",
-      "url": "https://www.mlb.com/bluejays/news/rogers-centre-best-moments",
-      "source": "MLB.com"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "cc7cfe6d78ed88663fdf4bd9e004e3e396c1272a08a1e4f55e1bb67d419c47c5"
+  ]
 }
