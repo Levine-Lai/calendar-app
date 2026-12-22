@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-21T19:30:22.650Z",
+  "updatedAt": "2026-12-22T01:52:15.381Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -113,6 +113,37 @@
       "translationSourceHash": "bc60f0d7583cbda5d0014d8547d8ec69fc5cd4ef09e1642a97b447a11ef7524a",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-21T19:29:40.388Z"
+    },
+    {
+      "id": "d79482769a485416d32e2af5b023098ed8a8fba3f78cc97285d080db1886773d",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Men's players head to The Hub for festive surprise",
+      "summaryEn": "A host of our first-team squad headed to the home of Arsenal in the Community to meet with some of our participants",
+      "bodyEn": [
+        "Our Arsenal in the Community participants enjoyed a change from their usual sessions at The Hub, with players from our men's team joining them for the afternoon.",
+        "Activities ranged from Declan Rice, Ebere Eze and Max Dowman helping to create a Champions Parade photo collage with adults from our Mencap programme, while Mikel Merino, Illan Meslier and David Raya played some Christmas games with children from New River College.",
+        "Jurrien Timber and Piero Hincapie got involved in an arts workshop run by the National Gallery with children from the Premier League Primary Stars programme, and next door at Emirates Stadium, the festivities continued as Viktor Gyokeres and William Saliba took part in a festive quiz with NCFE students and Community Development Programme volunteers.",
+        "At the end of the day, a pretty handy five-a-side team of Rice, Raya, Dowman, Eze and Merino visited a walking football session to pass on some tips and join in with the action themselves, to the joy of those Gooners thrilled to share a pitch with their heroes.",
+        "Throughout the afternoon there was time for autographs and selfies plus pictures with the Premier League trophy to cap off a time to remember! Check out what went on with our gallery below:"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/6a07c82e2f5d-sm36821rzzz0rkn.webp",
+      "author": "Arsenal Media",
+      "publishedAt": "2026-12-21T15:30:00.000Z",
+      "url": "https://www.arsenal.com/news/mens-players-head-to-the-hub-for-festive-surprise-arGdn9Z0PjEh",
+      "source": "Arsenal.com",
+      "titleZh": "阿森纳男足队员前往社区中心送上节日惊喜",
+      "summaryZh": "多名一线队球员前往社区中心与参与者见面并共度时光。",
+      "bodyZh": [
+        "阿森纳社区项目的参与者们迎来了一次不同寻常的训练体验，男足一线队球员在下午加入了他们的活动。",
+        "活动内容丰富多样：德克兰·赖斯、埃贝雷·埃泽和马克斯·道德曼协助门卡普项目的成年学员制作了冠军游行照片拼贴画；而米克尔·梅里诺、伊兰·梅斯利尔和大卫·拉亚则与新里弗学院的孩子们一起玩了圣诞游戏。",
+        "尤里延·廷贝尔和皮埃罗·欣卡皮与英超小学之星项目的儿童一起参与了由国家美术馆举办的艺术工作坊；在酋长球场隔壁，维克托·哲凯赖什和威廉·萨利巴与NCFE学生及社区发展项目志愿者共同参加了节日知识问答，节日的欢乐氛围持续弥漫。",
+        "在活动尾声，由赖斯、拉亚、道德曼、埃泽和梅里诺组成的一支实力不俗的五人制足球队拜访了步行足球训练课，传授了一些技巧并亲自加入比赛，这让能够与偶像同场竞技的枪迷们兴奋不已。",
+        "整个下午，大家都有时间索要签名、自拍，并与英超奖杯合影，为这段难忘的时光画上了圆满的句号！欢迎通过下方的图库查看活动的精彩瞬间："
+      ],
+      "translationSourceHash": "901bd22782496dc3033c2d5db795023e8f3c752689ab31ed8a3f6f83f59552eb",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-22T01:52:15.377Z"
     },
     {
       "id": "7898aad00609ce97faacc35768943604cba4e7850f464d0bf7dfd1a226fc0341",
@@ -825,6 +856,7 @@
   ],
   "pendingNotificationIds": [
     "72732297a69b1ec5589e5606c470e4b6fc74b011b602ecb2fd3fa2e971f5cc52",
-    "318c44714d109504b661c8006242d9fe20c1b6870fefbce51d801493d46428bf"
+    "318c44714d109504b661c8006242d9fe20c1b6870fefbce51d801493d46428bf",
+    "d79482769a485416d32e2af5b023098ed8a8fba3f78cc97285d080db1886773d"
   ]
 }
