@@ -1,12 +1,59 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-22T01:52:15.381Z",
+  "updatedAt": "2026-12-22T08:50:01.678Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "cce8ac470c1c2c6c3fe9edda307459fc9b0b4e4fc88de90e6fd22a66c35cc1dd",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "U21s preview: Wycombe Wanderers v Arsenal",
+      "summaryEn": "Our young Gunners take on the Chair Boys in the EFL Trophy Round of 32",
+      "bodyEn": [
+        "Our young Gunners travel to Wycombe Wanderers for a Round of 32 clash in the EFL Trophy, our first time competing in the competition's knockout stages since its reformat.",
+        "Kick-off at Adams Park is scheduled for 7pm (UK time).",
+        "David Horseman's side battled through Group F, finishing runners-up after beating Leyton Orient and AFC Wimbledon, despite a false start at Barnet.",
+        "The qualification-sealer against the Dons saw us come from behind, with goals from Evan Mooney and Emerson Nwaneri securing all three points to finish in the top two.",
+        "​PART OF THE FURNITURE",
+        "The Chair Boys went unbeaten in Group C, topping the table after taking a point against Reading in their opening fixture, before beating Chelsea under-21s and then Bristol Rovers.",
+        "Having never lifted the trophy, Wanderers' best finish came in the 2023/24 final, when a rare trip to Wembley Stadium ended in agony after stoppage-time drama saw them lose 2-1 to Peterborough United.",
+        "After a maiden taste of the Championship in 2020/21, the Buckinghamshire outfit have since re-established themselves in League One, where they currently sit 14th with 24 points from 19 games. They suffered a 1-0 defeat to Doncaster Rovers last time out.",
+        "Elsewhere, the High Wycombe side exited the FA Cup in the second round, having been beaten by county neighbours Milton Keynes 2-0 at home.",
+        "Despite being separated by just 30 miles, the knockout tie will mark our first competitive meeting with Wycombe Wanderers at any level, with previous encounters between the clubs limited to friendly encounters.",
+        "HOW TO FOLLOW",
+        "Matches in the EFL Trophy are available to watch on Sky Sports + for viewers in the UK.",
+        "Live updates will also be available before, during and after the game on our Academy X channel. Post-match, don't miss an exclusive interview with our Academy head coach David Horseman and highlights of all the key action from Buckinghamshire."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/af8b8c63e9da-wycombe-use.webp",
+      "author": "Tom Keens",
+      "publishedAt": "2026-12-22T06:00:00.000Z",
+      "url": "https://www.arsenal.com/news/u21s-preview-wycombe-wanderers-v-arsenal-aldJt5r8qDJ5",
+      "source": "Arsenal.com",
+      "titleZh": "U21前瞻：韦康比流浪者对阵阿森纳",
+      "summaryZh": "阿森纳年轻枪手将在英格兰联赛锦标赛32强赛中客场挑战韦康比流浪者。",
+      "bodyZh": [
+        "我们的年轻枪手将前往客场挑战韦康比流浪者，进行英格兰联赛锦标赛32强淘汰赛，这是自该赛事改制以来我们首次晋级淘汰赛阶段。",
+        "亚当斯公园球场的开球时间定于英国时间晚上7点。",
+        "尽管在巴尼特遭遇了开局不利，但大卫·霍尔斯man（David Horseman）率领的球队在击败莱顿东方和温布尔登后，以F组第二名的身份艰难晋级。",
+        "锁定晋级资格的比赛是对阵温布尔登，当时我们逆转取胜，埃文·穆尼和埃默森·恩瓦内里取得进球，确保全取三分并最终进入前两名。",
+        "对手近况",
+        "韦康比流浪者在C组保持不败，首战对阵雷丁取得平局后又击败了切尔西U21和布里斯托尔流浪者，最终名列小组头名。",
+        "流浪者此前从未捧起过这座奖杯，他们最好的成绩是2023/24赛季的决赛，当时他们罕见地打入温布利球场，但在补时阶段戏剧性失利，以1-2不敌彼得堡联。",
+        "在2020/21赛季首次体验英冠联赛后，这支白金汉郡的球队此后在英甲联赛中重新站稳脚跟，目前以19场比赛积24分排名积分榜第14位。他们在上一场比赛中以0-1不敌唐卡斯特流浪者。",
+        "此外，这支海韦康比球队在足总杯第二轮中被淘汰，他们在主场以0-2不敌同郡邻居米尔顿凯恩斯。",
+        "尽管两家俱乐部相距仅30英里，但这场淘汰赛将是我们与韦康比流浪者在任何级别的首场正式比赛，此前两家俱乐部的交锋仅限于友谊赛。",
+        "如何观赛",
+        "英国观众可以通过天空体育+（Sky Sports +）观看英格兰联赛锦标赛的比赛。",
+        "赛前、赛中和赛后，我们的学院X（Academy X）频道也将提供实时动态更新。赛后不要错过对我们青训学院主教练大卫·霍尔斯曼（David Horseman）的独家采访以及白金汉郡之战的所有精彩集锦。"
+      ],
+      "translationSourceHash": "ca28dc84896df95581fb7fa20d1fff1859724ccf191f7a88768eac51e9f1f030",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-22T08:50:01.671Z"
+    },
     {
       "id": "30cb0b7c819f881e20ea2d8b5e8340b5a5b5eb0e0951298ab7ff74f43e383f21",
       "teamId": "arsenal",
@@ -854,5 +901,7 @@
       "translatedAt": "2026-12-21T09:42:32.891Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "cce8ac470c1c2c6c3fe9edda307459fc9b0b4e4fc88de90e6fd22a66c35cc1dd"
+  ]
 }
