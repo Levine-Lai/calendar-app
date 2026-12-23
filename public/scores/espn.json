@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:34:12.572Z",
+  "updatedAt": "2026-12-23T00:46:31.978Z",
   "items": [
     {
       "id": "nba-401910169",
@@ -8,11 +8,11 @@
       "sport": "basketball",
       "espnLeague": "nba",
       "start": "2026-12-23T00:00Z",
-      "status": "12/22 - 7:00 PM EST",
-      "statusState": "pre",
+      "status": "10:47 - 2nd",
+      "statusState": "in",
       "completed": false,
-      "awayScore": "0",
-      "homeScore": "0",
+      "awayScore": "23",
+      "homeScore": "29",
       "awayTeam": "Toronto Raptors",
       "homeTeam": "Washington Wizards",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
