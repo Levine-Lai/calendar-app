@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-24T01:54:42.635Z",
+  "updatedAt": "2026-12-24T08:46:40.378Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -483,9 +483,9 @@
       "teamId": "arsenal",
       "teamName": "阿森纳",
       "titleEn": "Little and Russo up for WSL Player of the Month",
-      "summaryEn": "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December!",
+      "summaryEn": "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December",
       "bodyEn": [
-        "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December!",
+        "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December.",
         "Our club captain played a huge part in our 4-1 win away to Everton at Goodison Park with a trio of assists, setting up goals for Taylor Hinds, Russo and Caitlin Foord in 79 minutes on the pitch.",
         "She also played an hour of our 3-0 win away to Charlton Athletic on Sunday, in which her left-footed cross led to Lucy Fitzgerald’s own goal.",
         "Russo, meanwhile, netted a brace at Everton during 90 minutes and scored the opening goal at The Valley in a 69-minute display.",
@@ -497,19 +497,19 @@
       "publishedAt": "2026-12-23T11:23:06.835Z",
       "url": "https://www.arsenal.com/news/little-and-russo-up-for-wsl-player-of-the-month-aGh5b8o2yAfX",
       "source": "Arsenal.com",
-      "titleZh": "小莉特和鲁索入围英超月度最佳球员候选",
-      "summaryZh": "金·莉特和阿莱西亚·鲁索双双入围女超联赛12月最佳球员候选！",
+      "titleZh": "莉特和鲁索入围英超女子联赛月度最佳球员候选",
+      "summaryZh": "金·莉特和阿莱西亚·鲁索双双入围12月英超女子联赛月度最佳球员候选。",
       "bodyZh": [
-        "金·莉特和阿莱西亚·鲁索双双入围女超联赛12月最佳球员候选！",
-        "我们的俱乐部队长在客场4-1击败埃弗顿的比赛中发挥了巨大作用，她在出场的79分钟内送出三次助攻，分别为泰勒·海恩斯、鲁索和凯特琳·福德破门。",
-        "她还在周日客场3-0击败查尔顿竞技的比赛中出场了一小时，其左脚传中导致露西·菲茨杰拉德打进乌龙球。",
-        "与此同时，鲁索在对阵埃弗顿的比赛中踢满全场并攻入两球，并在山谷球场出场69分钟打进首开纪录的进球。",
-        "其他候选人包括朱莉·布拉克斯塔德（托特纳姆热刺）、维克·卡普泰因（切尔西）、埃莉·卡彭特（切尔西）、凯利·加戈（西汉姆联）、贝塔·奥尔松（阿森纳）和卡洛塔·瓦姆瑟（曼彻斯特城）。",
-        "快来投出你的宝贵一票吧！"
+        "金·莉特和阿莱西亚·鲁索双双入围12月英超女子联赛月度最佳球员候选。",
+        "我们的俱乐部队长在客场4-1击败埃弗顿的比赛中发挥了巨大作用，她在出场79分钟内送出三次助攻，分别帮助泰勒·海因茨、鲁索和凯特琳·福德破门。",
+        "周日客场3-0战胜查尔顿竞技的比赛中，她也出战了一个小时，其左脚传中造成了露西·菲茨杰拉德的乌龙球。",
+        "与此同时，鲁索在对阵埃弗顿的比赛中打满90分钟并独中两元，在山谷球场出场69分钟并攻入了首开纪录的进球。",
+        "其他候选人包括朱莉·布拉克stad（托特纳姆热刺）、维克·卡佩因（切尔西）、埃莉·卡彭特（切尔西）、凯莉·加戈（西汉姆联）、贝塔·奥尔森（阿森纳）和卡洛塔·瓦姆瑟（曼城）。",
+        "快来投出你的一票！"
       ],
-      "translationSourceHash": "9394fad47b6dda6a42f49378511366a87518e8fd2d27a04e1f5ef6e241ca9cb9",
+      "translationSourceHash": "e94d3526eeddd0ada07864c6bd425aefdd6838d3e84c2603abf4e1dd95504f4d",
       "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-23T16:35:20.077Z"
+      "translatedAt": "2026-12-24T08:46:40.375Z"
     },
     {
       "id": "cf3d6f8264d09e6219a7d65e10e57280f86ce9f1436b3e224ec0ad108f93b259",
