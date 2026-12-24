@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-24T16:27:55.125Z",
+  "updatedAt": "2026-12-24T21:31:49.813Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -118,18 +118,41 @@
         "Substitutes: John Lukic, Giles Grimandi, Nelson Vivas, Kaba Diawara, Stephen Hughes.",
         "HOW THE TABLE LOOKED",
         "UK NUMBER ONE",
-        "Westlife came in hot with a brand new number one the weekend we faced Middlesbrough. The boy band shot to number one with Swear It Again and would stay there for another week before being knocked off by Backstreet Boys with I Want It That Way.",
-        "After watching this classic, check out our previous Match of the Week, when we defeated Manchester United 3-1 back in 2001",
-        "Ram"
+        "Westlife came in hot with a brand new number one the weekend we faced Middlesbrough. The boyband shot to number one with Swear It Again and would stay there for another week before being knocked off by Backstreet Boys with I Want It That Way.",
+        "After watching this classic, check out our previous Match of the Week, when we defeated Manchester United 3-1 back in 2001"
       ],
       "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/c1c48ae47506-nwankwo-kanu-of-arsenal-celebrates-the-first-of-his-two-goals-against-middlesbro.webp",
       "author": "Charlie Peat",
       "publishedAt": "2026-12-24T09:55:05.591Z",
       "url": "https://www.arsenal.com/news/match-of-the-week-rampant-at-riverside-aCu6b2w9vUVJ",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "本周比赛：河畔球场的酣畅大胜",
+      "summaryZh": "回顾1999年4月我们在英超客场6-1大胜米德尔斯堡的精彩比赛",
+      "bodyZh": [
+        "每周，我们都会回顾一场过去的经典比赛，并让你有机会再次欣赏全场录像。本周，我们将回到1999年4月24日，当时我们客场挑战米德尔斯堡。",
+        "我们前往蒂赛德对阵一支整个赛季在主场仅输过一场的米德尔斯堡队。",
+        "我们火热的状态将我们重新带回了争冠行列，但我们能在河畔球场延续这种势头吗？",
+        "让我们一起回顾1999年4月那个阳光灿烂的下午所发生的一切！",
+        "比赛背景",
+        "12月13日客场负于阿斯顿维拉曾让我们跌至第六位，但自那以后，温格的球队火力全开，在英超中打出了一波16场不败的战绩。",
+        "这种状态将我们重新推进了争冠行列，客场战胜米德尔斯堡将使我们暂时登顶积分榜，领先曼联客场对阵利兹联的比赛。",
+        "至于米德尔斯堡，他们在经历了一段九场不胜后反弹，取得了七场不败的战绩。在过去18个月里主场仅输过一场的情况下，当我们前往蒂赛德时，考验看起来非常严峻。",
+        "双方首发",
+        "在上周5-1大胜温布尔登之后，温格对后防线做了两处调整，用李·迪克森和史蒂夫·博尔德替换了纳尔逊·维瓦斯和马丁·基翁。",
+        "还有一个最终调整是尼古拉·阿内尔卡替换了丹尼斯·柏格坎普，后者在对阵温布尔登时进球并被换下后，直接缺席了本场比赛的大名单。",
+        "我们的对手上轮在海布里路2-1击败考文垂，主教练布莱恩·罗布森在阵型调整中用罗比·斯托克代尔替换后卫史蒂夫·贝克，并用罗比·穆斯托替换基思·奥尼尔。",
+        "米德尔斯堡：马克·施瓦泽、罗比·斯托克代尔、加里·帕利斯特、史蒂夫·维克斯、科林·库珀、迪恩·戈登、尼尔·马迪森、罗比·穆斯托、安迪·汤森、布莱恩·迪恩、汉密尔顿·里卡德。",
+        "替补：马龙·贝雷斯福德、安迪·坎贝尔、弗拉基米尔·金德尔、马克·萨默贝尔、阿卢姆·阿姆斯特朗。",
+        "阿森纳：大卫·希曼、奈杰尔·温特本、托尼·亚当斯、史蒂夫·博尔德、李·迪克森、雷·帕洛尔、马克·奥维马斯、帕特里克·维埃拉、埃马纽埃尔·佩蒂特、尼古拉·阿内尔卡、恩万科沃·卡努。",
+        "替补：约翰·卢基奇、吉尔斯·格里曼迪、纳尔逊·维瓦斯、卡巴·迪亚瓦拉、斯蒂芬·休斯。",
+        "积分榜形势",
+        "英国单曲榜冠军",
+        "在我们对阵米德尔斯堡的那个周末，西城男孩携全新单曲强势登顶。这个男孩组合凭借《Swear It Again》直冲榜首，并在榜首位置保持了一周，随后被后街男孩的《I Want It That Way》取而代之。",
+        "看完这场经典比赛后，快来看看我们之前推荐的本周比赛吧，我们在2001年以3-1击败了曼联。"
+      ],
+      "translationSourceHash": "d2a5554d81bd9a46d85148f2b58db372c57b67b9b8450c1ae5db907e19e7216d",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-24T21:31:49.808Z"
     },
     {
       "id": "74bbd809a4c2457b222a298aac7f737e88b0c4f41bd17f5cce0c7fbf5ec79ab1",
@@ -948,37 +971,6 @@
       "translationSourceHash": "ccb1ab449331eb0c9b321e0ad557218dd82b136603ff669fc263d14204f93810",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-24T16:27:55.125Z"
-    },
-    {
-      "id": "42e2c7c1cb8c24d72df034768b52e94ef72c51118be11dbd49fc829366deb436",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Watch Stina Blackstenius' first 50 Arsenal goals!",
-      "summaryEn": "Stina bagged her 50th against London City Lionesses in February 2025",
-      "bodyEn": [
-        "Stina Blackstenius scored her 50th goal for Arsenal in February 2025's 2-0 win at home to London City Lionesses.",
-        "She’s scored plenty of important goals for us, including the winner in last season’s FA Women’s Continental Tyres League Cup final at Molineux Stadium, after a hat-trick in the semi-finals.",
-        "Stina scored her first goal for us on February 5, 2022 against Manchester United with a 78th minute equaliser. She also scored in our 2022/23 Conti Cup final win over Chelsea.",
-        "In 2023/24, our Swedish striker scored in the 89th and 92nd minutes to help us beat Manchester City away from home for the first time in seven years.",
-        "Watch all 50 strikes by pressing play on the video above!"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/8551ce5c824e-stina-blackstenius-vs-aston-villa.webp",
-      "author": "Arsenal Media",
-      "publishedAt": "2025-03-01T10:15:44.000Z",
-      "url": "https://www.arsenal.com/news/watch-stina-blackstenius-first-50-arsenal-goals-a2FMh8c8UhJD",
-      "source": "Arsenal.com",
-      "titleZh": "观看斯蒂娜·布莱克斯特纽斯的阿森纳生涯前50粒进球！",
-      "summaryZh": "斯蒂娜在2025年2月对阵伦敦城雌狮时打入了她的第50球。",
-      "bodyZh": [
-        "在2025年2月主场2-0战胜伦敦城雌狮的比赛中，斯蒂娜·布莱克斯特纽斯斩获了她代表阿森纳的第50粒进球。",
-        "她为我们打入了许多关键进球，其中包括上赛季在莫利纽球场进行的女子联赛杯决赛中攻入制胜球，此前她还在半决赛中上演了帽子戏法。",
-        "斯蒂娜在2022年2月5日对阵曼联的比赛中打入了代表俱乐部的首粒进球，那是一记在第78分钟扳平比分的进球。她还在2022/23赛季联赛杯决赛战胜切尔西的比赛中破门。",
-        "在2023/24赛季，这位瑞典前锋在第89分钟和第92分钟连入两球，帮助我们在客场七年来首次击败曼城。",
-        "点击上方视频，回顾全部50粒精彩进球！"
-      ],
-      "translationSourceHash": "dfa3833ef61ee3499d1335156e343a2e63881b3a92e84ba20cefadf8ac0a566a",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-23T21:34:53.750Z"
     }
   ],
   "pendingNotificationIds": []
