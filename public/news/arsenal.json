@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-24T21:31:49.813Z",
+  "updatedAt": "2026-12-25T01:48:52.870Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -271,84 +271,6 @@
       "translationSourceHash": "a2eb0de2c7a9ecda1f619e30e70e333776af60f9ee776ed6d92a1d6d8e3aa11b",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-24T01:54:38.862Z"
-    },
-    {
-      "id": "68da876570de4e417b36ffd93691fca6ce21cf473d9811cb17dedbb37245675e",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Kim and Lotte welcome Gunners Girls to Charlton",
-      "summaryEn": "We had some very special guests in our travelling support for Sunday's game",
-      "bodyEn": [
-        "Our final game of 2026 took us to south London, where we beat Charlton Athletic 3-0 to finish the year on a high, and we had some special guests at The Valley to celebrate the victory with us.",
-        "Shortly before the game, Lotte Wubben-Moy and Kim Little paid a visit to the Arsenal Hub, where they met a group of Gunners Girls during one of their sessions at our community hub next to Emirates Stadium.",
-        "To thank our young Gunners for their support and dedication, Lotte and Kim invited them along to watch the game from the away end.",
-        "Press play on the video at the top of the article to watch the meeting at the Arsenal Hub and to see what our Gunners Girls got up to on their trip to The Valley.",
-        "Gunner Girls is made possible by the Premier League and Professional Footballers’ Association Players’ Fund. Administered through the Premier League Foundation, the funding helps football club charities and player foundations to work with players to tackle inequality and respond to local challenges, supporting people and their communities to be more inclusive."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/a20cc6e555f7-261221-lotte-wubben-moy-kim-little-gunner-girls-charlton-surprise-16x9-no-subs.webp",
-      "author": "Connor Booth",
-      "publishedAt": "2026-12-23T16:00:00.000Z",
-      "url": "https://www.arsenal.com/news/kim-and-lotte-welcome-gunners-girls-to-charlton-aWUjG1s0ssBu",
-      "source": "Arsenal.com",
-      "titleZh": "金和洛特欢迎枪手女孩们前往查尔顿",
-      "summaryZh": "金·利特尔和洛特·乌本-莫伊邀请枪手女孩们观战并庆祝客场胜利。",
-      "bodyZh": [
-        "我们在2026年的最后一场比赛前往南伦敦，以3-0击败查尔顿竞技，为这一年画上了圆满的句号，山谷球场迎来了一些特殊的客人与我们一同庆祝这场胜利。",
-        "比赛开始前不久，洛特·乌本-莫伊和金·利特尔访问了阿森纳中心，在酋长球场旁的社区中心进行的一场活动中，她们与一群枪手女孩进行了交流。",
-        "为了感谢年轻枪迷的支持与奉献，洛特和金邀请她们前往客队看台观看比赛。",
-        "点击文章顶部的视频，即可观看在阿森纳中心的会面，并了解枪手女孩们此次山谷球场之行的精彩花絮。",
-        "枪手女孩项目由英超联赛及职业球员工会球员基金会资助。该基金通过英超联赛基金会管理，旨在帮助足球俱乐部慈善机构和球员基金会与球员合作，以解决不平等问题并应对当地挑战，支持人们及其社区变得更具包容性。"
-      ],
-      "translationSourceHash": "91caa983832f0fe06f2069d02c4bc0f9513cec88ac7ee1389e0bcbe5ea9aac87",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-23T16:34:23.052Z"
-    },
-    {
-      "id": "2a96879f08522b7e6558aaadab0fd80a3f07cde7568ff4e225e99573035ce513",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Mikel expecting tough test in Selhurst Park return",
-      "summaryEn": "Arteta says we mustn't underestimate the Eagles ahead of Sunday's trip to Selhurst Park in the Premier League",
-      "bodyEn": [
-        "Selhurst Park set the scene for one of the most beautiful moments in our history when we lifted the Premier League trophy for the first time in 22 years in May.",
-        "Goals from Gabriel Jesus and Noni Madueke saw us end an unforgettable campaign on a winning note, followed by an outpouring of emotion decades in the making.",
-        "So it will be poignant to return to the south London club as champions on Sunday for our penultimate game of 2026.",
-        "“That was a really special day, something unique that we lived together,” Mikel Arteta recalled in his pre-match press conference at the Sobha Realty Training Centre on Wednesday. “It's going to be very different now with the kind of opposition that we have in front of us.",
-        "“Thomas [Frank], we already can see his fingerprints and what he's doing with the team and where he's taking the competitive levels to, so we know that we have a really tough match ahead of us.”",
-        "We went six points clear at the top of the table last weekend thanks to a 3-2 win over bottom-placed Manchester United, but second half goals from Bruno Fernandes made the victory more nervy than it could have been.",
-        "“Hopefully it won't happen again, especially the certain things that we did to create those moments,” Mikel added. “But you need to navigate and deal with that. And that's the nature of the game, and especially in the Premier League, the momentum can shift very rapidly and you need to be able to do that.",
-        "“If you haven't capitalised well enough when you have the opportunity to do so, you need to live with that, with normality, and that's something that we have to improve.”",
-        "Palace are 18th in the division at the time of writing with 12 points from 16 matches, putting them above Ipswich Town on goal difference and just one point shy of Fulham.",
-        "Frank’s side have managed to avoid defeat in their last three matches though, drawing 2-2 at Sunderland, beating United 2-1 and drawing 3-3 away to Aston Villa (and knocking Sunderland out of the Carabao Cup), so it’s important we don’t underestimate the Eagles.",
-        "“I think we are very clear already today what we are going to face and the difficulties that they're going to put on us,” Mikel continued. “But we know as well that we need to go out there and do what we have to do to win the game.”",
-        "Asked about getting energy from our travelling supporters at Selhurst Park, Mikel said: “We always have great support there, and that corner in particular gets very loud and busy and this time of the year is not going to be any different.",
-        "“I love going to grounds like this. I think it's the real spirit of this league. At least the one that I enjoy a lot since I was part of this league when I was a player. It's always great to be there.\""
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/1d0c9b664c64-gettyimages-2277995376.webp",
-      "author": "Stephen Wright",
-      "publishedAt": "2026-12-23T15:27:38.787Z",
-      "url": "https://www.arsenal.com/news/mikel-expecting-tough-test-in-selhurst-park-return-aOTZT9c7AtcS",
-      "source": "Arsenal.com",
-      "titleZh": "阿尔特塔期待重返塞尔赫斯特公园球场遭遇严峻考验",
-      "summaryZh": "阿森纳将在周日英超客场对阵水晶宫，阿尔特塔表示绝对不能轻敌。",
-      "bodyZh": [
-        "今年五月，当我们二十二年以来首次举起英超冠军奖杯时，塞尔赫斯特公园球场见证了我们队史上最美妙的时刻之一。",
-        "加布里埃尔·热苏斯和诺尼·马杜埃克的进球让我们用一场胜利结束了这个难忘的赛季，随后是数十年等待后情感的尽情宣泄。",
-        "因此，在周日作为卫冕冠军重返这家南伦敦俱乐部进行我们2026年的倒数第二场比赛，将会百感交集。",
-        "“那是一个非常特殊的日子，是我们共同经历的独一无二的时刻，”米克尔·阿尔特塔周三在索布哈地产训练中心举行的赛前新闻发布会上回忆道，“现在情况将大不相同，因为我们面对的对手完全不同。”",
-        "“我们已经能看到托马斯（弗兰克）留下的印记，以及他对球队所做的一切和将竞争水平提升到的高度，所以我们知道前方有一场非常艰难的比赛。”",
-        "上周末，凭借对阵垫底球队曼联的3-2胜利，我们在积分榜榜首取得了6分的领先优势，但布鲁诺·费尔南德斯在下半场的进球让这场胜利比原本可能的情况更加惊险。",
-        "“希望这种情况不会再次发生，尤其是我们导致那些时刻发生的某些特定事情，”米克尔补充道，“但你需要去应对和处理它。这就是比赛的本质，尤其是在英超联赛中，势头可能会非常迅速地转变，你必须具备这种能力。”",
-        "“如果你在有机会的时候没有很好地利用它，你就必须平静地接受这一点，这是我们需要改进的地方。”",
-        "在撰写本文时，水晶宫在16场比赛中积12分排名联赛第18位，凭借净胜球优势排在伊普斯维奇之前，距离富勒姆仅差1分。",
-        "不过，弗兰克的球队在最近三场比赛中都保持不败，他们以2-2战平桑德兰，2-1击败曼联，客场3-3战平阿斯顿维拉（并且在联赛杯中淘汰了桑德兰），因此我们绝不能轻视水晶宫。",
-        "“我想我们今天已经非常清楚我们将要面对什么，以及他们会给我们制造的困难，”米克尔继续说道，“但我们也知道，我们需要走上球场，做我们必须做的事来赢得比赛。”",
-        "当被问及从前往塞尔赫斯特公园球场的客场球迷身上获得能量时，米克尔说：“我们在那里总是能得到极大的支持，那个特定的小看台总是非常吵闹和热闹，今年的这个时候也不会有什么不同。”",
-        "“我喜欢去这样的球场。我认为这才是这个联赛真正的精神。至少自从我作为球员加入这个联赛以来，这是我非常享受的。去那里总是感觉很棒。”"
-      ],
-      "translationSourceHash": "f95cb6df093362759855810006c25fff18dcf9e000ebc0cbdf7b1da1b139ca5f",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-24T01:54:42.627Z"
     },
     {
       "id": "23c5a0751c9e499bab5ef1264f744220982ed2e64c5d00a57964f7517a0a89a5",
@@ -971,7 +893,40 @@
       "translationSourceHash": "ccb1ab449331eb0c9b321e0ad557218dd82b136603ff669fc263d14204f93810",
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-24T16:27:55.125Z"
+    },
+    {
+      "id": "42e2c7c1cb8c24d72df034768b52e94ef72c51118be11dbd49fc829366deb436",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Watch Stina Blackstenius' first 50 Arsenal goals!",
+      "summaryEn": "Stina bagged her 50th against London City Lionesses in February 2025",
+      "bodyEn": [
+        "Stina Blackstenius scored her 50th goal for Arsenal in February 2025's 2-0 win at home to London City Lionesses.",
+        "She’s scored plenty of important goals for us, including the winner in last season’s FA Women’s Continental Tyres League Cup final at Molineux Stadium, after a hat-trick in the semi-finals.",
+        "Stina scored her first goal for us on February 5, 2022 against Manchester United with a 78th minute equaliser. She also scored in our 2022/23 Conti Cup final win over Chelsea.",
+        "In 2023/24, our Swedish striker scored in the 89th and 92nd minutes to help us beat Manchester City away from home for the first time in seven years.",
+        "Watch all 50 strikes by pressing play on the video above!"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/8551ce5c824e-stina-blackstenius-vs-aston-villa.webp",
+      "author": "Arsenal Media",
+      "publishedAt": "2025-03-01T10:15:44.000Z",
+      "url": "https://www.arsenal.com/news/watch-stina-blackstenius-first-50-arsenal-goals-a2FMh8c8UhJD",
+      "source": "Arsenal.com",
+      "titleZh": "观看斯蒂娜·布莱克斯特纽斯代表阿森纳打进的前50粒进球！",
+      "summaryZh": "斯蒂娜在2025年2月对阵伦敦城雌狮时打入了她代表俱乐部的第50球。",
+      "bodyZh": [
+        "在2025年2月主场2-0战胜伦敦城雌狮的比赛中，斯蒂娜·布莱克斯特纽斯打入了她代表阿森纳的第50粒进球。",
+        "她为我们打进了许多关键进球，其中包括在莫利纽克斯球场举行的上赛季女子联赛杯决赛中的制胜球，此前她在半决赛中上演了帽子戏法。",
+        "2022年2月5日，斯蒂娜在对阵曼联的比赛中于第78分钟攻入扳平比分的一球，收获了她代表我们的处子球。她还在2022/23赛季联赛杯决赛战胜切尔西的比赛中取得过进球。",
+        "在2023/24赛季，这位瑞典前锋在第89分钟和第92分钟连入两球，帮助我们七年来首次在客场击败曼城。",
+        "点击上方视频即可观看全部50粒精彩进球！"
+      ],
+      "translationSourceHash": "dfa3833ef61ee3499d1335156e343a2e63881b3a92e84ba20cefadf8ac0a566a",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-25T01:48:52.869Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "42e2c7c1cb8c24d72df034768b52e94ef72c51118be11dbd49fc829366deb436"
+  ]
 }
