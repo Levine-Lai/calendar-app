@@ -1,12 +1,33 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-26T08:36:40.800Z",
+  "updatedAt": "2026-12-26T15:16:08.676Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "c75b54e47377c19dc9f9fad3f32f7817c54447bae9d4d7f01c8e54625f54ce8e",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Boxing Day training snaps before trip to Palace",
+      "summaryEn": "Our Gunners were back at the Sobha Realty Training Centre after their Christmas celebrations",
+      "bodyEn": [
+        "Mikel Arteta's first-team squad returned to the Sobha Realty Training Centre on Boxing Day, and you can see what we got up to in our festive training session with our latest gallery.",
+        "We'll be back at the scene of our Premier League trophy lift on Sunday afternoon, as we travel to Selhurst Park to face the Crystal Palace side we beat 2-1 on the final day of our triumphant season.",
+        "Victory in south London could extend our lead at the top of this season's table to nine points, while a point would be enough to guarantee top spot heading in 2027.",
+        "Club photographer Stuart MacFarlane was at the Sobha Realty Training Centre to capture some festive football preparation, and you can see his best shots from the session with our gallery below:"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/7fe0fe9ab66a-gallery-cover.webp",
+      "author": "Arsenal Media",
+      "publishedAt": "2026-12-26T15:00:00.000Z",
+      "url": "https://www.arsenal.com/news/boxing-day-training-snaps-before-trip-to-palace-aG5PV0n7DbTB",
+      "source": "Arsenal.com",
+      "titleZh": "",
+      "summaryZh": "",
+      "bodyZh": []
+    },
     {
       "id": "c2ec7f797a3b5986c642f3c1c9663c4c7a0e3d7df62aa0d8a8f998665ff71690",
       "teamId": "arsenal",
@@ -21,7 +42,7 @@
       ],
       "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/a394c5382dd7-birmingham-united-kingdom-vassiriki-diaby-of-arsenal-celebrates-scoring-his-tea.webp",
       "author": "Charlie Peat",
-      "publishedAt": "2026-12-26T02:47:34.129Z",
+      "publishedAt": "2026-12-26T09:00:00.095Z",
       "url": "https://www.arsenal.com/news/watch-all-our-premier-league-boxing-day-goals-a1b3z2X9ZDkW",
       "source": "Arsenal.com",
       "titleZh": "观看我们所有的英超节礼日进球！",
@@ -668,37 +689,6 @@
       "translatedAt": "2026-12-24T01:54:38.862Z"
     },
     {
-      "id": "1bed9514af3aa7da4134d094e5be5e7e7645ed48fc0ca63c70154d292fafe61f",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Clarke-Reed nominated for WSL Manager of the Month",
-      "summaryEn": "Melisssa Clarke-Reed has been nominated for December’s Women’s Super League Manager of the Month award.",
-      "bodyEn": [
-        "Melissa Clarke-Reed has been nominated for December’s Women’s Super League Manager of the Month award.",
-        "Our interim head coach stepped up following the departure of Renée Slegers and led the team to a 4-1 win away to Everton and a 3-0 win away to Charlton Athletic in the division.",
-        "Those wins left us sixth in the table before Christmas on 21 points, one point shy of Manchester United.",
-        "She’s going up against Martin Ho (Tottenham Hotspur) and Sonia Bompastor (Chelsea) for this award.",
-        "Cast your vote!"
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/9542f1c68a25-gettyimages-2311011975.webp",
-      "author": "Stephen Wright",
-      "publishedAt": "2026-12-23T11:57:00.000Z",
-      "url": "https://www.arsenal.com/news/clarke-reed-nominated-for-wsl-manager-of-the-month-aXkdY2b1IpnL",
-      "source": "Arsenal.com",
-      "titleZh": "克拉克-里德获WSL月度最佳主教练提名",
-      "summaryZh": "梅丽莎·克拉克-里德入围12月女超联赛月度最佳主教练候选。",
-      "bodyZh": [
-        "梅丽莎·克拉克-里德已被提名12月份女超联赛月度最佳主教练奖项。",
-        "在勒内·斯勒格斯离任后，我们的临时主教练接手球队，并在联赛中率队客场4比1战胜埃弗顿，客场3比0战胜查尔顿竞技。",
-        "这些胜利让我们在圣诞节前以21分排名积分榜第六位，仅落后曼彻斯特联队一分。",
-        "她将与马丁·霍（托特纳姆热刺）和索尼亚·邦帕斯托尔（切尔西）共同角逐该奖项。",
-        "快来投出你的一票！"
-      ],
-      "translationSourceHash": "1375f1523e5d29b7215ff9a056175a5718bfa3462afb359921a360868f162105",
-      "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-23T21:34:46.249Z"
-    },
-    {
       "id": "e8a60f92eca262c05925e6064a6afacb400187a95313361cc212bd8ea9776d5a",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -1148,5 +1138,7 @@
       "translatedAt": "2026-12-24T16:27:55.125Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "c75b54e47377c19dc9f9fad3f32f7817c54447bae9d4d7f01c8e54625f54ce8e"
+  ]
 }
