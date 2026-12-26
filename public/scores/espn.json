@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:32:47.065Z",
+  "updatedAt": "2026-12-26T11:15:16.862Z",
   "items": [
     {
       "id": "nba-401909097",
@@ -127,11 +127,11 @@
       "sport": "basketball",
       "espnLeague": "nba",
       "start": "2026-12-26T03:30Z",
-      "status": "4:33 - 2nd",
-      "statusState": "in",
-      "completed": false,
-      "awayScore": "42",
-      "homeScore": "47",
+      "status": "Final",
+      "statusState": "post",
+      "completed": true,
+      "awayScore": "116",
+      "homeScore": "108",
       "awayTeam": "Denver Nuggets",
       "homeTeam": "Golden State Warriors",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
