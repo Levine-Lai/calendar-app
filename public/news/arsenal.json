@@ -1,7 +1,7 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2026-12-26T15:16:08.676Z",
+  "updatedAt": "2026-12-26T19:42:19.919Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
@@ -24,9 +24,17 @@
       "publishedAt": "2026-12-26T15:00:00.000Z",
       "url": "https://www.arsenal.com/news/boxing-day-training-snaps-before-trip-to-palace-aG5PV0n7DbTB",
       "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
+      "titleZh": "客场对阵水晶宫前的节礼日训练图集",
+      "summaryZh": "阿森纳球员在圣诞节后重返索巴 realty 训练基地备战。",
+      "bodyZh": [
+        "米克尔·阿尔特塔的一线队阵容在节礼日当天回到了索巴 realty 训练基地，您可以通过我们的最新图集了解我们在节日训练课中的动态。",
+        "周日下午我们将重返我们举起英超冠军奖杯的地方，客场前往塞尔赫斯特公园球场对阵水晶宫，我们在那个夺冠赛季的最后一天曾以2比1击败过他们。",
+        "在南伦敦取胜可以将我们本赛季积分榜榜首的优势扩大到九分，而拿到一分则足以确保我们在2027年到来时继续占据榜首位置。",
+        "俱乐部摄影师斯图尔特·麦克法兰在索巴 realty 训练基地捕捉了一些节日足球备战的画面，您可以通过下方的图集欣赏他的最佳照片："
+      ],
+      "translationSourceHash": "e33d03e800a4e8e9b31522e21cabddbbbf5b43b569ebe8e70c40656e453fe144",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2026-12-26T19:42:15.942Z"
     },
     {
       "id": "c2ec7f797a3b5986c642f3c1c9663c4c7a0e3d7df62aa0d8a8f998665ff71690",
@@ -689,37 +697,51 @@
       "translatedAt": "2026-12-24T01:54:38.862Z"
     },
     {
-      "id": "e8a60f92eca262c05925e6064a6afacb400187a95313361cc212bd8ea9776d5a",
+      "id": "2a96879f08522b7e6558aaadab0fd80a3f07cde7568ff4e225e99573035ce513",
       "teamId": "arsenal",
       "teamName": "阿森纳",
-      "titleEn": "Little and Russo up for WSL Player of the Month",
-      "summaryEn": "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December",
+      "titleEn": "Mikel expecting tough test in Selhurst Park return",
+      "summaryEn": "Arteta says we mustn't underestimate the Eagles ahead of Sunday's trip to Selhurst Park in the Premier League",
       "bodyEn": [
-        "Kim Little and Alessia Russo have both been nominated for the Women’s Super League Player of the Month award for December.",
-        "Our club captain played a huge part in our 4-1 win away to Everton at Goodison Park with a trio of assists, setting up goals for Taylor Hinds, Russo and Caitlin Foord in 79 minutes on the pitch.",
-        "She also played an hour of our 3-0 win away to Charlton Athletic on Sunday, in which her left-footed cross led to Lucy Fitzgerald’s own goal.",
-        "Russo, meanwhile, netted a brace at Everton during 90 minutes and scored the opening goal at The Valley in a 69-minute display.",
-        "The other nominees are Julie Blakstad (Tottenham Hotspur), Wieke Kaptein (Chelsea), Ellie Carpenter (Chelsea), Kelly Gago (West Ham United), Beata Olsson (Arsenal) and Carlotta Wamser (Manchester City).",
-        "Cast your vote!"
+        "Selhurst Park set the scene for one of the most beautiful moments in our history when we lifted the Premier League trophy for the first time in 22 years in May.",
+        "Goals from Gabriel Jesus and Noni Madueke saw us end an unforgettable campaign on a winning note, followed by an outpouring of emotion decades in the making.",
+        "So it will be poignant to return to the south London club as champions on Sunday for our penultimate game of 2026.",
+        "“That was a really special day, something unique that we lived together,” Mikel Arteta recalled in his pre-match press conference at the Sobha Realty Training Centre on Wednesday. “It's going to be very different now with the kind of opposition that we have in front of us.",
+        "“Thomas [Frank], we already can see his fingerprints and what he's doing with the team and where he's taking the competitive levels to, so we know that we have a really tough match ahead of us.”",
+        "We went six points clear at the top of the table last weekend thanks to a 3-2 win over bottom-placed Manchester United, but second half goals from Bruno Fernandes made the victory more nervy than it could have been.",
+        "“Hopefully it won't happen again, especially the certain things that we did to create those moments,” Mikel added. “But you need to navigate and deal with that. And that's the nature of the game, and especially in the Premier League, the momentum can shift very rapidly and you need to be able to do that.",
+        "“If you haven't capitalised well enough when you have the opportunity to do so, you need to live with that, with normality, and that's something that we have to improve.”",
+        "Palace are 18th in the division at the time of writing with 12 points from 16 matches, putting them above Ipswich Town on goal difference and just one point shy of Fulham.",
+        "Frank’s side have managed to avoid defeat in their last three matches though, drawing 2-2 at Sunderland, beating United 2-1 and drawing 3-3 away to Aston Villa (and knocking Sunderland out of the Carabao Cup), so it’s important we don’t underestimate the Eagles.",
+        "“I think we are very clear already today what we are going to face and the difficulties that they're going to put on us,” Mikel continued. “But we know as well that we need to go out there and do what we have to do to win the game.”",
+        "Asked about getting energy from our travelling supporters at Selhurst Park, Mikel said: “We always have great support there, and that corner in particular gets very loud and busy and this time of the year is not going to be any different.",
+        "“I love going to grounds like this. I think it's the real spirit of this league. At least the one that I enjoy a lot since I was part of this league when I was a player. It's always great to be there.\""
       ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/faf089e986a0-gettyimages-2311010666.webp",
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/1d0c9b664c64-gettyimages-2277995376.webp",
       "author": "Stephen Wright",
-      "publishedAt": "2026-12-23T11:23:06.835Z",
-      "url": "https://www.arsenal.com/news/little-and-russo-up-for-wsl-player-of-the-month-aGh5b8o2yAfX",
+      "publishedAt": "2026-12-23T15:27:38.787Z",
+      "url": "https://www.arsenal.com/news/mikel-expecting-tough-test-in-selhurst-park-return-aOTZT9c7AtcS",
       "source": "Arsenal.com",
-      "titleZh": "莉特和鲁索入围英超女子联赛月度最佳球员候选",
-      "summaryZh": "金·莉特和阿莱西亚·鲁索双双入围12月英超女子联赛月度最佳球员候选。",
+      "titleZh": "阿尔特塔期待重返塞尔赫斯特公园球场面临严峻考验",
+      "summaryZh": "阿森纳主帅阿尔特塔表示，周日客场对阵水晶宫绝不能轻敌。",
       "bodyZh": [
-        "金·莉特和阿莱西亚·鲁索双双入围12月英超女子联赛月度最佳球员候选。",
-        "我们的俱乐部队长在客场4-1击败埃弗顿的比赛中发挥了巨大作用，她在出场79分钟内送出三次助攻，分别帮助泰勒·海因茨、鲁索和凯特琳·福德破门。",
-        "周日客场3-0战胜查尔顿竞技的比赛中，她也出战了一个小时，其左脚传中造成了露西·菲茨杰拉德的乌龙球。",
-        "与此同时，鲁索在对阵埃弗顿的比赛中打满90分钟并独中两元，在山谷球场出场69分钟并攻入了首开纪录的进球。",
-        "其他候选人包括朱莉·布拉克stad（托特纳姆热刺）、维克·卡佩因（切尔西）、埃莉·卡彭特（切尔西）、凯莉·加戈（西汉姆联）、贝塔·奥尔森（阿森纳）和卡洛塔·瓦姆瑟（曼城）。",
-        "快来投出你的一票！"
+        "今年五月份，塞尔赫斯特公园球场见证了我们队史上最美妙的时刻之一，我们在这里时隔22年首次捧起了英超冠军奖杯。",
+        "加布里埃尔·热苏斯和马杜埃凯的进球帮助我们以一场胜利结束了这个令人难忘的赛季，随后是酝酿了数十年的情感宣泄。",
+        "因此，周日作为卫冕冠军重返这家南伦敦俱乐部进行我们2026年的倒数第二场比赛，将会充满感慨。",
+        "“那是一个非常特殊的日子，是我们共同经历的独一无二的时刻，”米克尔·阿尔特塔周三在索布哈地产训练中心举行的赛前新闻发布会上回忆道。“现在的情况将会非常不同，因为我们面前的对手实力强劲。”",
+        "“我们已经能看到托马斯[弗兰克]留下的印记，以及他对球队所做的一切和将竞争水平带到了什么高度，所以我们知道前方有一场非常艰难的比赛等着我们。”",
+        "上周末，凭借以3-2战胜垫底球队曼联，我们在积分榜榜首取得了6分的领先优势，但布鲁诺·费尔南德斯在下半场的进球让这场胜利比原本可能的情况更加紧张。",
+        "“希望这种情况不会再次发生，尤其是我们导致那些时刻发生的某些特定事情，”米克尔补充道。“但你需要去应对和处理它。这就是比赛的本质，尤其是在英超联赛中，势头可能会非常迅速地发生转变，你需要具备这种能力。”",
+        "“如果你在有机会的时候没有好好利用，你就必须以平常心去接受它，这是我们必须改进的地方。”",
+        "在撰写本文时，水晶宫在16场比赛中积12分排名联赛第18位，凭借净胜球优势排在伊普斯维奇之前，距离富勒姆仅差1分。",
+        "不过，弗兰克的球队在最近三场比赛中都避免了失利，分别以2-2战平桑德兰、2-1击败曼联以及客场3-3战平阿斯顿维拉（并且在联赛杯中淘汰了桑德兰），因此我们绝不能轻视这支老鹰军团。",
+        "“我想我们今天已经非常清楚我们将要面对的是什么，以及他们会给我们制造的困难，”米克尔继续说道。“但我们也知道，我们需要全力以赴，做我们必须做的事来赢得比赛。”",
+        "当被问及从前往塞尔赫斯特公园球场的客场球迷那里获得能量时，米克尔说：“我们在那里总是能得到巨大的支持，那个角落尤其热闹和喧嚣，在这个一年中的这个时候也不会有什么不同。”",
+        "“我喜欢去这样的球场。我认为这才是这个联赛真正的精神。至少自从我作为一名球员加入这个联赛以来，这是我非常享受的。去那里总是感觉很棒。”"
       ],
-      "translationSourceHash": "e94d3526eeddd0ada07864c6bd425aefdd6838d3e84c2603abf4e1dd95504f4d",
+      "translationSourceHash": "f95cb6df093362759855810006c25fff18dcf9e000ebc0cbdf7b1da1b139ca5f",
       "translationModel": "gemini-3.5-flash-lite",
-      "translatedAt": "2026-12-24T08:46:40.375Z"
+      "translatedAt": "2026-12-26T19:42:19.913Z"
     },
     {
       "id": "a304baa9f74a690659765b68a11af7c131f33c1de78b0fbbacad82b7734ba7ca",
@@ -1138,5 +1160,7 @@
       "translatedAt": "2026-12-24T16:27:55.125Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "2a96879f08522b7e6558aaadab0fd80a3f07cde7568ff4e225e99573035ce513"
+  ]
 }
