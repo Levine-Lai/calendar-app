@@ -1148,8 +1148,5 @@
       "translatedAt": "2026-12-24T16:27:55.125Z"
     }
   ],
-  "pendingNotificationIds": [
-    "c2ec7f797a3b5986c642f3c1c9663c4c7a0e3d7df62aa0d8a8f998665ff71690",
-    "76bd5f5ffca955cea6271735c82796a52c3b53bc97fc9268316b5286a6d17a40"
-  ]
+  "pendingNotificationIds": []
 }
