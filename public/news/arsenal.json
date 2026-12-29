@@ -1273,11 +1273,5 @@
       "translatedAt": "2026-12-29T17:57:31.236Z"
     }
   ],
-  "pendingNotificationIds": [
-    "2642b2dff11394b4e2f989e876752c5847b8bbba6cb0963df53d635264f44b6a",
-    "8f8627531ebba5c57c5df25045c7bb32c496b2a1a7b4dd4559cd13869de5c349",
-    "8e0d47b982bdafdd5fce35021e24d6ec083f50f7a3854fe6873d79669c7bb7ac",
-    "c308a69c32169e1eb8beb00220d7578adf8bbd20a513d40a46c18ad2ea3b9d65",
-    "031260238fa563ed6983962bbd0ea321e98cdabe2afefbe673e455164b094436"
-  ]
+  "pendingNotificationIds": []
 }
