@@ -1,7 +1,7 @@
 {
   "teamId": "toronto-blue-jays",
   "teamName": "多伦多蓝鸟",
-  "updatedAt": "2026-12-29T22:29:28.092Z",
+  "updatedAt": "2026-12-30T10:35:36.467Z",
   "items": [
     {
       "id": "a53567ea8474248d61d5ed006bb18446826c99854f7592d9ce79f56f7418d618",
@@ -70,7 +70,7 @@
       "translationModel": "gemini-3.5-flash-lite",
       "translatedAt": "2026-12-29T22:29:28.080Z",
       "author": "Ben Weinrib",
-      "publishedAt": "2026-12-29T20:00:08.000Z",
+      "publishedAt": "2026-12-30T05:12:00.000Z",
       "url": "https://www.mlb.com/bluejays/news/top-prospects-set-for-minor-league-debuts-in-2027",
       "source": "MLB.com"
     },
