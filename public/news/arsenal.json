@@ -1,12 +1,41 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2027-01-01T02:42:44.312Z",
+  "updatedAt": "2027-01-01T10:57:48.258Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "a2fc9143d9971ecd5975aba2e6594fae0a62e8213eac47f26f6a4428f6cfc4f5",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Watch every New Year's Day goal!",
+      "summaryEn": "Check out all the Premier League goals we've scored on January 1 of each New Year!",
+      "bodyEn": [
+        "New Year's Day is the perfect opportunity to kick off the upcoming 12 months in style.",
+        "January 1 has blessed us with a glut of magnificent goals in our Premier League history.",
+        "Olivier Giroud's incredible scorpion kick in 2017 against Crystal Palace lives on in memory. New Year's Day also marks the day in which Mikel Arteta landed his first victory as our boss in a 2-0 triumph over Manchester United.",
+        "You'll find all of our New Year's Day goals above by pressing play on our 12-minute video, giving you the perfect chance to start 2027 in the right way!"
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/9f12819f0d99-brentford-england-mikel-merino-celebrates-scoring-the-2nd-arsenal-goal-during-t.webp",
+      "author": "Charlie Peat",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "url": "https://www.arsenal.com/news/watch-every-new-years-day-goal-aiQ0b9U6cmRP",
+      "source": "Arsenal.com",
+      "titleZh": "观看每一个元旦进球！",
+      "summaryZh": "回顾我们在历年1月1日英超联赛中打进的所有精彩进球！",
+      "bodyZh": [
+        "元旦是为接下来充满希望的12个月开一个好头的绝佳机会。",
+        "在我们的英超历史中，1月1日曾奉献过许多精彩绝伦的进球。",
+        "吉鲁在2017年对阵水晶宫时打进的不可思议的蝎子摆尾令人难忘。元旦也是米克尔·阿尔特塔作为我们主帅取得执教首胜的日子，当时球队以2-0击败了曼联。",
+        "点击播放我们长达12分钟的视频，即可观看所有元旦进球，这是以正确方式开启2027年的绝佳机会！"
+      ],
+      "translationSourceHash": "89b55225550ac5a8adcb3477f36fe02bd2423f003bc55bc99fdd2bd57c36ae43",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2027-01-01T10:57:48.253Z"
+    },
     {
       "id": "99def9aad8c752b68b5b9bd2d335c7a521a7c64b01beb5b97ca18e864f715449",
       "teamId": "arsenal",
@@ -647,28 +676,6 @@
       "translatedAt": "2026-12-31T21:51:54.994Z"
     },
     {
-      "id": "b9460ca145df03a5265cd267fe13adfd5cc4e989015a08ee5096c35f8dbec745",
-      "teamId": "arsenal",
-      "teamName": "阿森纳",
-      "titleEn": "Alex Burstow picks his best photos of 2026",
-      "summaryEn": "Alex Burstow has been there for some unforgettable moments across both our men’s and women’s teams in 2026.",
-      "bodyEn": [
-        "Alex Burstow has been there for some unforgettable moments across both our men’s and women’s teams in 2026.",
-        "Our club photographer was part of the team that capture our first Premier League win in 22 years and reached the final of the Champions League.",
-        "He also caught some great behind-the-scenes moments while on pre-season with the women’s team, and was at Emirates Stadium for their FIFA Women’s Champions Cup success.",
-        "Swipe through his gallery below and read what makes each photo special to him!",
-        "1. Alessia Russo celebrates scoring the winning goal in the north London derby in November.2. Behind the scenes as Georgia Stanway gets a new tattoo during filming of her signing video. 3. Olivia Smith runs through heavy fog during the UEFA Women’s Champions League match against OL Lyonnes at Meadow Park.4. Kim Little delivers final instructions to the team during the pre-match huddle, moments before kick-off against London City Lionesses at the Emirates.5. Kim Little and Leah Williamson lift the inaugural FIFA Women’s Champions Cup trophy following a win against SC Corinthians in the final.6. Frida Maanum celebrates towards the travelling Arsenal fans after scoring the opening goal against Barcelona at Nou Camp. 7. Team photo on the parade bus outside Emirates Stadium before the trophy parade – an unforgettable day!8. A moment away from the pitch as Alessia Russo watches the solar eclipse during some downtime at the pre-season training camp in Spain. 9. A recent picture from the match against Everton at Goodison Park – Taylor Hinds celebrating her first goal for the club with Georgia Stanway. 10. Leah Williamson celebrates at the full-time whistle after a hard-fought victory in the north London derby in October.11. Another moment away from the pitch as Misa Rodriguez and Selina Cerci team up for a game of table tennis during the pre-season training camp in Spain.12. Leah Williamson, Alessia Russo, Taylor Hinds and Caitlin Foord enjoying the trophy parade from the front of the bus.13. Martin Odegaard lifts the Premier League trophy through a sea of red and white tape.14. Fans show their support along the parade route outside Highbury & Islington Station.15. Christos Tzolis scores his first league goal against Manchester United at the Emirates.16. Mikel Arteta is thrown into the air by the players as they celebrate winning the Premier League at Selhurst Park.17. Bruno Guimaraes celebrates his goal against Leeds United in the autumn sunlight.`18. One of the parade buses driving through the streets of Islington surrounded by a sea of supporters. 19. Players lining up in front of the tifo before the UEFA Champions League semi-final against Atletico.20. Another picture from the parade as supporters line the streets of Islington to celebrate."
-      ],
-      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/2ef9f71c6181-8.webp",
-      "author": "Stephen Wright",
-      "publishedAt": "2026-12-31T09:26:06.176Z",
-      "url": "https://www.arsenal.com/news/alex-burstow-picks-his-best-photos-of-2026-akBMK5Z0fdvG",
-      "source": "Arsenal.com",
-      "titleZh": "",
-      "summaryZh": "",
-      "bodyZh": []
-    },
-    {
       "id": "636db298b424279d1060f6a299078a9c0c840e3c64565c34c0617d030a42e71a",
       "teamId": "arsenal",
       "teamName": "阿森纳",
@@ -1027,5 +1034,7 @@
       "translatedAt": "2026-12-31T15:45:43.599Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "a2fc9143d9971ecd5975aba2e6594fae0a62e8213eac47f26f6a4428f6cfc4f5"
+  ]
 }
