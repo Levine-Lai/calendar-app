@@ -995,8 +995,5 @@
       "translatedAt": "2026-12-29T02:22:36.786Z"
     }
   ],
-  "pendingNotificationIds": [
-    "9a3b7acfe2b14a0536cf70201b448b6f7535758cf7d5f88c7443c0f300807f42",
-    "38b630fc23e0d83ab9136ff0cd0fd5cf332a0004a73bb8c7d64f4643c6f14fda"
-  ]
+  "pendingNotificationIds": []
 }
