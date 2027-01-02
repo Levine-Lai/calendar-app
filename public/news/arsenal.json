@@ -1,12 +1,57 @@
 {
   "teamId": "arsenal",
   "teamName": "阿森纳",
-  "updatedAt": "2027-01-02T00:40:45.615Z",
+  "updatedAt": "2027-01-02T07:12:10.107Z",
   "sources": [
     "Arsenal.com",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "def403f333d8759cbb0fb24b2ba24ae64ef3a1e08004afe08ba34575c62650d1",
+      "teamId": "arsenal",
+      "teamName": "阿森纳",
+      "titleEn": "Odegaard on his joy for Tzolis and New Year resolutions",
+      "summaryEn": "In his captain's column, Martin Odegaard looks ahead to our first game of 2027 as we face Ipswich Town at Emirates Stadium",
+      "bodyEn": [
+        "Throughout the season, Martin Odegaard will open the door to life in our changing room via his captain's column in the official Arsenal matchday programme.",
+        "Before our first game of 2027 against Ipswich Town, he reflects on the final few games of 2026, shares his joy for Christos Tzolis, and reveals whether he has any new year resolutions! Here is a snippet:",
+        "Back at Emirates Stadium today, we want to keep up our good form here after beating Manchester United last time out at home. That was a good win in the end, but it was a bit closer than it should have been. At this level, whenever there is only one goal in the game, it’s going to be close and tense, but we got the win and that’s the main thing.",
+        "It was great to see Christos score his first goal for us, and what a great goal it was! It was a big moment for him – he’s been really wanting that and it will help him so much as well with the position he plays in. It will give him a lot of confidence, it’s always nice to get off the mark, and he deserves it because he works so hard every single day. Hopefully there are a lot more to come now.",
+        "We play Ipswich Town today, and it’s always interesting to face a team with a new manager. It creates something new, that’s for sure – a new energy in the group. Players will want to impress and show themselves, but at the same they won’t have had a lot of time together yet, so it can work both ways. It can create a positive effect, but it can also take some time for what they are working on.",
+        "It’s hard to say, but what we do know is that it’s more about us, focusing on playing to our standards and to our level. That’s the main thing. I’ve said for a long time now that any team in this league can cause problems for any other side, and I don’t think there is much point in looking at the table when you assess a team at the moment.",
+        "Look at our last few games. You see Manchester United down there, but then see all the quality they have, and it doesn’t really make sense. Then we had a really tough game against Crystal Palace, who have been playing really well lately, but have been really unlucky with late goals.",
+        "It’s the same with Fulham – every team has a lot of quality, so we shouldn’t make any judgments about where they are in the league. We just need to look at each opponent's strengths and weaknesses and do our best to beat them.",
+        "This is our first game of 2027, but in football we live more by seasons than years, so I don’t really make resolutions. My mindset is always the same – wanting to improve all the time, because you can always do better. So for this year it’s just the same!",
+        "I’m hoping in 2027 I can improve, win more, win titles, stay healthy and perform – always going for more, always trying to improve.",
+        "I hope you all had a great New Year, and thanks for your brilliant support over the Christmas period. It really means a lot to us. Bring the energy to the stadium again today!",
+        "Read Martin's notes, along with a host of other fantastic content, by buying the Arsenal v Ipswich Town programme at the stadium or online."
+      ],
+      "imageUrl": "https://assets.arsenal.com/prod/images/xl_landscape/644d23002ea6-london-england-martin-odegaard-of-arsenal-looks-on-before-the-premier-league-20.webp",
+      "author": "Josh James",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "url": "https://www.arsenal.com/news/odegaard-on-his-joy-for-tzolis-and-new-year-resolutions-aRRcF6p3Nu2b",
+      "source": "Arsenal.com",
+      "titleZh": "厄德高谈为特佐利感到高兴以及新年愿望",
+      "summaryZh": "厄德高在队长专栏中展望了2027年首战主场对阵伊普斯维奇的比赛。",
+      "bodyZh": [
+        "整个赛季期间，厄德高将通过他在阿森纳官方比赛日特刊中的队长专栏，带大家走入我们的更衣室生活。",
+        "在2027年对阵伊普斯维奇的首场比赛之前，他回顾了2026年底的几场比赛，分享了他为克里斯托斯·特佐利斯（Christos Tzolis）感到高兴的心情，并透露了他是否有新年愿望！以下是节选：",
+        "今天回到酋长球场，我们希望延续在这里的出色状态，此前我们在主场击败了曼联。那终究是一场漂亮的胜利，但过程比应有的要惊险一些。在这个水平上，只要比赛只有一个进球的差距，过程就会既胶着又紧张，但我们拿下了胜利，这才是最主要的。",
+        "很高兴看到克里斯托斯为我们打进他的第一粒进球，而且这是一个多么精彩的进球！对他的职业生涯来说这是一个重要时刻——他一直非常渴望这个进球，这对于他所踢的位置也会有巨大的帮助。这会给他带来很多信心，能打破进球荒总是美好的，他配得上这一切，因为他每天都在极其努力地工作。希望接下来他能进更多球。",
+        "我们今天对阵伊普斯维奇，面对一支换了新帅的球队总是很有意思。这肯定会带来一些新鲜的东西——给团队带来新的活力。球员们会想要表现自己并证明自己，但与此同时他们在一起的时间还不多，所以这可能会带来双向的影响。它能产生积极的效果，但也需要时间来消化他们正在演练的东西。",
+        "很难说，但我们所知道的是，这更多取决于我们自己，专注于打出我们的标准和水平。这才是最主要的。我很久以前就说过，联赛中的任何一支球队都能给任何对手制造麻烦，我觉得现在去评估一支球队时没必要多看积分榜。",
+        "看看我们最近的几场比赛。你看到曼联处在那个位置，但随后又看到他们拥有的全部实力，这其实不太合理。然后我们对阵了水晶宫，这是一场非常艰难的比赛，他们最近踢得很好，但在终场前失球方面运气一直很差。",
+        "富勒姆也是一样——每支球队都具备很高的实力，所以我们不应该根据他们在联赛中的排名做出任何判断。我们只需要看清每个对手的优缺点，然后尽最大努力击败他们。",
+        "这是我们2027年的第一场比赛，但在足球世界里，我们更多地是以赛季而非自然年来生活的，所以我其实不会许下新年愿望。我的心态始终如一——总是渴望不断进步，因为你总是可以做得更好。所以今年也是一样！",
+        "我希望在2027年我能有所进步、赢得更多比赛、赢得冠军、保持健康并发挥出色——永远追求更多，永远试图变得更好。",
+        "我希望大家都有一个美妙的新年，并感谢大家在圣诞期间给予的精彩支持。这对我们意义重大。今天请再次将能量带到球场里！",
+        "欢迎在球场内或通过网络购买阿森纳对阵伊普斯维奇的比赛特刊，阅读马丁的笔记以及其他大量精彩内容。"
+      ],
+      "translationSourceHash": "98edbdfb4d5a6ec248099cb04bec7dfab7b3036c8fab3759ee80cc4016f144ea",
+      "translationModel": "gemini-3.5-flash-lite",
+      "translatedAt": "2027-01-02T07:12:10.102Z"
+    },
     {
       "id": "a2cb3bc0502f281491658d10e96152fa5cac0fcae507ec80c62e59d573e20d82",
       "teamId": "arsenal",
@@ -1063,5 +1108,7 @@
       "translatedAt": "2026-12-29T02:22:36.786Z"
     }
   ],
-  "pendingNotificationIds": []
+  "pendingNotificationIds": [
+    "def403f333d8759cbb0fb24b2ba24ae64ef3a1e08004afe08ba34575c62650d1"
+  ]
 }
